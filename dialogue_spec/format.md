@@ -33,6 +33,7 @@
 | `ws_` | 世界狀態 | bool／enum | `ws_xxx_alive` |
 | `ma_` | 武學修為 | int | `ma_xxx_level` |
 | `look_` | 外觀狀態 | bool／enum | `look_player_black_nails`、`look_player_concealed` |
+| `src_` | 武學取得來源 | enum：`sect`／`master`／`clan`／`self`／`manual_partial`／`manual_wrong`／`manual_fake`／`manual_trap`／`manual_hidden`／`stolen` | `src_ma_xxx` |
 
 NPC 自身的性格軸寫作 `trait_角色ID_軸`，例如 `trait_xxx_mercy`。
 
