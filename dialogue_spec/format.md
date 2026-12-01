@@ -32,6 +32,7 @@
 | `fac_` | 勢力狀態 | int／enum | `fac_xxx_attitude` |
 | `ws_` | 世界狀態 | bool／enum | `ws_xxx_alive` |
 | `ma_` | 武學修為 | int | `ma_xxx_level` |
+| `look_` | 外觀狀態 | bool／enum | `look_player_black_nails`、`look_player_concealed` |
 
 NPC 自身的性格軸寫作 `trait_角色ID_軸`，例如 `trait_xxx_mercy`。
 
@@ -86,7 +87,20 @@ else:
 	xxx: [expr=cold]不用你多事。
 ```
 
-## 6. 演出指令標籤
+## 6. NPC 依外觀反應
+
+NPC 依主角外觀判斷身分，遮掩時改用遮掩後的反應；江湖閱歷高的 NPC 可識破遮掩：
+
+```
+if look_player_black_nails and not look_player_concealed:
+	guard: [expr=angry]毒門的人？滾出城去！
+elif look_player_black_nails and look_player_concealed and res_guard_captain >= 0:
+	guard: ……大熱天戴手套？把手伸出來。
+else:
+	guard: 進城繳兩文錢。
+```
+
+## 7. 演出指令標籤
 
 寫在台詞中，由遊戲程式解析觸發。
 
@@ -99,10 +113,11 @@ else:
 | `[bgm=名稱]` | 背景音樂 | `[bgm=tension_01]` |
 | `[shake]` | 畫面震動 | |
 | `[wait=秒數]` | 停頓 | `[wait=0.5]` |
+| `[look=名稱]` | 切換外觀狀態（Shader、疊加、部件） | `[look=eyes_red]`、`[look=aura_frost]` |
 
 表情與動作名稱須先在角色卡「立繪與演出」登記。
 
-## 7. 系統呼叫
+## 8. 系統呼叫
 
 | 呼叫 | 用途 |
 |---|---|
@@ -116,7 +131,7 @@ else:
 
 新增系統呼叫須先在本表登記。
 
-## 8. 檔案開頭
+## 9. 檔案開頭
 
 ```
 # event: ev_home_001
