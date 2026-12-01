@@ -1,0 +1,104 @@
+# scene: ch00-sc03-ambush
+# location: loc_xueling_inn
+# characters: shen-yan, han-jiuxiao, lin-qingyan, xiao-liu, masked-leader
+# purpose: 伏擊；韓九認出劍招；救人或守箱的抉擇
+# status: draft
+
+~ start
+
+narrator: [bgm=stop]子時。
+narrator: 油燈早就熄了，屋裡只剩炭盆一點暗紅。沈硯抱著箱子坐在牆角，眼睛睜得發酸。
+narrator: 小六子縮在他腳邊，已經睡著了，嘴裡還含糊地數著腳趾頭。
+narrator: 韓九霄坐在門後，刀橫在膝上。他一整夜都沒動過，像一塊石頭。
+
+narrator: [sfx=horse_scream][wait=0.5]外面傳來騾子的慘叫。
+xiao-liu: [enter=left][expr=scared]騾——騾子！
+narrator: 窗紙一亮。馬廄燒起來了。
+
+han-jiuxiao: [enter=center][expr=stern]別出去！
+narrator: 已經晚了。小六子拉開門衝進院子，手裡還抓著他的彈弓。
+shen-yan: [enter=right][expr=surprised]小六子！
+
+narrator: [bgm=battle_tense][sfx=arrow][shake]一支弩箭釘進門框，離韓九霄的臉不到一寸。
+han-jiuxiao: [anim=draw_blade]小硯子，抱緊箱子，靠牆！
+narrator: 院牆上翻下來六個黑衣人，落地沒有聲音。雪地上的火光把他們的影子拉得很長。
+narrator: 為首的一人戴著木面具，手裡提一柄長劍，劍尖斜指地面。
+
+masked-leader: [enter=right]鎮遠鏢局的，把箱子留下。人可以走。
+han-jiuxiao: [expr=stern]鎮遠的規矩，鏢在人在。
+masked-leader: 那就人跟鏢一起留下。
+
+do Game.start_battle("ch00_ambush_wave1")
+
+narrator: [shake]刀劍相交的聲音在雪夜裡傳得很遠。
+narrator: 韓九霄一刀劈退兩人，第三人從側面刺來，他用刀背一磕，順勢一肘撞在對方胸口。那人倒飛出去，在雪裡滾了三圈不動了。
+narrator: 但院子另一頭，小六子被一個黑衣人揪著後領拖了出來，刀架在脖子上。
+xiao-liu: [expr=cry]硯哥——！
+masked-leader: [anim=idle]小子。箱子放下，換這孩子一條命。
+
+narrator: [bgm=stop][wait=1.0]沈硯懷裡的鐵箱冰冷。九爺的話還在耳邊：箱子不落地。誰碰它，老子先剁了他。
+narrator: 小六子的脖子已經滲出一道血線。
+
+- 放下箱子，衝過去救小六子
+	set flag_ch00_saved_xiaoliu = true
+	set stat_chivalry += 1
+	=> saved_xiaoliu
+- 抱緊箱子，不退一步
+	set flag_ch00_guarded_box = true
+	set stat_duty += 1
+	=> guarded_box
+
+~ saved_xiaoliu
+
+narrator: [bgm=battle_tense]沈硯把箱子往雪地上一放，拔刀就衝。
+han-jiuxiao: [expr=angry]小硯子！
+narrator: 他顧不上了。他這輩子沒這麼快過，比扛著鏢旗跑十里還快。挾持小六子的黑衣人沒料到他會真的放下箱子，愣了一瞬。
+narrator: [sfx=blade_hit][shake]就是這一瞬。沈硯的刀背砸在那人手腕上，小六子被他一把扯到身後。
+shen-yan: [expr=determined]躲好！
+xiao-liu: [expr=cry][anim=hide]硯哥……
+narrator: 但他身後，另一個黑衣人已經抓起了鐵箱。
+narrator: [sfx=sword_draw]一道青光從柴房的方向劃過來。
+lin-qingyan: [enter=left][expr=cold][anim=draw_sword]放下。
+narrator: 黑衣人手腕中劍，鐵箱脫手，重重砸在院中的石磨上。[sfx=metal_crack]一聲刺耳的裂響。
+=> converge
+
+~ guarded_box
+
+narrator: [bgm=battle_tense]沈硯沒有動。他抱著箱子，背死死貼著牆。
+shen-yan: [expr=determined]鎮遠鏢局在此。要鏢，先過我這把刀。
+masked-leader: [expr=neutral]好一條看門狗。
+narrator: 黑衣人手腕一壓，刀刃在小六子肩上拉出一道口子。小六子的慘叫讓沈硯的牙齒咬得咯咯響。
+narrator: [sfx=stone_hit]一顆石子不知從哪裡飛來，正中黑衣人眉心。他悶哼一聲，鬆了手。
+lin-qingyan: [enter=left][expr=cold][anim=draw_sword]……一個比一個死腦筋。
+narrator: 林清晏從柴房屋頂躍下，一劍逼退兩人，順手把小六子甩到牆根。
+narrator: 面具人見狀，直接撲向沈硯，長劍當胸刺來。
+narrator: [sfx=metal_crack][shake]沈硯本能地舉起鐵箱擋在身前。劍尖撞上箱角，一聲刺耳的裂響。
+=> converge
+
+~ converge
+
+do Game.start_battle("ch00_ambush_wave2")
+
+narrator: [bgm=battle_tense]面具人與韓九霄交手了。
+narrator: 那人的劍走得端端正正，每一招都像在寫楷書，起筆收筆分毫不差。
+narrator: 韓九霄連退七步，刀上的力氣越來越弱。不是因為打不過——沈硯看得出來，九爺是在看。
+narrator: 他在看那人的劍招。
+
+han-jiuxiao: [expr=surprised][wait=0.5]「衡山落雁」……「太虛歸元」……
+han-jiuxiao: [expr=angry]你們是天衡的人？！
+masked-leader: [expr=neutral]……
+narrator: [sfx=blade_hit][shake]面具人沒有回答，一劍削向韓九霄左臂。血濺在雪地上，黑得發亮。
+han-jiuxiao: [expr=pained]呃——！
+shen-yan: [expr=angry]九爺！
+
+narrator: 沈硯不知道自己是怎麼衝過去的。他的刀被那柄長劍一挑就飛了出去，但他還是撞了上去，用肩膀，用整個人的重量。
+narrator: 面具人被撞得退了半步。就這半步，林清晏的劍到了。
+lin-qingyan: [expr=angry]——看劍！
+narrator: [sfx=cloth_tear]劍光掠過面具人的袖口，削下一片黑布。
+narrator: 面具人低頭看了一眼自己的袖子，又抬頭看了林清晏一眼。木面具後面的眼睛裡，第一次有了一點波動。
+masked-leader: ……雲中劍法。
+masked-leader: [anim=idle]撤。
+
+narrator: [bgm=stop][exit]六個黑衣人來得無聲，去得也無聲。只留下兩具屍體，和一地被火光染紅的雪。
+
+=> END

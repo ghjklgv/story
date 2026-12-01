@@ -1,0 +1,96 @@
+# scene: ch00-sc02-snow-inn
+# location: loc_xueling_inn
+# characters: shen-yan, han-jiuxiao, lin-qingyan, xiao-liu
+# purpose: 引出林清晏；對話選擇教學
+# status: draft
+
+~ start
+
+narrator: [bgm=road_snow]臘月初九。出朔州第一天，鏢車只走了四十里。
+narrator: 雪太深，騾子走三步就要停。天黑前，他們在雪嶺腳下找到一間客棧。
+narrator: 說是客棧，其實是三間土屋圍一個院子。招牌被風刮掉了一半，只剩一個「客」字，孤零零地晃。
+
+xiao-liu: [enter=left][expr=cry][anim=shiver]硯哥，我的腳趾頭……我數了，還剩十個，可是感覺只有六個。
+shen-yan: [enter=right][expr=grin]剩下四個在路上，明天回頭撿。
+xiao-liu: 你這人一點都不好笑。
+shen-yan: 那你笑什麼？
+xiao-liu: [expr=grin]……冷的。
+
+han-jiuxiao: [enter=center][expr=stern]少廢話。箱子搬進屋，小硯子守上半夜，老子守下半夜。小六子，你去喂騾子。
+xiao-liu: 又是我喂騾子。
+han-jiuxiao: 騾子比你有用。
+narrator: [exit]
+
+narrator: 屋裡只有一張桌子，一盞油燈，還有一鍋店家熬到發白的羊骨湯。
+narrator: 沈硯把鐵箱擱在腿上，背貼著牆，捧著湯碗慢慢喝。按規矩，箱子不落地。
+shen-yan: [expr=neutral]（這箱子到底裝了什麼……不對，不准想。規矩就是規矩。）
+shen-yan: （……可是紙怎麼會這麼沉。）
+
+narrator: [sfx=door_wind]門開了。
+narrator: 進來的人裹著一件灰白斗篷，雪落在肩上不化，像是在外頭站了很久。她反手關門，動作很輕，關上的時候連門閂都沒響。
+lin-qingyan: [enter=right][expr=neutral][anim=hood_up]……
+
+narrator: 她在離沈硯最遠的角落坐下，把一柄烏木劍鞘橫在膝上。劍鞘口刻著一個字，被手指磨得發亮。
+shen-yan: （……是「林」字？）
+narrator: 她解下左手的皮手套，又立刻戴了回去，像是想起了什麼。
+narrator: 燈芯「啪」地爆了一下。她從懷裡摸出一根受潮的火摺子，吹了兩次，沒吹著。
+
+lin-qingyan: [expr=cold]這位兄台，借個火。
+
+- 遞上火摺子，再盛一碗湯推過去
+	set aff_lin_qingyan += 2
+	shen-yan: [expr=smile]火在這兒。湯也趁熱，店家熬了一下午，骨頭都快化了。
+	lin-qingyan: [expr=neutral][wait=0.5]……我只借火。
+	shen-yan: 湯不用還。
+	narrator: 她看了那碗湯很久，最後還是接了過去。喝的時候，斗篷的帽子往後滑了一點，露出半張被凍得發青的臉。
+	lin-qingyan: [anim=hood_down]……謝了。扛旗的。
+	shen-yan: [expr=surprised]你怎麼知道我扛旗？
+	lin-qingyan: [expr=smirk]你右肩比左肩低。
+- 遞上火摺子，但順口問她從哪來
+	set aff_lin_qingyan += 1
+	set flag_ch00_asked_lin_origin = true
+	shen-yan: [expr=neutral]火給你。這種天氣一個人趕路，姑娘從哪兒來的？
+	lin-qingyan: [expr=cold]雪裡來的。
+	shen-yan: 那往哪兒去？
+	lin-qingyan: 雪裡去。
+	shen-yan: [anim=scratch_head]……好，我不問了。
+	lin-qingyan: [expr=smirk]你問也沒關係。我只是不答。
+- 裝作沒聽見
+	set aff_lin_qingyan -= 1
+	narrator: 沈硯低頭喝湯，把鐵箱往懷裡收了收。
+	narrator: 那人也沒再開口。她起身走到油燈邊，自己湊過去點著了火摺子，回座的時候，從沈硯身邊經過，腳步沒停。
+	lin-qingyan: [expr=cold]箱子抱這麼緊，裡面是你娘的骨灰？
+	shen-yan: [expr=angry]……你說什麼？
+	lin-qingyan: [anim=turn_away]沒什麼。
+
+narrator: 火光照亮她膝上的劍鞘。沈硯這才看清，鞘身上有許多細碎的刻痕，像是有人一刀一刀刻下了日子。
+
+lin-qingyan: [expr=neutral]你們是鎮遠鏢局的。
+shen-yan: [expr=nervous]……門口的鏢旗寫著呢。
+lin-qingyan: 從朔州來，往南走。帶一口箱子，只有三個人。
+lin-qingyan: [expr=cold]你們總鏢頭，膽子不小。
+
+shen-yan: [expr=determined]姑娘，鏢行有鏢行的規矩。貨的事我們不談。
+lin-qingyan: [expr=smirk]規矩。
+narrator: 她把這兩個字咬得很慢，像在嚼一塊硬肉。
+lin-qingyan: 我只是好心提醒你，小鏢師。今晚別睡太死。
+
+if aff_lin_qingyan >= 2:
+	lin-qingyan: [expr=neutral][wait=0.5]……湯不錯。我欠你一碗。
+elif aff_lin_qingyan <= -1:
+	lin-qingyan: [expr=cold]當然，你要是睡死了，也省得我麻煩。
+
+narrator: [exit]她起身，向店家要了間柴房，頭也不回地走了。
+narrator: 沈硯低頭看著懷裡的鐵箱。不知道是不是錯覺，他覺得箱子比剛才更沉了一點。
+
+han-jiuxiao: [enter=left][expr=stern]剛才那女的，跟你說了什麼？
+shen-yan: [expr=nervous]她說……今晚別睡太死。
+narrator: 韓九霄沒有說話。他走到窗邊，用刀鞘挑開窗紙，看著院子裡的雪地。
+narrator: 雪地上，除了他們自己的腳印，還有一行從北邊來的，很淺，像是有人踩著別人的腳印走過來。
+han-jiuxiao: [expr=worried]……不止她一個。
+
+han-jiuxiao: [expr=stern]今晚不分上下半夜了。兩個人一起守。把小六子叫進來，騾子不要了。
+shen-yan: 騾子不要了？
+han-jiuxiao: [anim=draw_blade]騾子比他有用，可沒他的命值錢。
+
+=> END

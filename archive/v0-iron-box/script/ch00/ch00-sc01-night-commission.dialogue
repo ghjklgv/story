@@ -1,0 +1,104 @@
+# scene: ch00-sc01-night-commission
+# location: loc_zhenyuan_hq
+# characters: shen-yan, han-jiuxiao, song-xiansheng, xiao-liu
+# purpose: 交代鏢局困境與鐵箱三條規矩
+# status: draft
+
+~ start
+
+narrator: [bgm=hq_winter_night]景和十七年，臘月初七。朔州。
+narrator: 雪已經下了三天。鎮遠鏢局的鏢旗凍成一塊硬布，風吹不動，只會「喀、喀」地敲旗杆。
+narrator: 前堂只點著一盆炭火。火邊蹲著兩個人。
+
+xiao-liu: [enter=left][expr=neutral][anim=shiver]硯哥，你說九爺今晚還回不回來？
+shen-yan: [enter=right][expr=neutral]回。他說了要回，就會回。
+xiao-liu: 可他去的是錢莊。上回去錢莊，回來把咱們的醃肉全賣了。
+shen-yan: [expr=grin]上上回把馬賣了一匹。
+xiao-liu: [expr=scared]這回該不會賣人吧？我——我可還沒長肉。
+shen-yan: [anim=scratch_head]放心，要賣也是先賣我。我識字，價錢高。
+
+narrator: [sfx=door_bang]門被一腳踹開。風雪灌進來，炭火矮了半截。
+han-jiuxiao: [enter=center][expr=stern]關門。
+narrator: 小六子連滾帶爬去關門。韓九霄抖掉肩上的雪，在火盆邊坐下，從懷裡掏出一張紙，看也不看就丟進火裡。
+
+shen-yan: [expr=nervous]九爺，那是……
+han-jiuxiao: 借據。錢莊的。
+shen-yan: [expr=surprised]您還清了？
+han-jiuxiao: [anim=wave_off]沒有。老子看它不順眼。
+
+narrator: 火舌把紙捲成黑蝶，又碎成灰。
+han-jiuxiao: [expr=neutral]開春前要是再接不到大鏢，這間鋪子就不姓韓了。到時候你們兩個愛去哪去哪。
+xiao-liu: [expr=cry]我就說吧——
+han-jiuxiao: [expr=stern]閉嘴。
+
+- 「九爺，北邊還有幾家商號要貨，我明天就去問。」
+	han-jiuxiao: [expr=neutral]北邊的商號都跑光了。赫連部的人前天燒了平虜堡，誰還敢運貨出關。
+	shen-yan: [expr=determined]那就往南問。
+	han-jiuxiao: ……你小子倒是不死心。
+- 「鋪子要是沒了，我跟您走。您去哪我扛旗去哪。」
+	han-jiuxiao: [expr=neutral][wait=0.5]……扛什麼旗。旗都沒了。
+	shen-yan: 那我扛您。
+	han-jiuxiao: [expr=laugh]老子還沒老到要人扛！
+- （不說話，往火裡添炭）
+	narrator: 沈硯撥了撥炭。韓九霄看了他一眼，沒說什麼，只把腳往火邊挪了挪。
+
+narrator: [sfx=knock][wait=0.8]門外傳來三聲敲門。不輕不重，間隔一樣長，像是量過的。
+narrator: 這種天氣、這個時辰，不會有客人。
+han-jiuxiao: [expr=stern][anim=idle]小硯子，開門。手放刀上。
+
+narrator: 門外站著一個文士。狐裘，暖爐，一身乾淨得不像走過雪路。他身後兩個黑衣人，一左一右，手都縮在袖子裡。
+song-xiansheng: [enter=right][expr=smile][anim=bow_slight]深夜叨擾。宋某想託一趟鏢。
+
+han-jiuxiao: [expr=neutral]鎮遠鏢局夜裡不接鏢。
+song-xiansheng: 宋某聽說，鎮遠鏢局也不接朝廷的鏢。
+narrator: 韓九霄的手指在膝上停了一下。
+song-xiansheng: [anim=warm_hands]所以宋某不是朝廷。宋某只是個要送東西上京的生意人。
+han-jiuxiao: 什麼東西？
+song-xiansheng: [expr=smile]不過是些舊紙。
+
+narrator: 他身後的黑衣人抬進一口箱子。鐵皮包角，三道鎖，鎖孔用蠟封死。不大，兩個人就扛得動，落地時卻「咚」的一聲悶響，震得炭灰跳起來。
+xiao-liu: [expr=scared][anim=hide]舊紙……這麼沉？
+song-xiansheng: 紙多。
+
+song-xiansheng: [expr=neutral]雁門關出、京城入。正月十五前送到。酬金五百兩，先付二百。
+narrator: 小六子手裡的火鉗掉在地上。
+shen-yan: [expr=surprised]（五百兩……夠鋪子撐三年。）
+han-jiuxiao: [expr=stern]這價錢，買的不是腳力。說吧，規矩是什麼。
+
+song-xiansheng: [anim=tap_box]三條。
+song-xiansheng: 第一，箱子不落地過夜。人睡，箱子得有人抱著。
+song-xiansheng: 第二，路上不論誰問，都說是朔州商號的帳冊。
+song-xiansheng: [expr=cold_smile]第三，不開箱。
+song-xiansheng: 這口箱子若在路上開了，宋某就只好當作貴局從沒存在過。
+
+shen-yan: [expr=nervous]（這話……不像是在說違約。）
+
+narrator: 韓九霄沒有回答。他盯著箱子的封蠟看了很久，久到炭盆裡的火都弱了下去。
+narrator: 封蠟正中壓著一枚印，印紋被人刻意刮花了，只剩下半個字的筆劃。
+han-jiuxiao: [expr=worried][wait=0.6]……這印，宋先生是從哪裡得來的？
+song-xiansheng: [expr=smile]韓總鏢頭認得？
+han-jiuxiao: [expr=stern]不認得。
+song-xiansheng: 那就好。不認得，才走得穩。
+
+narrator: 兩人對視。沈硯第一次看見九爺的左手在發抖。那隻手按在刀柄上，指節發白。
+narrator: 然後，那隻手鬆開了。
+han-jiuxiao: [expr=neutral]這鏢，鎮遠接了。
+song-xiansheng: [anim=bow_slight]韓總鏢頭爽快。
+
+narrator: [exit]宋先生留下一只錢袋，帶著兩個黑衣人走進風雪。門關上的時候，屋裡比他來之前冷了許多。
+
+xiao-liu: [expr=grin]二百兩！硯哥，二百兩！咱們今年過年吃什麼都行——
+han-jiuxiao: [anim=slam_table][sfx=bowl_break]都給老子聽著。
+narrator: 碗從桌邊震落，碎了一地。
+han-jiuxiao: [expr=angry]這口箱子，從現在起就是你們的命。誰碰它的鎖、誰往縫裡看一眼，不用宋先生動手，老子先剁了他。
+han-jiuxiao: 聽懂沒有？
+xiao-liu: [expr=scared]懂、懂了……
+shen-yan: [expr=determined]懂了。規矩就是規矩。
+han-jiuxiao: [expr=neutral][wait=0.5]……對。規矩就是規矩。
+
+narrator: 韓九霄解下腰間的酒葫蘆，拔開塞子，聞了一下，又塞了回去。
+han-jiuxiao: 後天卯時出發。過雁門前，誰都不許喝酒。
+narrator: 他走進後堂。沈硯回頭看那口箱子，炭火映在鐵皮上，像一層凝不住的血。
+narrator: [bgm=stop]他忽然想起，九爺說「不認得」的時候，沒有看他的眼睛。
+
+=> END

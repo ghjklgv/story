@@ -1,0 +1,100 @@
+# scene: ch00-sc04-seal
+# location: loc_xueling_inn
+# characters: shen-yan, han-jiuxiao, lin-qingyan, xiao-liu
+# purpose: 收尾；箱縫官印鉤子；韓九第一次說謊
+# status: draft
+
+~ start
+
+narrator: [bgm=dawn_quiet]天亮的時候，雪停了。
+narrator: 馬廄燒成了一堆黑木，三頭騾子死了兩頭。客棧掌櫃天沒亮就跑了，連銀子都沒要。
+
+if flag_ch00_saved_xiaoliu:
+	xiao-liu: [enter=left][expr=grin]硯哥，你看，我十個腳趾頭都在。脖子也在。
+	shen-yan: [enter=right][expr=smile]脖子在就好，腳趾頭我本來就不在乎。
+	xiao-liu: 你這人一點都不好笑。
+	narrator: 他說著說著，鼻子一抽，眼淚就掉下來了。
+else:
+	xiao-liu: [enter=left][expr=neutral][anim=shiver]……
+	narrator: 小六子的右肩纏著布，血已經止了。他從醒來到現在，沒跟沈硯說過一句話。
+	shen-yan: [enter=right][expr=sad]小六子，我……
+	xiao-liu: [expr=neutral]我知道。規矩就是規矩。
+	narrator: 他說的是沈硯最常說的那句話。可從他嘴裡說出來，沈硯一點都不想聽。
+
+narrator: 韓九霄坐在石磨邊，左臂吊在胸前。林清晏蹲在他旁邊，替他換藥。她的手法很快，像是做過很多次。
+han-jiuxiao: [enter=center][expr=stern]不用妳。
+lin-qingyan: [enter=right][expr=cold]你這條胳膊再拖半天，以後就只能用來拿酒葫蘆了。
+han-jiuxiao: [expr=neutral]……那也夠了。
+
+narrator: 沈硯走到鐵箱旁邊。
+narrator: 箱子的一角被撞裂了。鐵皮翻起一道指頭寬的縫，裡面的封蠟碎了一半。
+shen-yan: [expr=nervous]（不准看。規矩就是規矩。）
+narrator: 他蹲下身，想把那道縫按回去。
+narrator: 但晨光正好照進那道縫裡。
+narrator: [bgm=stop][wait=1.0]縫裡是一層黃綾。黃綾上蓋著一方朱印，篆字，四個。
+narrator: 沈硯在私塾當過三年雜役，先生寫的篆字他偷偷描過。他認得出來。
+shen-yan: [expr=surprised]（皇……城……司……印。）
+narrator: 印下面，黃綾的邊角上，有人用墨筆寫了兩個小字。
+shen-yan: （雁……蕩。）
+
+narrator: 一隻手按在他肩上。
+han-jiuxiao: [expr=neutral]看什麼呢。
+narrator: 沈硯差點跳起來。九爺不知什麼時候站到了他背後，聲音很輕。
+narrator: 很輕。九爺生氣的時候，聲音就是很輕。
+han-jiuxiao: 小硯子。你看見什麼了？
+
+- 「箱子裂了。裡面……有皇城司的印。還寫著『雁蕩』。」
+	set flag_ch00_told_han_truth = true
+	narrator: 韓九霄的手在他肩上收緊了一下，然後鬆開。
+	han-jiuxiao: [expr=worried][wait=0.8]……你識字的事，除了老子，還有誰知道？
+	shen-yan: [expr=nervous]沒、沒有了。
+	han-jiuxiao: [expr=stern]那就繼續沒有。
+	han-jiuxiao: [expr=neutral]皇城司也做生意。官府的帳冊，蓋官府的印，有什麼稀奇。
+	han-jiuxiao: 至於雁蕩……是個地名。北邊的一座山。沒什麼。
+	shen-yan: （……九爺說「沒什麼」的時候，又沒看我的眼睛。）
+- 「沒什麼。封蠟碎了，我想把它按回去。」
+	set flag_ch00_told_han_truth = false
+	narrator: 韓九霄看了他很久。
+	han-jiuxiao: [expr=neutral]……嗯。按不回去就別按了。
+	han-jiuxiao: 拿布纏起來。從今天起，箱子我來抱。
+	narrator: 九爺彎下腰，用沒受傷的那隻手把箱子攬進懷裡。他的動作很小心，像抱著一個睡著的孩子。
+	shen-yan: （……九爺，你也看見了。對不對？）
+
+narrator: 林清晏收拾好藥箱，站起身，把斗篷的帽子拉上。
+lin-qingyan: [expr=neutral][anim=hood_up]你們這趟鏢，走不到京城的。
+han-jiuxiao: [expr=stern]那是我們的事。
+lin-qingyan: [expr=cold]當然是你們的事。我只是告訴你們，昨晚那些人，下次不會只來六個。
+
+if aff_lin_qingyan >= 2:
+	lin-qingyan: [expr=neutral][wait=0.5]扛旗的。那碗湯，我記著。
+	shen-yan: [expr=smile]那妳下次記得還。
+	lin-qingyan: [expr=smirk]……下次見面的時候，我們可能是要拔劍的。
+elif flag_ch00_asked_lin_origin:
+	lin-qingyan: [expr=neutral]你昨晚問我從哪來。
+	shen-yan: [expr=surprised]妳不是說不答嗎？
+	lin-qingyan: [expr=cold][wait=0.5]……從雁門關外來。和那口箱子一樣。
+else:
+	lin-qingyan: [expr=cold]好好抱著你們的箱子。抱到死為止。
+
+narrator: [exit]她轉身走進雪原。斗篷的灰白很快就和雪地融在了一起，只剩一行腳印。
+shen-yan: [expr=neutral]九爺，她到底是什麼人？
+han-jiuxiao: [expr=worried]……不知道。
+narrator: 九爺說謊的時候，原來是這個樣子。沈硯今天才看清楚。
+
+narrator: [bgm=theme_main]鏢車重新上路。少了兩頭騾子，三個人輪流推車。
+narrator: 沈硯推著車，回頭看了一眼燒焦的客棧。
+narrator: 他想起九爺那句話——這口箱子，從現在起就是你們的命。
+narrator: 他第一次想知道：那這口箱子，又是誰的命？
+
+narrator: [wait=1.5]* * *
+
+narrator: [bgm=stop]雪嶺東邊三十里，一處山神廟。
+narrator: 林清晏坐在殘破的神像下，攤開掌心。是昨夜從面具人袖口削下的那片黑布。
+narrator: 布的內裡，用同色的線繡著一個極小的徽記：一桿秤，秤兩頭各懸一柄劍。
+narrator: 天衡劍派。
+lin-qingyan: [enter=center][expr=pained][wait=1.0]……爹。
+lin-qingyan: 我找到了。
+
+narrator: [bgm=theme_main]序章　雪夜託鏢　完
+
+=> END

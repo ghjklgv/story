@@ -1,0 +1,127 @@
+# 劇本格式規格
+
+正文採 Godot [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) 的 `.dialogue` 語法，可直接被遊戲讀取。
+
+## 1. 基本語法
+
+| 元素 | 寫法 | 說明 |
+|---|---|---|
+| 標題（段落） | `~ title` | 可被跳轉 |
+| 台詞 | `角色ID: 台詞` | 角色 ID 須與角色卡 slug 相同；主角用 `player` |
+| 旁白 | `narrator: ...` | |
+| 選項 | `- 選項文字` | 子內容用 Tab 縮排 |
+| 條件選項 | `- 選項文字 [if 條件]` | 不符條件的選項不顯示 |
+| 跳轉 | `=> title`、`=> END` | |
+| 條件 | `if 條件:`／`elif`／`else:` | |
+| 設定變數 | `set 變數 = 值`、`set 變數 += 值` | 變數須登記於 `tracking/flags.md` |
+| 呼叫系統 | `do Game.xxx(...)` | 戰鬥、時間推進、事件排程等 |
+
+主角姓名用 `{{player_name}}`，小妹稱呼用 `{{sister_name}}`（是否可自訂待定）。
+
+## 2. 變數前綴
+
+| 前綴 | 意義 | 型別 | 範例 |
+|---|---|---|---|
+| `trait_` | 性格軸（主角） | int -100～100 | `trait_mercy` |
+| `aff_` | 好感 | int | `aff_xxx` |
+| `res_` | 敬重 | int | `res_xxx` |
+| `grd_` | 恩怨（正：對方欠主角；負：主角欠對方或傷過對方） | int | `grd_xxx` |
+| `lov_` | 情意 | int | `lov_xxx` |
+| `mem_` | 角色記得的具體事件 | bool | `mem_xxx_spared_brother` |
+| `flag_` | 事件是否發生 | bool | `flag_ev_home_001_done` |
+| `fac_` | 勢力狀態 | int／enum | `fac_xxx_attitude` |
+| `ws_` | 世界狀態 | bool／enum | `ws_xxx_alive` |
+| `ma_` | 武學修為 | int | `ma_xxx_level` |
+
+NPC 自身的性格軸寫作 `trait_角色ID_軸`，例如 `trait_xxx_mercy`。
+
+## 3. 性格語氣版本
+
+同一句意思，依主角性格給不同台詞。用 `if` 分支，最多四版，必須有 `else` 預設版。
+
+```
+- 回應他的挑釁
+	if trait_temper >= 40:
+		player: [expr=angry]再說一遍？
+	elif trait_guile >= 40:
+		player: [expr=smile]兄台說得是。（他的名字，我記下了。）
+	elif trait_mercy <= -40:
+		player: [expr=neutral]兄台言重了。
+	else:
+		player: 這話，不太好聽。
+```
+
+條件選項（性格門檻）：
+
+```
+- 當場廢他一臂 [if trait_mercy >= 50]
+	set trait_mercy += 5
+- 笑著賠禮，暗中記下他的名字 [if trait_guile >= 40]
+	set trait_guile += 3
+- 一笑置之
+	set trait_temper -= 2
+```
+
+## 4. 引用角色記憶
+
+NPC 提到主角過去的具體行為時，用 `mem_` 旗標分支：
+
+```
+if mem_xxx_saved_sister:
+	xxx: 三年前在渡口，你救過我妹妹。這份情我記著。
+elif grd_xxx <= -50:
+	xxx: 你還敢來？
+else:
+	xxx: 閣下是？
+```
+
+## 5. NPC 轉變後的說話方式
+
+角色轉變後的台詞依其狀態旗標分支，台詞須符合角色卡「說話風格」對應版本：
+
+```
+if ws_xxx_changed:
+	xxx: [expr=neutral]……謝了。
+else:
+	xxx: [expr=cold]不用你多事。
+```
+
+## 6. 演出指令標籤
+
+寫在台詞中，由遊戲程式解析觸發。
+
+| 標籤 | 用途 | 範例 |
+|---|---|---|
+| `[expr=名稱]` | 切換表情 | `[expr=angry]` |
+| `[anim=名稱]` | 播放動作 | `[anim=cross_arms]` |
+| `[enter=位置]`／`[exit]` | 進出場 | `[enter=left]` |
+| `[sfx=名稱]` | 音效 | `[sfx=sword_draw]` |
+| `[bgm=名稱]` | 背景音樂 | `[bgm=tension_01]` |
+| `[shake]` | 畫面震動 | |
+| `[wait=秒數]` | 停頓 | `[wait=0.5]` |
+
+表情與動作名稱須先在角色卡「立繪與演出」登記。
+
+## 7. 系統呼叫
+
+| 呼叫 | 用途 |
+|---|---|
+| `do Game.start_battle("戰鬥ID")` | 進入戰鬥 |
+| `do Game.advance_time("單位", 數量)` | 推進遊戲時間 |
+| `do Game.schedule_event("事件ID", "時間")` | 排程後續事件（連鎖） |
+| `do Game.spread_rumor("傳聞ID")` | 散布傳聞 |
+| `do Game.send_letter("書信ID", "延遲")` | 寄送家書或書信 |
+| `do Game.record("江湖錄條目ID")` | 寫入江湖錄 |
+| `do Game.trigger_insight("頓悟ID")` | 進入頓悟演出 |
+
+新增系統呼叫須先在本表登記。
+
+## 8. 檔案開頭
+
+```
+# event: ev_home_001
+# location: loc_xxx
+# characters: player, xxx
+# purpose: 本事件戲劇目的
+# status: L2
+```

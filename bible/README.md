@@ -1,0 +1,12 @@
+# 世界聖經
+
+所有世界設定的唯一真相來源，須符合 `design/design-bible.md`。
+
+| 檔案 | 內容 |
+|---|---|
+| `overview.md` | 已確定的基本設定與主角出身 |
+| `world-timeline.md` | 無人干涉的預設世界時間線 |
+| `factions.md` | 勢力：組成、派系、路線、對外關係 |
+| `martial-arts.md` | 武學：性格傾向、代價、行事影響、相剋配對 |
+| `geography.md` | 地理與場景 |
+| `glossary.md` | 名詞表 |
