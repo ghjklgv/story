@@ -1,6 +1,6 @@
 ---
 id: ev_xxx_000
-type: home / world / character / sect / roam / insight
+type: home / world / character / sect / clan / retainer / office / roam / insight
 status: L1   # L1 骨架／L2 可玩／L3 完整／L4 打磨
 script: script/xxx/ev_xxx_000.dialogue
 ---
