@@ -44,8 +44,8 @@
 
 | 任務 | 必讀 |
 |---|---|
-| 寫事件 | 設計總綱第 1、2、8 章、`events/_template.md`、相關角色卡、`bible/world-timeline.md`、`tracking/world-state.md` |
-| 寫劇本正文 | 事件檔、出場角色卡、`characters/_generic-npcs.md`、`dialogue_spec/format.md`、`tracking/flags.md` |
+| 寫事件 | `dialogue_spec/cheatsheet.md`、`events/action-templates.md`、設計總綱第 1、2、8 章、`events/_template.md`、相關角色卡、`bible/world-timeline.md`、`tracking/world-state.md` |
+| 寫劇本正文 | `dialogue_spec/cheatsheet.md`、事件檔、出場角色卡、`characters/_generic-npcs.md`、`dialogue_spec/format.md`、`tracking/flags.md` |
 | 建角色 | 設計總綱第 3～5 章、`characters/_template.md`、所屬勢力、`bible/martial-arts.md` |
 | 建勢力 | 設計總綱第 4、6 章；先定核心武學再推導行事 |
 | 建武學 | 設計總綱第 5～7 章、`bible/martial-arts.md` |
@@ -58,6 +58,7 @@
 3. 影響世界走向的結果更新到 `tracking/world-state.md`
 4. 更新 `tracking/progress.md` 的層級
 5. 連鎖影響回寫到相關角色卡（命運線）與勢力條目
+6. 新增劇本變數、系統呼叫或通用行動模板時，同步更新 `dialogue_spec/cheatsheet.md`
 
 ## 命名規則
 
