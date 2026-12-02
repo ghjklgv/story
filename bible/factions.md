@@ -5,7 +5,7 @@ status: template
 
 設定順序：先定核心武學與其代價（`martial-arts.md`），再推導門規與行事。
 
-各類勢力的詳細條目：七宗見 `sects.md`；九派、十門、朝堂勢力待建。
+各類勢力的詳細條目：七宗見 `sects.md`，九派見 `schools.md`；十門、朝堂勢力待建。
 
 ## 勢力一覽
 
@@ -19,6 +19,14 @@ status: template
 | `fac_taibai` | 太白宗 | 宗 | 劍、刀、槍 | 見 `sects.md` | 太白山（關內道） | 可 |
 | `fac_tianzhu` | 天柱宗 | 宗 | 刀、拳、掌、槍、棍 | 見 `sects.md` | 天柱山（淮南道） | 可 |
 | `fac_yunmeng` | 雲夢宗 | 宗 | 劍、拳、掌 | 見 `sects.md` | 雲夢山（河北道） | 可 |
+| `fac_gaibang` | 丐幫 | 派 | 棍、掌 | 見 `schools.md` | 襄陽（山南道） | 可 |
+| `fac_baicao` | 百草谷 | 派 | 指、掌、針 | 見 `schools.md` | 廣州（嶺南道） | 可 |
+| `fac_jubao` | 聚寶樓 | 派 | 劍、掌 | 見 `schools.md` | 成都（劍南道） | 可 |
+| `fac_yuyi` | 羽衣樓 | 派 | 刀、槍、拳、輕功 | 見 `schools.md` | 揚州（淮南道） | 可 |
+| `fac_biaohang` | 天下鏢行 | 派 | 刀、槍、拳 | 見 `schools.md` | 太原（河東道） | 可 |
+| `fac_baibing` | 百兵谷 | 派 | 錘、劍、刀 | 見 `schools.md` | 龍泉（江南道） | 可 |
+| `fac_feiyan` | 飛燕幫 | 派 | 輕功、擒拿、暗器 | 見 `schools.md` | 長安（關內道） | 可 |
+| `fac_jing` | 鯨幫 | 派 | 刀、分水刺 | 見 `schools.md` | 泉州（江南道） | 可 |
 
 ## 勢力關係矩陣（初始值）
 
