@@ -45,7 +45,7 @@
 | 任務 | 必讀 |
 |---|---|
 | 寫事件 | 設計總綱第 1、2、8 章、`events/_template.md`、相關角色卡、`bible/world-timeline.md`、`tracking/world-state.md` |
-| 寫劇本正文 | 事件檔、出場角色卡、`dialogue_spec/format.md`、`tracking/flags.md` |
+| 寫劇本正文 | 事件檔、出場角色卡、`characters/_generic-npcs.md`、`dialogue_spec/format.md`、`tracking/flags.md` |
 | 建角色 | 設計總綱第 3～5 章、`characters/_template.md`、所屬勢力、`bible/martial-arts.md` |
 | 建勢力 | 設計總綱第 4、6 章；先定核心武學再推導行事 |
 | 建武學 | 設計總綱第 5～7 章、`bible/martial-arts.md` |
@@ -63,12 +63,13 @@
 
 | 項目 | 規則 | 範例 |
 |---|---|---|
-| 角色 ID | 英文 slug | `lin-qingyan` |
-| 勢力 | `fac_` | `fac_tianheng` |
-| 武學 | `ma_` | `ma_taihe_heart` |
+| 角色 ID | 英文 slug | `zhang-san` |
+| 泛用 NPC | `npc_` | `npc_guard` |
+| 勢力 | `fac_` | `fac_xxx` |
+| 武學 | `ma_` | `ma_xxx` |
 | 地點 | `loc_`、區域 `reg_` | `loc_home_manor` |
 | 世界時間線事件 | `wt_` + 三位數 | `wt_001` |
-| 事件 | `ev_類型_` + 三位數 | `ev_home_001` |
+| 事件 | `ev_類型_` + 三位數，類型同 `events/` 子目錄名 | `ev_home_001`、`ev_character_001` |
 | 傳聞／書信／見聞 | `rum_`／`ltr_`／`note_` | `rum_012` |
 | 文字 | UTF-8，繁體中文，全形標點 | |
 
@@ -79,6 +80,7 @@
 - 關鍵對話依主角性格寫 2～4 種語氣版本，且必有預設版
 - 「嘴角微微上揚」「眼中閃過一絲」這類 AI 慣用描寫一律不用；同類開場句式不得重複
 - NPC 不解說世界觀，只講他關心的事
+- 主角男女皆可：涉及主角的稱呼一律使用性別變數，不得寫死
 - 每個事件表層內容 3 分鐘內讀完
 
 ## 禁止事項

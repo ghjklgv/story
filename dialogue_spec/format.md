@@ -7,7 +7,7 @@
 | 元素 | 寫法 | 說明 |
 |---|---|---|
 | 標題（段落） | `~ title` | 可被跳轉 |
-| 台詞 | `角色ID: 台詞` | 角色 ID 須與角色卡 slug 相同；主角用 `player` |
+| 台詞 | `角色ID: 台詞` | 角色 ID 須與角色卡 slug 相同；主角用 `player`；泛用 NPC 用 `npc_` 前綴，須登記於 `characters/_generic-npcs.md` |
 | 旁白 | `narrator: ...` | |
 | 選項 | `- 選項文字` | 子內容用 Tab 縮排 |
 | 條件選項 | `- 選項文字 [if 條件]` | 不符條件的選項不顯示 |
@@ -18,38 +18,68 @@
 
 主角姓名用 `{{player_name}}`，小妹稱呼用 `{{sister_name}}`（是否可自訂待定）。
 
+### 1.1 主角性別
+
+主角男女皆可。涉及主角的稱呼一律使用下列變數，不得寫死：
+
+| 變數 | 男 | 女 | 用途 |
+|---|---|---|---|
+| `player_gender` | `"male"` | `"female"` | 條件判斷 |
+| `{{p_he}}` | 他 | 她 | 第三人稱 |
+| `{{p_polite}}` | 兄台 | 姑娘 | 平輩客氣稱呼 |
+| `{{p_hero}}` | 少俠 | 女俠 | 江湖稱呼 |
+| `{{p_young}}` | 公子 | 小姐 | 對有身家者的稱呼 |
+| `{{p_sibling}}` | 哥哥 | 姊姊 | 小妹對主角的稱呼 |
+
+稱呼以外，NPC 若因主角性別而有不同反應，用條件分支：
+
+```
+if player_gender == "female":
+	xxx: 女子也想拜入本門？
+else:
+	xxx: 想拜入本門？
+```
+
+新增稱呼變數須先在本表登記。
+
 ## 2. 變數前綴
 
 | 前綴 | 意義 | 型別 | 範例 |
 |---|---|---|---|
 | `trait_` | 性格軸（主角） | int -100～100 | `trait_mercy` |
-| `aff_` | 好感 | int | `aff_xxx` |
-| `res_` | 敬重 | int | `res_xxx` |
+| `aff_` | 好感 | int -100～100 | `aff_xxx` |
+| `res_` | 敬重 | int -100～100 | `res_xxx` |
 | `grd_` | 恩怨（正：對方欠主角；負：主角欠對方或傷過對方） | int | `grd_xxx` |
-| `lov_` | 情意 | int | `lov_xxx` |
+| `lov_` | 情意 | int 0～100 | `lov_xxx` |
 | `mem_` | 角色記得的具體事件 | bool | `mem_xxx_spared_brother` |
 | `flag_` | 事件是否發生 | bool | `flag_ev_home_001_done` |
 | `fac_` | 勢力狀態 | int／enum | `fac_xxx_attitude` |
 | `ws_` | 世界狀態 | bool／enum | `ws_xxx_alive` |
 | `ma_` | 武學修為 | int | `ma_xxx_level` |
-| `look_` | 外觀狀態 | bool／enum | `look_player_black_nails`、`look_player_concealed` |
+| `stat_` | 數值（非性格） | int | `stat_jianghu`（江湖閱歷 0～100） |
+| `look_` | 外觀特徵 | bool／enum | `look_player_black_nails` |
+| `hide_` | 遮掩部位（hands／face／eyes／hair／body／aura） | bool | `hide_player_hands` |
 | `exp_` | 兼修暴露值 | int 0～100 | `exp_ma_xxx` |
 | `src_` | 武學取得來源 | enum：`sect`／`master`／`clan`／`self`／`manual_partial`／`manual_wrong`／`manual_fake`／`manual_trap`／`manual_hidden`／`stolen` | `src_ma_xxx` |
 
-NPC 自身的性格軸寫作 `trait_角色ID_軸`，例如 `trait_xxx_mercy`。
+NPC 自身的性格軸與數值寫作 `trait_角色ID_軸`、`stat_角色ID_項目`，例如 `trait_xxx_mercy`、`stat_xxx_jianghu`。
+
+`dominant_trait` 由程式計算，見第 3 節。
 
 ## 3. 性格語氣版本
 
-同一句意思，依主角性格給不同台詞。用 `if` 分支，最多四版，必須有 `else` 預設版。
+同一句意思，依主角性格給不同台詞，最多四版，必須有 `else` 預設版。
+
+多條軸同時達門檻時，以絕對值最大的軸為準。程式在每段對話前計算 `dominant_trait`，值為軸名加方向，例如 `"temper+"`（烈）、`"mercy-"`（仁）；沒有任何軸達門檻（預設 ±40）時為 `"none"`。依性格分語氣時一律用它，不要自己串多個 `trait_` 判斷：
 
 ```
 - 回應他的挑釁
-	if trait_temper >= 40:
+	if dominant_trait == "temper+":
 		player: [expr=angry]再說一遍？
-	elif trait_guile >= 40:
-		player: [expr=smile]兄台說得是。（他的名字，我記下了。）
-	elif trait_mercy <= -40:
-		player: [expr=neutral]兄台言重了。
+	elif dominant_trait == "guile+":
+		player: [expr=smile]說得是。（他的名字，我記下了。）
+	elif dominant_trait == "mercy-":
+		player: [expr=neutral]言重了。
 	else:
 		player: 這話，不太好聽。
 ```
@@ -91,16 +121,22 @@ else:
 
 ## 6. NPC 依外觀反應
 
-NPC 依主角外觀判斷身分，遮掩時改用遮掩後的反應；江湖閱歷高的 NPC 可識破遮掩：
+外觀是否被看見由程式依規則判定（設計總綱 2.5、6.5）：特徵所在部位未遮掩即可見；已遮掩時，觀察者江湖閱歷 ≥ 遮掩難度即識破。劇本一律用 `Game.sees()` 取得結果，不自行計算：
 
 ```
-if look_player_black_nails and not look_player_concealed:
-	guard: [expr=angry]毒門的人？滾出城去！
-elif look_player_black_nails and look_player_concealed and res_guard_captain >= 0:
-	guard: ……大熱天戴手套？把手伸出來。
+if Game.sees("npc_guard", "black_nails") == "plain":
+	npc_guard: [expr=angry]毒門的人？滾出城去！
+elif Game.sees("npc_guard", "black_nails") == "seen_through":
+	npc_guard: ……手套底下藏的什麼？把手伸出來。
 else:
-	guard: 進城繳兩文錢。
+	npc_guard: 進城繳兩文錢。
 ```
+
+| 回傳值 | 意義 |
+|---|---|
+| `"plain"` | 未遮掩，直接看見 |
+| `"seen_through"` | 已遮掩，但被識破 |
+| `"hidden"` | 沒有看見 |
 
 ## 7. 演出指令標籤
 
@@ -130,6 +166,7 @@ else:
 | `do Game.send_letter("書信ID", "延遲")` | 寄送家書或書信 |
 | `do Game.record("江湖錄條目ID")` | 寫入江湖錄 |
 | `do Game.trigger_insight("頓悟ID")` | 進入頓悟演出 |
+| `Game.sees("觀察者ID", "外觀特徵")` | 判定觀察者是否看見主角某外觀特徵，回傳值見第 6 節 |
 
 新增系統呼叫須先在本表登記。
 

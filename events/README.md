@@ -8,10 +8,10 @@
 |---|---|---|
 | `home/` | 家中成長期與家族事件 | `ev_home_` |
 | `world/` | 世界時間線上的干涉點 | `ev_world_` |
-| `character/` | 角色主動事件、命運線、轉變事件 | `ev_chr_` |
+| `character/` | 角色主動事件、命運線、轉變事件 | `ev_character_` |
 | `sect/` | 宗門路線事件 | `ev_sect_` |
 | `roam/` | 江湖遊蕩事件 | `ev_roam_` |
-| `insight/` | 頓悟事件與契機 | `ev_ins_` |
+| `insight/` | 頓悟事件與契機 | `ev_insight_` |
 | `rumor/` | 傳聞、書信、見聞碎片 | `rum_`、`ltr_`、`note_` |
 
 ## 流程
