@@ -18,13 +18,13 @@
 |---|---|---|---|---|
 | `player_gender` | enum | `"male"`／`"female"` | 開局選擇 | 主角性別 |
 | `stat_jianghu` | int | 0～100 | 0（家中成長期可能調整） | 江湖閱歷 |
-| `stat_liliang` | int | 1～100 | 待定（Q9） | 力量 |
-| `stat_minjie` | int | 1～100 | 待定（Q9） | 敏捷 |
-| `stat_gengu_xian` | int | 1～100 | 待定（Q9） | 先天根骨 |
+| `stat_liliang` | int | 1～100 | 開局擲骰＋問答＋喜好 | 力量 |
+| `stat_minjie` | int | 1～100 | 開局擲骰＋問答＋喜好 | 敏捷 |
+| `stat_gengu_xian` | int | 1～100 | 開局擲骰＋問答＋喜好 | 先天根骨 |
 | `stat_gengu_hou` | int | 0～上限 | 0 | 後天根骨，上限由先天根骨決定 |
 | `stat_gengu` | int | — | 程式計算 | 總根骨（先天＋後天），只讀 |
-| `stat_yizhi` | int | 1～100 | 待定（Q9） | 意志 |
-| `stat_wuxing` | int | 1～100 | 待定（Q9） | 悟性（天生） |
+| `stat_yizhi` | int | 1～100 | 開局擲骰＋問答＋喜好 | 意志 |
+| `stat_wuxing` | int | 1～100 | 開局擲骰＋問答＋喜好 | 悟性（天生） |
 | `stat_neili_yang` | int | 0～上限 | 0 | 陽剛內力 |
 | `stat_neili_yin` | int | 0～上限 | 0 | 陰柔內力 |
 | `stat_neili_he` | int | 0～上限 | 0 | 陰陽融合內力 |
