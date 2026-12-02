@@ -56,7 +56,7 @@ else:
 | `fac_` | 勢力狀態 | int／enum | `fac_xxx_attitude` |
 | `ws_` | 世界狀態 | bool／enum | `ws_xxx_alive` |
 | `ma_` | 武學修為 | int | `ma_xxx_level` |
-| `stat_` | 數值（非性格） | int | `stat_jianghu`（江湖閱歷 0～100） |
+| `stat_` | 數值（非性格） | int | 基礎數值 `stat_liliang`、`stat_minjie`、`stat_gengu_xian`、`stat_gengu_hou`、`stat_yizhi`、`stat_wuxing`；江湖閱歷 `stat_jianghu`。總根骨 `stat_gengu` 由程式計算，只讀不寫 |
 | `look_` | 外觀特徵 | bool／enum | `look_player_black_nails` |
 | `hide_` | 遮掩部位（hands／face／eyes／hair／body／aura） | bool | `hide_player_hands` |
 | `exp_` | 兼修暴露值 | int 0～100 | `exp_ma_xxx` |
