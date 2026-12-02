@@ -9,4 +9,5 @@
 | `factions.md` | 勢力：組成、派系、路線、對外關係 |
 | `martial-arts.md` | 武學：性格傾向、代價、行事影響、相剋配對 |
 | `geography.md` | 地理與場景 |
+| `achievements.md` | 成就：白銀成就與結算要點 |
 | `glossary.md` | 名詞表 |
