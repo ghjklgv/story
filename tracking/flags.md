@@ -25,6 +25,10 @@
 | `stat_gengu` | int | — | 程式計算 | 總根骨（先天＋後天），只讀 |
 | `stat_yizhi` | int | 1～100 | 待定（Q9） | 意志 |
 | `stat_wuxing` | int | 1～100 | 待定（Q9） | 悟性（天生） |
+| `stat_neili_yang` | int | 0～上限 | 0 | 陽剛內力 |
+| `stat_neili_yin` | int | 0～上限 | 0 | 陰柔內力 |
+| `stat_neili_he` | int | 0～上限 | 0 | 陰陽融合內力 |
+| `stat_neili_max` | int | — | 程式計算 | 內力上限，依根骨，只讀 |
 | `dominant_trait` | enum | `"軸名+"`／`"軸名-"`／`"none"` | 程式計算 | 最突出的性格軸 |
 
 ## 登記表
