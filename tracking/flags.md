@@ -22,6 +22,7 @@
 | `sister_name` | string | — | 開局自訂 | 小妹的名（姓鄭） |
 | `stat_mingsheng` | int | 1～999 | 1 | 名聲 |
 | `stat_age` | int | 8～ | 8 | 年齡，由元年推算，只讀 |
+| `stat_qixue` | int | 0～上限 | 上限 | 氣血；上限依根骨、力量由程式計算 |
 | `stat_shouyuan` | int | — | 約 60 | 壽元 |
 | `rep_勢力ID` | int | -300～300 | 0 | 各勢力對主角的聲望 |
 | `stat_jianghu` | int | 0～999 | 0（家中成長期可能調整） | 江湖閱歷 |
