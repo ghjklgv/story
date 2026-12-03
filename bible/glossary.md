@@ -164,3 +164,16 @@
 | 陰符奪命掌 | 武學 | 鶴鳴宗掌，地中 | `bible/martial-arts.md` |
 | 羽化登仙劍 | 武學 | 鶴鳴宗鎮派絕學，劍，天下 | `bible/martial-arts.md` |
 | 七星借命術 | 武學 | 鶴鳴宗禁術，心法，地上 | `bible/martial-arts.md` |
+| 杏壇養氣功 | 武學 | 泰山宗心法，黃上 | `bible/martial-arts.md` |
+| 登岱步 | 武學 | 泰山宗輕功，黃中 | `bible/martial-arts.md` |
+| 韋編三絕劍 | 武學 | 泰山宗劍，黃上 | `bible/martial-arts.md` |
+| 射禮劍 | 武學 | 泰山宗劍，黃上 | `bible/martial-arts.md` |
+| 浩然正氣功 | 武學 | 泰山宗心法，玄上 | `bible/martial-arts.md` |
+| 凌絕頂步 | 武學 | 泰山宗輕功，玄下 | `bible/martial-arts.md` |
+| 獲麟劍 | 武學 | 泰山宗劍，玄中 | `bible/martial-arts.md` |
+| 石敢當劍 | 武學 | 泰山宗劍，玄中 | `bible/martial-arts.md` |
+| 日觀訣 | 武學 | 泰山宗心法，地上 | `bible/martial-arts.md` |
+| 五嶽獨尊劍 | 武學 | 泰山宗劍，地中 | `bible/martial-arts.md` |
+| 歲寒松柏劍 | 武學 | 泰山宗劍，地上 | `bible/martial-arts.md` |
+| 封禪劍 | 武學 | 泰山宗鎮派絕學，劍，天下 | `bible/martial-arts.md` |
+| 以理殺人劍 | 武學 | 泰山宗禁術，劍，地上 | `bible/martial-arts.md` |
