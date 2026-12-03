@@ -150,3 +150,17 @@
 | 瘋魔禪杖 | 武學 | 五台宗棍，地中 | `bible/martial-arts.md` |
 | 大雷音掌 | 武學 | 五台宗鎮派絕學，掌，天下 | `bible/martial-arts.md` |
 | 無間修羅功 | 武學 | 五台宗禁術，心法，地上 | `bible/martial-arts.md` |
+| 黃庭養氣功 | 武學 | 鶴鳴宗心法，黃上 | `bible/martial-arts.md` |
+| 白鶴登雲步 | 武學 | 鶴鳴宗輕功，黃上 | `bible/martial-arts.md` |
+| 桃木驅邪劍 | 武學 | 鶴鳴宗劍，黃上 | `bible/martial-arts.md` |
+| 太和綿掌 | 武學 | 鶴鳴宗掌，黃上 | `bible/martial-arts.md` |
+| 清靜無為功 | 武學 | 鶴鳴宗心法，玄上 | `bible/martial-arts.md` |
+| 北斗步罡 | 武學 | 鶴鳴宗輕功，玄上 | `bible/martial-arts.md` |
+| 天師斬鬼劍 | 武學 | 鶴鳴宗劍，玄中 | `bible/martial-arts.md` |
+| 兩儀化勁掌 | 武學 | 鶴鳴宗掌，玄中 | `bible/martial-arts.md` |
+| 九轉還丹功 | 武學 | 鶴鳴宗心法，地上 | `bible/martial-arts.md` |
+| 九皋鶴唳 | 武學 | 鶴鳴宗輕功，地中 | `bible/martial-arts.md` |
+| 抱朴歸真劍 | 武學 | 鶴鳴宗劍，地中 | `bible/martial-arts.md` |
+| 陰符奪命掌 | 武學 | 鶴鳴宗掌，地中 | `bible/martial-arts.md` |
+| 羽化登仙劍 | 武學 | 鶴鳴宗鎮派絕學，劍，天下 | `bible/martial-arts.md` |
+| 七星借命術 | 武學 | 鶴鳴宗禁術，心法，地上 | `bible/martial-arts.md` |
