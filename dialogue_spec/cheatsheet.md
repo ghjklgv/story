@@ -26,6 +26,7 @@
 | 江湖閱歷門檻 | `stat_jianghu` | `[if stat_jianghu >= 400]` |
 | 名聲門檻 | `stat_mingsheng`（1～999） | `[if stat_mingsheng >= 300]` |
 | 勢力對主角的評價 | `rep_勢力ID`（-300～300） | `if rep_fac_wutai <= -100:` |
+| 主角是否被通緝 | `stat_tongji`（0～5） | `if stat_tongji >= 3:` |
 | 基礎數值門檻 | `stat_liliang`、`stat_minjie`、`stat_gengu`、`stat_yizhi`、`stat_wuxing` | `[if stat_liliang >= 300]` |
 | 生活技能門檻 | `skill_` | `[if skill_yishu >= 200]`（醫術） |
 | 武學程度 | `ma_xxx_level`（0 未學～4 心隨意轉） | `if ma_xxx_level >= 2:` |
