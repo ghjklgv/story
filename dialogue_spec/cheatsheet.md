@@ -19,7 +19,7 @@
 | 想判斷 | 用什麼 | 範例 |
 |---|---|---|
 | 主角怎麼被稱呼 | 性別稱呼變數 | `{{p_polite}}`（兄台／姑娘）、`{{p_hero}}`（少俠／女俠）、`{{p_sibling}}`（哥哥／姊姊） |
-| 主角名字 | `{{player_name}}` | |
+| 主角名字 | `{{player_name}}`（全名）、`{{player_given}}`（名）、`{{player_zi}}`（字） | 長輩叫名、平輩叫字；姓固定為鄭 |
 | 主角性別造成的不同反應 | `player_gender` | `if player_gender == "female":` |
 | 依性格換語氣 | `dominant_trait` | `if dominant_trait == "temper+":` |
 | 性格門檻選項 | `trait_` | `- 當場廢他一臂 [if trait_mercy >= 50]` |
