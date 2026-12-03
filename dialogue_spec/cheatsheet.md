@@ -30,7 +30,7 @@
 | 基礎數值門檻 | `stat_liliang`、`stat_minjie`、`stat_gengu`、`stat_yizhi`、`stat_wuxing` | `[if stat_liliang >= 300]` |
 | 生活技能門檻 | `skill_` | `[if skill_yishu >= 200]`（醫術） |
 | 武學程度 | `ma_xxx_level`（0 未學～4 心隨意轉） | `if ma_xxx_level >= 2:` |
-| NPC 對主角的態度 | `aff_`（好感）、`res_`（敬重）、`lov_`（情意）、`grd_`（恩怨） | `if aff_xxx >= 50:` |
+| NPC 對主角的態度 | `aff_`（好感）、`res_`（敬重）、`lov_`（情意）、`en_`（恩：他欠主角）、`zhai_`（債：主角欠他）、`chou_`（仇） | `if chou_xxx >= 50:` |
 | NPC 記得的事 | `mem_` | `if mem_xxx_saved_sister:` |
 | NPC 有沒有看見主角的外觀特徵 | `Game.sees()` | `if Game.sees("npc_guard", "black_nails") == "plain":` |
 | 事件做過沒 | `flag_` | `flag_ev_home_001_done` |
@@ -57,7 +57,7 @@
 | 項目 | 數值 |
 |---|---|
 | 性格門檻（預設） | ±40 |
-| 關係軸 | 好感、敬重、恩怨 -100～100；情意 0～100 |
+| 關係軸 | 好感、敬重 -100～100；情意、恩、債、仇 0～100 |
 | 基礎數值 | 力量、敏捷、根骨 1～999；意志、悟性 1～100 |
 | 生活技能 | 各 1～999，`skill_` 前綴 |
 | 江湖閱歷 | 0～999：0～199 初出茅廬、200～399 略有見識、400～599 老江湖、600～799 見多識廣、800～999 洞若觀火 |

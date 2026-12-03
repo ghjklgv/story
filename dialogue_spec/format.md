@@ -59,7 +59,9 @@ else:
 | `trait_` | 性格軸（主角） | int -100～100 | `trait_mercy` |
 | `aff_` | 好感 | int -100～100 | `aff_xxx` |
 | `res_` | 敬重 | int -100～100 | `res_xxx` |
-| `grd_` | 恩怨（正：對方欠主角；負：主角欠對方或傷過對方） | int | `grd_xxx` |
+| `en_` | 恩：他欠主角的恩情 | int 0～100 | `en_xxx` |
+| `zhai_` | 債：主角欠他的恩情 | int 0～100 | `zhai_xxx` |
+| `chou_` | 仇：他對主角的仇恨 | int 0～100 | `chou_xxx` |
 | `lov_` | 情意 | int 0～100 | `lov_xxx` |
 | `mem_` | 角色記得的具體事件 | bool | `mem_xxx_spared_brother` |
 | `flag_` | 事件是否發生 | bool | `flag_ev_home_001_done` |
@@ -118,7 +120,7 @@ NPC 提到主角過去的具體行為時，用 `mem_` 旗標分支：
 ```
 if mem_xxx_saved_sister:
 	xxx: 三年前在渡口，你救過我妹妹。這份情我記著。
-elif grd_xxx <= -50:
+elif chou_xxx >= 50:
 	xxx: 你還敢來？
 else:
 	xxx: 閣下是？
