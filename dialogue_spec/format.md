@@ -74,7 +74,7 @@ else:
 | `skill_` | 生活技能 | int 1～999 | `skill_liandan`（煉丹） |
 | `money` | 錢，以文計 | int | `money` |
 | `home_` | 家業 | int | `home_land` |
-| `stat_` | 數值（非性格） | int | 基礎數值 `stat_liliang`、`stat_minjie`、`stat_gengu_xian`、`stat_gengu_hou`、`stat_yizhi`、`stat_wuxing`；江湖閱歷 `stat_jianghu`（0～999）；名聲 `stat_mingsheng`（1～999）；內力 `stat_neili_yang`、`stat_neili_yin`、`stat_neili_he`。總根骨 `stat_gengu`、內力上限 `stat_neili_max` 由程式計算，只讀不寫 |
+| `stat_` | 數值（非性格） | int | 基礎數值 `stat_liliang`、`stat_minjie`、`stat_gengu_xian`、`stat_gengu_hou`、`stat_yizhi`、`stat_wuxing`；江湖閱歷 `stat_jianghu`（0～999）；名聲 `stat_mingsheng`（1～999）；內力 `stat_neili_yang`、`stat_neili_yin`、`stat_neili_he`。總根骨 `stat_gengu`、內力上限 `stat_neili_max`、修為 `stat_xiuwei`、境界 `stat_jingjie`（1～20）由程式計算，只讀不寫 |
 | `look_` | 外觀特徵 | bool／enum | `look_player_black_nails` |
 | `hide_` | 遮掩部位（hands／face／eyes／hair／body／aura） | bool | `hide_player_hands` |
 | `exp_` | 兼修暴露值 | int 0～100 | `exp_ma_xxx` |
