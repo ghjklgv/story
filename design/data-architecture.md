@@ -88,8 +88,10 @@ ID：`wt_` + 三位數。欄位：時間、事件、地點、參與角色與勢�
 
 | 等級 | 內容 |
 |---|---|
-| 銅、鐵、金 | 較低的三級，各級內容待定 |
-| 白銀 | 最高級。改變天下格局的重大達成；角色或勢力達成長期目的時觸發。達成時玩家可選擇結束遊戲 |
+| 銅 | 小規模事件（個人、一村一鎮） |
+| 鐵 | 中規模事件（一個勢力、一座城） |
+| 金 | 大規模事件（數個勢力、一個區域） |
+| 白銀 | 天下規模，最高級。改變天下格局的重大達成；角色或勢力達成長期目的時觸發。達成時玩家可選擇結束遊戲 |
 
 ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件、主角可如何影響、結算要點。
 
@@ -118,7 +120,7 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 派 | `fac_gaibang` 丐幫、`fac_baicao` 百草谷、`fac_jubao` 聚寶樓、`fac_yuyi` 羽衣樓、`fac_biaohang` 天下鏢行、`fac_baibing` 百兵谷、`fac_feiyan` 飛燕幫、`fac_jing` 鯨幫、`fac_lulin` 綠林盟（暫名）、`fac_yeyu` 夜雨樓（暫名） |
 | 門 | `fac_fengchi` 鳳池府、`fac_mingzhong` 鳴鐘山莊、`fac_wuyi` 烏衣園、`fac_qinxin` 琴心苑、`fac_chiwu` 尺五莊、`fac_dingxi` 定西府、`fac_sangzi` 桑梓莊、`fac_cangfeng` 藏鋒山莊、`fac_jingu` 金谷園、`fac_yuexiu` 越秀山莊 |
 | 隱世 | `fac_jinglei` 驚雷谷、`fac_xuanbing` 玄冰淵 |
-| 朝堂（ID 為本文件新訂） | `fac_court` 朝廷、`fac_zhenyue` 鎮岳司；九鎮 `fac_zhen_qiuniu` 囚牛、`fac_zhen_yazi` 睚眥、`fac_zhen_chaofeng` 嘲風、`fac_zhen_pulao` 蒲牢、`fac_zhen_suanni` 狻猊、`fac_zhen_baxia` 霸下、`fac_zhen_bian` 狴犴、`fac_zhen_fuxi` 負屓、`fac_zhen_chiwen` 螭吻 |
+| 朝堂（ID 為本文件新訂） | `fac_court` 朝廷、`fac_zhenyue` 鎮岳司；九鎮 `fac_zhen_qiuniu` 囚牛（清商軍）、`fac_zhen_yazi` 睚眥（天雄軍）、`fac_zhen_chaofeng` 嘲風（定遠軍）、`fac_zhen_pulao` 蒲牢（靖海軍）、`fac_zhen_suanni` 狻猊（護國軍）、`fac_zhen_baxia` 霸下（保寧軍）、`fac_zhen_bian` 狴犴（天平軍）、`fac_zhen_fuxi` 負屓（崇文軍）、`fac_zhen_chiwen` 螭吻（奉義軍） |
 
 ### 3.3 勢力欄位
 
@@ -410,8 +412,6 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 
 | 編號 | 問題 |
 |---|---|
-| Q14 | 九鎮的正式名號 |
-| Q15 | 銅、鐵、金三級成就各對應什麼 |
 | Q17 | 序章的活動清單與耗時 |
 | Q19 | 隊友的加入與離隊條件、作用 |
 | Q21 | 勢力之間、NPC 之間的互動規則 |
