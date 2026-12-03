@@ -131,3 +131,22 @@
 | 不度陰山 | 武學 | 祁連宗親傳槍法，地中 | `bible/martial-arts.md` |
 | 將軍白髮 | 武學 | 祁連宗禁術，地上；燃燒壽元 | `bible/martial-arts.md` |
 | 失信 | 系統 | 主角答應的事未做到；觸發重信武學的代價（設計總綱 6.9） | 設計總綱 6.9 |
+| 五台清涼功 | 武學 | 五台宗心法，黃上 | `bible/martial-arts.md` |
+| 一葦渡江功 | 武學 | 五台宗輕功，黃中 | `bible/martial-arts.md` |
+| 伏虎羅漢拳 | 武學 | 五台宗拳，黃上 | `bible/martial-arts.md` |
+| 韋陀護法掌 | 武學 | 五台宗掌，黃上 | `bible/martial-arts.md` |
+| 護戒刀法 | 武學 | 五台宗刀，黃上 | `bible/martial-arts.md` |
+| 金剛降魔杵 | 武學 | 五台宗棍，黃上 | `bible/martial-arts.md` |
+| 四無量心功 | 武學 | 五台宗心法，玄上 | `bible/martial-arts.md` |
+| 香象渡河步 | 武學 | 五台宗輕功，玄下 | `bible/martial-arts.md` |
+| 不動明王拳 | 武學 | 五台宗拳，玄上 | `bible/martial-arts.md` |
+| 大悲救苦掌 | 武學 | 五台宗掌，玄中 | `bible/martial-arts.md` |
+| 無相般若刀 | 武學 | 五台宗刀，玄中 | `bible/martial-arts.md` |
+| 文殊獅吼棍 | 武學 | 五台宗棍，玄中 | `bible/martial-arts.md` |
+| 達摩面壁功 | 武學 | 五台宗心法，地上 | `bible/martial-arts.md` |
+| 金剛怒目拳 | 武學 | 五台宗拳，地中 | `bible/martial-arts.md` |
+| 菩薩低眉刀 | 武學 | 五台宗刀，地中 | `bible/martial-arts.md` |
+| 千手觀音掌 | 武學 | 五台宗掌，地中 | `bible/martial-arts.md` |
+| 瘋魔禪杖 | 武學 | 五台宗棍，地中 | `bible/martial-arts.md` |
+| 大雷音掌 | 武學 | 五台宗鎮派絕學，掌，天下 | `bible/martial-arts.md` |
+| 無間修羅功 | 武學 | 五台宗禁術，心法，地上 | `bible/martial-arts.md` |
