@@ -9,7 +9,7 @@
 | `home/` | 家中成長期與家族事件 | `ev_home_` |
 | `world/` | 世界時間線上的干涉點 | `ev_world_` |
 | `character/` | 角色主動事件、命運線、轉變事件 | `ev_character_` |
-| `sect/` | 宗門路線事件（七宗、九派） | `ev_sect_` |
+| `sect/` | 宗門路線事件（九宗、十派） | `ev_sect_` |
 | `clan/` | 世家路線事件（十門） | `ev_clan_` |
 | `retainer/` | 門客路線事件（九鎮） | `ev_retainer_` |
 | `office/` | 官府路線事件（鎮岳司） | `ev_office_` |

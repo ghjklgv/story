@@ -5,7 +5,7 @@ status: template
 
 設定順序：先定核心武學與其代價（`martial-arts.md`），再推導門規與行事。
 
-各類勢力的詳細條目：七宗見 `sects.md`，九派見 `schools.md`；十門、朝堂勢力待建。
+各類勢力的詳細條目：九宗見 `sects.md`，十派見 `schools.md`；十門、朝堂勢力待建。
 
 ## 勢力一覽
 
