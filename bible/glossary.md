@@ -120,3 +120,14 @@
 | 掛劍 | 武學 | 祁連宗劍法，地上 | `bible/martial-arts.md` |
 | 長河落日 | 武學 | 祁連宗鎮派絕學，天下 | `bible/martial-arts.md` |
 | 孤城萬仞 | 武學 | 韓燼守槐里時頓悟的刀法 | `bible/martial-arts.md` |
+| 沙磧步 | 武學 | 祁連宗外門輕功，黃中 | `bible/martial-arts.md` |
+| 烽子刀 | 武學 | 祁連宗外門刀法，黃上 | `bible/martial-arts.md` |
+| 隴頭劍 | 武學 | 祁連宗外門劍法，黃上 | `bible/martial-arts.md` |
+| 白草槍 | 武學 | 祁連宗外門槍法，黃上 | `bible/martial-arts.md` |
+| 陽關三疊 | 武學 | 祁連宗內門心法，玄中 | `bible/martial-arts.md` |
+| 醉臥沙場 | 武學 | 祁連宗內門劍法，玄中；醉劍 | `bible/martial-arts.md` |
+| 飛將 | 武學 | 祁連宗親傳輕功，地下 | `bible/martial-arts.md` |
+| 胡天八月 | 武學 | 祁連宗親傳刀法，地中 | `bible/martial-arts.md` |
+| 不度陰山 | 武學 | 祁連宗親傳槍法，地中 | `bible/martial-arts.md` |
+| 將軍白髮 | 武學 | 祁連宗禁術，地上；燃燒壽元 | `bible/martial-arts.md` |
+| 失信 | 系統 | 主角答應的事未做到；觸發重信武學的代價（設計總綱 6.9） | 設計總綱 6.9 |
