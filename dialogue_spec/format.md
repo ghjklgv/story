@@ -67,6 +67,7 @@ else:
 | `fac_` | 勢力狀態 | int／enum | `fac_xxx_attitude` |
 | `ws_` | 世界狀態 | bool／enum | `ws_xxx_alive` |
 | `ma_` | 武學層數與熟練等級 | 層數 `ma_xxx_layer`：int 0～總層數+1（總層數+1 為心隨意轉）；等級 `ma_xxx_level`：int 0～4（0 未學、1 入門、2 精通、3 圓滿、4 心隨意轉），由程式依層數計算，只讀 | `ma_xxx_layer`、`ma_xxx_level` |
+| `skill_` | 生活技能 | int 1～999 | `skill_liandan`（煉丹） |
 | `stat_` | 數值（非性格） | int | 基礎數值 `stat_liliang`、`stat_minjie`、`stat_gengu_xian`、`stat_gengu_hou`、`stat_yizhi`、`stat_wuxing`；江湖閱歷 `stat_jianghu`；內力 `stat_neili_yang`、`stat_neili_yin`、`stat_neili_he`。總根骨 `stat_gengu`、內力上限 `stat_neili_max` 由程式計算，只讀不寫 |
 | `look_` | 外觀特徵 | bool／enum | `look_player_black_nails` |
 | `hide_` | 遮掩部位（hands／face／eyes／hair／body／aura） | bool | `hide_player_hands` |

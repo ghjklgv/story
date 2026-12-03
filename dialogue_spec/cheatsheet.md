@@ -24,7 +24,8 @@
 | 依性格換語氣 | `dominant_trait` | `if dominant_trait == "temper+":` |
 | 性格門檻選項 | `trait_` | `- 當場廢他一臂 [if trait_mercy >= 50]` |
 | 江湖閱歷門檻 | `stat_jianghu` | `[if stat_jianghu >= 40]` |
-| 基礎數值門檻 | `stat_liliang`、`stat_minjie`、`stat_gengu`、`stat_yizhi`、`stat_wuxing` | `[if stat_liliang >= 60]` |
+| 基礎數值門檻 | `stat_liliang`、`stat_minjie`、`stat_gengu`、`stat_yizhi`、`stat_wuxing` | `[if stat_liliang >= 300]` |
+| 生活技能門檻 | `skill_` | `[if skill_yishu >= 200]`（醫術） |
 | 武學程度 | `ma_xxx_level`（0 未學～4 心隨意轉） | `if ma_xxx_level >= 2:` |
 | NPC 對主角的態度 | `aff_`（好感）、`res_`（敬重）、`lov_`（情意）、`grd_`（恩怨） | `if aff_xxx >= 50:` |
 | NPC 記得的事 | `mem_` | `if mem_xxx_saved_sister:` |
@@ -54,7 +55,8 @@
 |---|---|
 | 性格門檻（預設） | ±40 |
 | 關係軸 | 好感、敬重、恩怨 -100～100；情意 0～100 |
-| 基礎數值 | 1～100，常人 20～40 |
+| 基礎數值 | 力量、敏捷、根骨 1～999；意志、悟性 1～100 |
+| 生活技能 | 各 1～999，`skill_` 前綴 |
 | 江湖閱歷 | 0～19 初出茅廬、20～39 略有見識、40～59 老江湖、60～79 見多識廣、80～100 洞若觀火 |
 | 熟練等級 | 入門（1～3 層）、精通（4～6）、圓滿（7～9）、心隨意轉（九層之上） |
 | 品級 | 黃、玄、地、天，各分下中上；品級值 1～12 |

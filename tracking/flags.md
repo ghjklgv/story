@@ -20,9 +20,9 @@
 | `player_given` | string | — | 開局自訂 | 主角的名；姓固定為鄭 |
 | `player_zi` | string | — | 開局自訂 | 主角的字 |
 | `stat_jianghu` | int | 0～100 | 0（家中成長期可能調整） | 江湖閱歷 |
-| `stat_liliang` | int | 1～100 | 開局擲骰＋問答＋喜好 | 力量 |
-| `stat_minjie` | int | 1～100 | 開局擲骰＋問答＋喜好 | 敏捷 |
-| `stat_gengu_xian` | int | 1～100 | 開局擲骰＋問答＋喜好 | 先天根骨 |
+| `stat_liliang` | int | 1～999 | 開局擲骰＋問答＋喜好 | 力量 |
+| `stat_minjie` | int | 1～999 | 開局擲骰＋問答＋喜好 | 敏捷 |
+| `stat_gengu_xian` | int | 1～999 | 開局擲骰＋問答＋喜好 | 先天根骨 |
 | `stat_gengu_hou` | int | 0～上限 | 0 | 後天根骨，上限由先天根骨決定 |
 | `stat_gengu` | int | — | 程式計算 | 總根骨（先天＋後天），只讀 |
 | `stat_yizhi` | int | 1～100 | 開局擲骰＋問答＋喜好 | 意志 |
@@ -31,6 +31,7 @@
 | `stat_neili_yin` | int | 0～上限 | 0 | 陰柔內力 |
 | `stat_neili_he` | int | 0～上限 | 0 | 陰陽融合內力 |
 | `stat_neili_max` | int | — | 程式計算 | 內力上限，依根骨，只讀 |
+| `skill_` | int | 1～999 | 依家中成長期 | 生活技能，各項見設計總綱 5.12 |
 | `dominant_trait` | enum | `"軸名+"`／`"軸名-"`／`"none"` | 程式計算 | 最突出的性格軸 |
 
 ## 登記表
