@@ -1,0 +1,37 @@
+# event: rum_003
+# location: loc_huaili
+# characters: player, npc_merchant, npc_old_soldier, zheng-shouzhuo
+# purpose: 傳聞：拓跋烈與韋氏撕破臉；亂世將至的預警，可勸家人預作準備
+# status: L2
+
+~ start
+
+narrator: [bgm=inn]客棧。北邊來的客商一桌一桌換著喝酒，說的都是同一件事。
+npc_merchant: [expr=neutral]河北那個胡將，跟京裡的國舅爺撕破臉了。
+npc_merchant: 朝廷下旨召他入京，他說病了，起不來床。可我走的時候，天雄軍在河北到處徵兵屯糧，哪像病了？
+npc_merchant: 要我說，明年北邊要出大事。有親戚在南邊的，早點走。
+set stat_jianghu += 5
+set flag_rum_003_heard = true
+if flag_learned_shahe:
+	narrator: 角落裡一個缺了左手的老兵，聽到「天雄軍」三個字，冷笑了一聲。
+	npc_old_soldier: [expr=neutral]拓跋烈的兵？早年在隴右，幹的都是沒本錢的買賣。
+	npc_old_soldier: 扮成馬賊，搶完了一把火燒乾淨——你問我怎麼知道？我在沙河堡外頭，撿過他們掉的軍牌。
+	set flag_shahe_army_clue = true
+if player_sect == "none":
+	- 回家勸爹娘，早做準備。
+		zheng-shouzhuo: [expr=憂心]北邊的事……離咱們還遠吧？
+		- 「囤糧，加固院牆，再託人問問南邊的親戚。」
+			set flag_prepared_home = true
+			set aff_zheng_shouzhuo += 5
+			zheng-shouzhuo: [expr=憂心]……也好。聽你的。
+		- 「沒事，我隨口說說。」
+			narrator: 父親點點頭，回去看帳本了。
+	- 只當是酒話。
+		narrator: 客商們又換了一桌，說起了揚州的鹽價。
+else:
+	- 寫信回家，勸爹娘早做準備。
+		set flag_prepared_home = true
+		do Game.send_letter("ltr_player_warn_001", "20")
+	- 只當是酒話。
+		narrator: 客商們又換了一桌，說起了揚州的鹽價。
+=> END

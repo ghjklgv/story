@@ -100,3 +100,4 @@
 | 2026-12-03 | `characters/han-jin.md`；`bible/home.md`；名詞表 | 韓燼的過去定為守城之諾：元年前十年在隴右沙河堡許諾守城，為救妻兒棄守，全城遭屠、妻兒亦亡；自廢右腿；馬賊實為拓跋烈所部 | 總編劇選定 | 序章、胡將作亂主線、祁連宗 |
 | 2026-12-03 | `events/` 新增序章事件 16 個（L2）；flags；`bible/home.md`；進度 | 序章事件展開到 L2：開蒙、擇徒網、持令牌上山、了結一架、旱年開倉、蝗過流民來、鐵匠的手、爐火傳刀、祁連來人、國喪、族田、石家的冬天、槐里烽火與三則傳聞；新增鄉里人望 `home_renwang` 等序章旗標 | 總編劇同意展開 | 序章 |
 | 2026-12-03 | `script/home/ev_home_001.dialogue`；劇本格式；速查表；flags；角色卡；事件檔 | 第一份劇本正文：開蒙。訂定規則：變數名稱中的角色 ID 以底線取代連字號，並全面修正既有變數 | 總編劇同意試寫 | 劇本、變數 |
+| 2026-12-03 | `script/` 序章劇本 16 份；劇本格式；數據架構；flags；泛用 NPC | 序章 16 個事件全部寫成劇本正文（L2）；新增系統呼叫 battle_result、sect_exam、assign_gifted_sect、adjust_home、learn_martial、request_leave、leave_granted、resolve_prologue；新增戰鬥 ID 前綴 `bt_`；登記 17 個泛用 NPC | 總編劇同意文風後續寫 | 序章、劇本 |

@@ -1,0 +1,51 @@
+# event: ev_world_002
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, npc_gaibang_liu, npc_refugee_woman, npc_county_wei
+# purpose: 蝗過流民來；結識丐幫，學會「官府靠不住」或「狠心才能守住家」
+# status: L2
+
+~ start
+
+if player_sect != "none":
+	narrator: 山上收到家書：「北邊鬧蝗，鎮上來了些外鄉人，家中無事，勿念。」
+	set flag_ev_world_002_done = true
+	=> END
+narrator: [bgm=locust][sfx=locust_swarm]第三年，入夏。天邊先是一片黃雲，接著整個天都暗了。
+narrator: 蝗蟲過境三天。三天後，鎮口的路上全是人，拖家帶口，從北邊來。
+npc_refugee_woman: [expr=neutral]求求您……孩子三天沒吃了……
+narrator: 人群裡有個缺了顆門牙的漢子，腰上繫著三個繩結，手裡端著一隻破碗，正一個個替流民排隊。
+npc_gaibang_liu: [expr=smile]排好排好，鄭善人家的粥，誰插隊誰沒得喝！
+if home_granary_choice == "open":
+	zheng-shouzhuo: [expr=憂心]倉裡……只夠再施十天了。
+else:
+	zhou-shi: [expr=精明]把門閂上。這麼多人，開了門就關不上了。
+- 到鎮口幫著施粥。
+	set trait_mercy -= 10
+	set rep_fac_gaibang += 20
+	set stat_jianghu += 10
+	set flag_met_gaibang = true
+	do Game.adjust_home("granary", -10)
+	npc_gaibang_liu: [expr=smile]小{{p_hero}}，你家的粥稀了點，不過心意是稠的。
+	npc_gaibang_liu: 我叫破碗老六。哪天在外頭混不下去了，報我的名字，丐幫的兄弟給你一口飯。
+- 關上門，守住自家。
+	set trait_mercy += 10
+	set rep_fac_gaibang -= 20
+	set home_renwang -= 20
+	set flag_drove_refugees = true
+	narrator: [sfx=door_bar]門閂落下。那天夜裡，有人往鄭家院牆上扔石頭。
+- 去縣城請縣尉來維持秩序。 [if trait_order <= -20]
+	set trait_order -= 5
+	set flag_called_wei = true
+	narrator: 縣尉帶了四個衙役來。秩序是有了，衙役順手向每戶流民收了五文「安置錢」。
+	npc_county_wei: [expr=neutral]鄭家的孩子，你報官報得好。本官記你一功。
+	narrator: 流民們看{{player_given}}的眼神，從那天起就變了。
+- 跟著破碗老六，看他怎麼「討飯」。
+	set trait_order += 5
+	set rep_fac_gaibang += 10
+	set stat_jianghu += 15
+	set flag_gaibang_tour = true
+	set flag_met_gaibang = true
+	narrator: 老六帶著{{player_given}}走了一整天：哪家酒樓後門的剩菜最乾淨、哪座廟的和尚心最軟、哪個衙役收了錢會辦事。
+	npc_gaibang_liu: [expr=smile]討飯也是門學問。學會了，天底下就餓不死你。
+set flag_ev_world_002_done = true
+=> END

@@ -1,0 +1,59 @@
+# event: ev_home_002
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, npc_clan_steward
+# purpose: 宗家收族田；宗家態度隨主角處境而變
+# status: L2
+
+~ start
+
+if player_sect != "none":
+	=> letter
+narrator: [bgm=tension_home]第六年。一輛騾車停在鄭家門口，下來一個穿綢衫的中年人，手裡捧著一只木匣。
+npc_clan_steward: [expr=smile]守拙兄，別來無恙。
+zheng-shouzhuo: [expr=強忍]……三管事，裡面請。
+narrator: 木匣裡是族譜和一疊地契。
+npc_clan_steward: [expr=smile]這幾年年景，族裡都知道。族長的意思，旁支的族田先收回莊上代管，等年景好了再說。
+npc_clan_steward: 守拙兄，族裡也是為你好。你守得住嗎？
+zheng-shouzhuo: [expr=強忍]……族裡說的是。
+zhou-shi: [expr=精明]田契上寫的是鄭守拙三個字，不是桑梓莊。
+npc_clan_steward: [expr=neutral]弟妹，話不能這麼說。
+if player_sect != "none":
+	npc_clan_steward: [expr=smile]喲，聽說府上出了個上山學藝的？哪一宗？好啊，好啊。族長一定歡喜。
+narrator: 屋裡的人，都看向{{player_given}}。
+- 「三管事，鎮上的佃戶，可都還記著我家開倉的事。」 [if home_renwang >= 40]
+	set trait_guile -= 5
+	set aff_zheng_shouzhuo += 10
+	narrator: 第二天，三十多戶佃戶按了手印，聯名作保：鄭家的田，鄭家種得好。
+	npc_clan_steward: [expr=neutral]……既然鄉親們這麼說，那就再看看。
+	set home_clan_land = "kept"
+- 「我在山上學藝，宗門的師長常說，族中和睦最要緊。」 [if player_sect != "none"]
+	set trait_guile += 5
+	set rep_fac_sangzi += 10
+	npc_clan_steward: [expr=smile]說得好，說得好。那……就先收一半，算是族裡替你們分擔。
+	set home_clan_land = "half"
+- 翻出族譜和當年的分家文書，一條一條對。 [if skill_wenmo >= 150]
+	set trait_guile += 5
+	narrator: 分家文書上寫得明白：此田永屬守拙一房，宗家不得干預。落款是上一任族長的私印。
+	npc_clan_steward: [expr=neutral]……這文書，守拙兄收得倒好。
+	narrator: 三管事走時，臉上的笑沒了。
+	set home_clan_land = "kept"
+	set rep_fac_sangzi -= 10
+- 抄起門後的木棍：「出去。」 [if trait_temper >= 30]
+	set trait_temper += 10
+	set rep_fac_sangzi -= 30
+	npc_clan_steward: [expr=angry]好，好！鄭守拙，你教出來的好孩子！
+	zheng-shouzhuo: [expr=憂心]{{player_given}}！放下！
+	set home_clan_land = "lost_hostile"
+- 不說話。
+	narrator: 父親在地契上按了手印。母親轉身進了內室，一整天沒出來。
+	set home_clan_land = "lost"
+set flag_ev_home_002_done = true
+=> END
+
+~ letter
+
+narrator: 山上收到家書。
+zhou-shi: [expr=強笑]（信）族裡來人，商量田的事，已妥。家中一切安好，勿念。
+set home_clan_land = "half"
+set flag_ev_home_002_done = true
+=> END

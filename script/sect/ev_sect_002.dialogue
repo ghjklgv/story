@@ -1,0 +1,60 @@
+# event: ev_sect_002
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, zheng-he, npc_roadside_swindler, npc_sect_examiner
+# purpose: 持令牌離家上山；路途即事件；考核決定入門與否
+# status: L2
+
+~ start
+
+narrator: [bgm=farewell]出發那天，霧還沒散。
+zhou-shi: [expr=心疼]乾糧、銀子、換洗衣裳，都在包袱裡。銀子分兩處放，一處在鞋底。
+zheng-shouzhuo: [expr=強忍]去吧。考不上就回來，家裡有飯吃。
+narrator: 走到鎮口老槐樹下，身後有人在喊。
+zheng-he: [enter=left][expr=擔心]{{p_sibling}}！{{p_sibling}}要記得回來！
+- 回頭，用力揮手。
+	set trait_heart -= 5
+	set aff_zheng_he += 5
+	narrator: 小妹站在樹下，一直揮到看不見。
+- 不回頭。
+	set trait_heart += 5
+	narrator: 腳步沒停。過了石橋，才敢抹一把臉。
+set flag_ev_sect_002_left = true
+do Game.advance_time("day", 15)
+=> road
+
+~ road
+
+narrator: 走了半個月，路邊一座茶棚。一個穿綢衫的中年人湊過來，眼睛盯著包袱上露出的木牌一角。
+npc_roadside_swindler: [expr=smile]小{{p_hero}}是要上山考核？巧了，在下有一本山上考題的抄本，一兩銀子，保你考過。
+- 掏錢買。 [if money >= 1000]
+	set money -= 1000
+	set stat_jianghu += 10
+	narrator: 那本冊子翻開，前三頁抄的是《千字文》，後面全是白紙。人早就不見了。
+- 「真有抄本，你自己怎麼不去考？」
+	set trait_guile += 5
+	set stat_jianghu += 5
+	npc_roadside_swindler: [expr=neutral]……小孩子家，嘴倒厲害。
+- 不理他，喝完茶就走。
+	set trait_temper -= 5
+	set stat_jianghu += 5
+=> exam
+
+~ exam
+
+narrator: [bgm=sect_gate]山門到了。
+npc_sect_examiner: [expr=neutral]令牌。
+narrator: 考核整整三天：挑水上山、站樁、答問、和同來的孩子過招。
+if Game.sect_exam(player_token) == "pass":
+	npc_sect_examiner: [expr=neutral]留下吧。明日卯時，到外院報到。
+	set player_sect = player_token
+	set player_token = "used"
+	narrator: 那天夜裡，{{player_given}}躺在通鋪上，想起家裡的老槐樹。
+	do Game.send_letter("ltr_home_001", "30")
+	=> END
+else:
+	npc_sect_examiner: [expr=neutral]根基不夠。回去吧。
+	set player_token = "used"
+	narrator: 回家的路，比來時短。
+	do Game.advance_time("day", 15)
+	zhou-shi: [expr=強笑]回來了？回來好，回來好。先吃飯。
+	=> END

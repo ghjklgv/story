@@ -1,0 +1,63 @@
+# event: ev_character_004
+# location: loc_huaili
+# characters: player, han-jin, npc_qilian_elder_brother, npc_qilian_younger_sister
+# purpose: 祁連來人，要帶韓燼回去問罪；主角決定他的去留，並可能聽到沙河堡的真相
+# status: L2
+
+~ start
+
+narrator: [bgm=tension_01]鎮口來了兩個外鄉人，一男一女，披風上落滿了塵土，腰間都掛著刀。
+npc_qilian_elder_brother: [expr=neutral]打聽一下，這裡有沒有一個跛腳的鐵匠？
+if flag_saw_han_portrait and not flag_told_on_han:
+	=> warn_choice
+=> confront
+
+~ warn_choice
+
+narrator: {{player_given}}認得那種刀——和老韓布包裡那把，是一樣的形制。
+- 搶在他們前頭，跑去鐵匠鋪報信。
+	han-jin: [expr=沉默]……你看過那張畫像了？
+	han-jin: 走不走，不是你該操心的事。
+	narrator: 可他還是收拾了一個包袱。天黑前，鐵匠鋪的門從外頭鎖上了。
+	set ws_han_fate = "fled"
+	set en_han_jin += 20
+	set trait_guile += 5
+	set flag_ev_character_004_done = true
+	=> END
+- 不管，看他們怎麼辦。
+	=> confront
+
+~ confront
+
+narrator: 鐵匠鋪前。老韓沒有逃，坐在門檻上，膝上橫著那把舊刀。
+npc_qilian_elder_brother: [expr=neutral]韓燼。沙河堡三百口人，等你回去給個交代。
+han-jin: [expr=沉默]我等這一天，等了十年。
+if flag_han_teaches:
+	npc_qilian_younger_sister: [expr=surprised]師兄，那孩子……剛才站的是祁連的刀樁。
+	npc_qilian_elder_brother: [expr=neutral]你連本門刀法都敢私傳？
+- 擋在鋪子前：「他在槐里十年，沒害過一個人。」
+	set trait_temper += 5
+	set trait_mercy -= 5
+	set en_han_jin += 15
+	set rep_fac_qilian -= 10
+	if stat_mingsheng >= 50 or trait_temper >= 40:
+		npc_qilian_younger_sister: [expr=neutral]……師兄，一個孩子都敢擋在前頭。
+		npc_qilian_elder_brother: [expr=neutral]韓燼，看在這孩子的份上，今天我們不動手。宗門那邊，我自會回稟。你好自為之。
+		set ws_han_fate = "defended"
+	else:
+		han-jin: [expr=沉默]讓孩子回去。我跟你們走。
+		set ws_han_fate = "taken"
+- 「沙河堡……到底發生了什麼？」 [if flag_asked_han_promise]
+	npc_qilian_younger_sister: [expr=neutral]他答應全城的人守住城門，等援軍。半夜，他自己跑了。
+	npc_qilian_younger_sister: 天亮時城破了。三百口人，一個沒剩。
+	han-jin: [expr=沉默]……那夥馬賊，用的是軍中的陣法。
+	npc_qilian_elder_brother: [expr=neutral]那又如何？是你跑了。
+	set flag_learned_shahe = true
+	set stat_jianghu += 20
+	narrator: 老韓站起來，把刀交到祁連弟子手上。
+	set ws_han_fate = "taken"
+- 不插手。
+	narrator: 老韓站起來，把刀交到祁連弟子手上。走過{{player_given}}身邊時，他停了一下，什麼也沒說。
+	set ws_han_fate = "taken"
+set flag_ev_character_004_done = true
+=> END

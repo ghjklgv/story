@@ -104,9 +104,31 @@
 | `flag_escorted_family` | bool | false | ev_world_004 | 成年後 | 護家人南逃 |
 | `flag_saved_deeds` | bool | false | ev_world_004 | 成年後 | 搶出地契族譜 |
 | `flag_saved_children` | bool | false | ev_world_004 | 成年後 | 帶鄉里孩子躲進後山 |
+| `player_gifted_sect` | enum | none | ev_sect_001 | ev_sect_001 | 天賦出眾時上門的宗門 ID |
+| `ws_shitou_sect` | enum | none | ev_sect_001 | ev_character_005 | 主角推薦石頭去的宗門：fac_taishan／fac_heming |
+| `ws_shitou_path` | enum | none | ev_character_005 | 成年重逢 | 石頭的去處：fac_lulin／fac_yuyi／fac_taishan／fac_heming／fac_yeyu |
+| `flag_shahe_army_clue` | bool | false | rum_003 | 成年後 | 老兵說出拓跋烈的兵扮馬賊的線索 |
+| `flag_rushed_home` | bool | false | ev_world_004 | ev_world_004 | 在宗門的主角第 8 年趕回槐里 |
+| `flag_left_sect_unauthorized` | bool | false | ev_world_004 | 成年後宗門事件 | 私自下山 |
+| `flag_ev_sect_001_done` | bool | false | ev_sect_001 | — | 事件完成 |
+| `flag_ev_character_001_done` | bool | false | ev_character_001 | — | 事件完成 |
+| `flag_ev_world_001_done` | bool | false | ev_world_001 | — | 事件完成 |
+| `flag_ev_world_002_done` | bool | false | ev_world_002 | — | 事件完成 |
+| `flag_ev_character_002_done` | bool | false | ev_character_002 | — | 事件完成 |
+| `flag_ev_character_003_done` | bool | false | ev_character_003 | — | 事件完成 |
+| `flag_ev_character_004_done` | bool | false | ev_character_004 | — | 事件完成 |
+| `flag_ev_world_003_done` | bool | false | ev_world_003 | — | 事件完成 |
+| `flag_ev_home_002_done` | bool | false | ev_home_002 | — | 事件完成 |
+| `flag_ev_character_005_done` | bool | false | ev_character_005 | — | 事件完成 |
+| `flag_ev_world_004_done` | bool | false | ev_world_004 | — | 事件完成 |
 
 ## 系統呼叫 ID
 
 | ID | 類型 | 使用事件 | 說明 |
 |---|---|---|---|
-| | 戰鬥／傳聞／書信／江湖錄／頓悟 | | |
+| `bt_shitou_final` | 戰鬥 | ev_character_001 | 序章簡易徒手戰：與石頭了結一架 |
+| `bt_huaili_gate` | 戰鬥 | ev_world_004 | 與韓燼守槐里鎮口 |
+| `ltr_home_001` | 書信 | ev_sect_002 | 入門後第一封家書 |
+| `ltr_player_warn_001` | 書信 | rum_003 | 主角寫信勸家人預作準備 |
+| `ma_qilian_blade` | 武學（暫定 ID） | ev_character_003 | 韓燼傳授的祁連宗刀法，條目待建 |
+| `ev_home_003` | 事件（待建） | ev_world_004 | 成年，決定去向 |

@@ -189,6 +189,13 @@ else:
 | `do Game.achieve("成就ID")` | 達成成就；白銀成就會詢問玩家是否結束遊戲 |
 | `do Game.npc_line(角色ID, "欄位")` | 通用行動模板中取用角色台詞（角色卡第 12 節）；無則用模板通用台詞 |
 | `Game.sees("觀察者ID", "外觀特徵")` | 判定觀察者是否看見主角某外觀特徵，回傳值見第 6 節 |
+| `Game.battle_result()` | 上一場戰鬥的結果：`"win"`／`"lose"`／`"draw"` |
+| `Game.sect_exam("宗門ID")` | 宗門考核判定，回傳 `"pass"`／`"fail"`；考核內容依勢力條目「收徒標準」 |
+| `do Game.assign_gifted_sect()` | 天賦出眾時，依主角數值指定上門的宗門，寫入 `player_gifted_sect` |
+| `do Game.adjust_home("項目", 百分比)` | 依百分比增減家業（`granary` 存糧、`land` 田畝等）；家中細節不顯示給玩家 |
+| `do Game.learn_martial("武學ID", 層數)` | 學得武學到指定層數，並記錄取得來源 |
+| `do Game.request_leave("宗門ID")`、`Game.leave_granted()` | 向宗門請假下山，及是否獲准 |
+| `do Game.resolve_prologue("選擇")` | 序章終局結算：依序章累積狀態與終局選擇，決定家人遭遇與槐里狀態 |
 
 新增系統呼叫須先在本表登記。
 

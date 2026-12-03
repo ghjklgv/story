@@ -1,0 +1,44 @@
+# event: ev_character_002
+# location: loc_huaili
+# characters: player, han-jin, npc_bandit
+# purpose: 撞見老韓出手；老韓的秘密從此握在主角手上
+# status: L2
+
+~ start
+
+narrator: [bgm=night_village]第三年秋。白天傳來消息：芒碭山的人劫了北邊的張家莊。
+narrator: 夜裡，鐵匠鋪的爐火早熄了。後巷有人在說話。
+npc_bandit: [expr=smile]……槐里這破地方，聽說鄭家倉裡還有糧。
+npc_bandit: 先摸清路，過兩天帶兄弟們——
+narrator: [sfx=iron_hit]一聲悶響。說話的人抱著手臂跪倒在地。
+narrator: 巷口站著一個高大的身影，右腿微跛，手裡拎著一根燒火用的鐵棍。
+han-jin: [expr=殺氣]滾回芒碭山。下回不是手。
+narrator: 剩下兩個嘍囉架起同伴，跌跌撞撞跑了。
+narrator: 老韓轉身，正對上躲在牆角的{{player_given}}。
+han-jin: [expr=沉默]……看見什麼了？
+- 「你到底是什麼人？」
+	set trait_temper += 5
+	set aff_han_jin -= 5
+	set res_han_jin += 5
+	set flag_asked_han = true
+	han-jin: [expr=不耐]打鐵的。
+	narrator: 他走了。那之後，{{player_given}}來拉風箱時，他會多看兩眼。
+- 「我什麼都沒看見。」
+	set trait_temper -= 5
+	set aff_han_jin += 15
+	set mem_han_jin_kept_secret = true
+	han-jin: [expr=沉默]……嗯。
+	narrator: 第二天，鎮上都在傳，巷口躺過一個斷了手的外鄉人，說是山神顯靈。{{player_given}}一個字也沒說。
+- 回家告訴爹。
+	set trait_order -= 5
+	set aff_han_jin -= 20
+	set res_han_jin -= 10
+	set flag_told_on_han = true
+	narrator: 父親當晚就去了鐵匠鋪，回來後一言不發。過了幾天，鎮上的人開始繞著鐵匠鋪走。
+- 「教我。」 [if aff_han_jin >= 20]
+	set trait_order += 5
+	set flag_begged_han = true
+	han-jin: [expr=不耐]打鐵的不教拳。滾。
+	narrator: 他沒有說不教刀。
+set flag_ev_character_002_done = true
+=> END

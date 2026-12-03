@@ -1,0 +1,107 @@
+# event: ev_world_004
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, zheng-he, han-jin, npc_bandit
+# purpose: 序章終局：戰火燒到槐里；序章累積決定家人的遭遇，主角成年
+# status: L2
+
+~ start
+
+if player_sect != "none" and not flag_rushed_home:
+	=> far_away
+narrator: [bgm=war_01]第八年。拓跋烈在河北起兵，打出「清君側、誅韋氏」的旗號，一路南下。
+narrator: 北邊的人往南逃，南邊的路上全是北邊的人。流民和芒碭山的綠林，趁亂一起動了。
+narrator: [sfx=war_drum]這天傍晚，鎮北的天燒紅了一片。
+zheng-shouzhuo: [expr=憂心]是張家莊……下一個就是咱們。
+if flag_prepared_home:
+	narrator: 半個月前，家裡已經把一半的糧食和小妹送去了南邊的舅家。院牆也加高了三尺。
+if home_renwang >= 40:
+	narrator: 鎮上的青壯，拿著鋤頭扁擔，自己聚到了鄭家門口。
+=> choice
+
+~ choice
+
+if ws_han_fate == "defended":
+	narrator: 鎮口老槐樹下，站著一個高大的身影。右腿微跛，手裡是那把漆都掉光了的刀。
+	han-jin: [expr=沉默]十年前我跑過一次。
+- 跟老韓一起守鎮口。 [if ws_han_fate == "defended"]
+	=> hold_gate
+- 護著爹娘和小妹，往南邊逃。
+	=> escort
+- 衝回宅院，把地契和族譜搶出來。
+	=> deeds
+- 帶鎮上的孩子躲進後山。
+	=> children
+
+~ hold_gate
+
+set trait_temper += 10
+set trait_mercy -= 5
+set res_han_jin += 30
+set flag_held_gate = true
+han-jin: [sfx=blade_draw][expr=殺氣]這一回，韓某說到做到。
+narrator: 那一夜，槐里鎮口的火光，燒到天亮。
+do Game.start_battle("bt_huaili_gate")
+do Game.resolve_prologue("hold_gate")
+=> end_prologue
+
+~ escort
+
+set trait_heart -= 10
+set aff_zheng_shouzhuo += 10
+set aff_zhou_shi += 10
+set aff_zheng_he += 10
+set flag_escorted_family = true
+zheng-shouzhuo: [expr=強忍]帶你娘和妹妹走！別回頭！
+zheng-he: [expr=擔心]{{p_sibling}}！爹還沒跟上來！
+do Game.resolve_prologue("escort")
+=> end_prologue
+
+~ deeds
+
+set trait_guile += 5
+set flag_saved_deeds = true
+narrator: 帳房裡全是煙。地契在第二個抽屜，族譜在神龕後面。
+do Game.resolve_prologue("deeds")
+=> end_prologue
+
+~ children
+
+set trait_mercy -= 10
+set home_renwang += 20
+set flag_saved_children = true
+narrator: 十幾個孩子，一個牽一個，摸黑上了後山。最小的那個，是小妹。
+do Game.resolve_prologue("children")
+=> end_prologue
+
+~ far_away
+
+narrator: [bgm=war_01]第八年。消息傳上山：拓跋烈起兵，河南道大亂。
+narrator: 家書斷了。
+- 去求師長，准許下山回家。
+	do Game.request_leave(player_sect)
+	if Game.leave_granted():
+		set flag_rushed_home = true
+		=> start
+	else:
+		narrator: 師長說：山門有山門的規矩。
+		=> far_away_stay
+- 夜裡翻牆，私自下山。
+	set flag_rushed_home = true
+	set flag_left_sect_unauthorized = true
+	=> start
+- 留在山上。
+	=> far_away_stay
+
+~ far_away_stay
+
+narrator: 一個月後，終於來了一封信。不是母親的字。
+do Game.resolve_prologue("absent")
+=> end_prologue
+
+~ end_prologue
+
+narrator: [bgm=dawn]天亮了。
+narrator: 這一年，{{player_given}}十六歲。
+set flag_ev_world_004_done = true
+do Game.schedule_event("ev_home_003", "next")
+=> END

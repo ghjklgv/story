@@ -1,0 +1,22 @@
+# event: rum_002
+# location: loc_huaili
+# characters: player, npc_storyteller, npc_teahouse_guest
+# purpose: 傳聞：鎮岳司嚴辦祁連宗；預警祁連的人將到槐里
+# status: L2
+
+~ start
+
+narrator: [bgm=teahouse]茶館。說書人今天沒講故事，講的是新聞。
+npc_storyteller: [sfx=gavel]祁連宗的人又犯事了！這回在隴右殺了個縣令，鎮岳司動了真格，海捕文書貼滿了半個天下。
+npc_storyteller: 祁連的人，一諾千金；可要是諾言砸了，那就是千刀萬剮。
+- 聽下去（中層）
+	npc_teahouse_guest: [expr=neutral]我聽說，祁連自己也在清理門戶。宗門一亂，那些當年犯過事、躲起來的，一個個都被翻出來了。
+	set stat_jianghu += 5
+	set flag_rum_002_heard = true
+	if stat_jianghu >= 150 or mem_han_jin_kept_secret:
+		narrator: 出了茶館，客棧牆上貼著一張舊海捕畫像，紙都黃了。
+		narrator: 畫裡的人年輕、雙腿完好，眉眼卻像極了鐵匠鋪的老韓。
+		set flag_saw_han_portrait = true
+- 不聽了
+	narrator: 說書人的聲音追出門外：「……千刀萬剮！」
+=> END

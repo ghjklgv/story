@@ -1,0 +1,105 @@
+# event: ev_character_001
+# location: loc_huaili
+# characters: player, shi-tou, zheng-he, npc_village_kid
+# purpose: 石頭線收尾：老槐樹下了結一架，定下兩人關係的底子（石頭的性別不得透露）
+# status: L2
+
+~ start
+
+narrator: [bgm=village_summer]第二年，入夏。
+npc_village_kid: [expr=neutral]{{player_given}}，石頭讓我拿這個給你。
+narrator: 一塊拳頭大的石頭，上面用炭畫了個叉。
+npc_village_kid: 石頭說，明天日落，老槐樹下。打完這一架，以後誰也不欠誰。
+- 去。
+	=> fight
+- 不去。
+	=> refuse_absent
+
+~ fight
+
+narrator: [bgm=tension_kids]第二天日落。老槐樹下圍了一圈孩子，小妹擠在最前面。
+shi-tou: [expr=挑釁]還以為你不敢來。
+shi-tou: 鄭家的，今天打完，以後誰也不欠誰！
+- 擺開架子，正面打。
+	do Game.start_battle("bt_shitou_final")
+	if Game.battle_result() == "win":
+		=> win
+	elif Game.battle_result() == "lose":
+		=> lose
+	else:
+		=> draw
+- 「我不跟你打了。」 
+	=> refuse
+- 叫小妹去把石家大人喊來。 [if trait_guile >= 20]
+	=> trick
+
+~ win
+
+narrator: 石頭第三次被摔在地上，沒再爬起來，就那麼仰面躺著，喘氣。
+shi-tou: [expr=哭]……下回，下回我一定贏。
+narrator: 沒有下回了。兩個人都知道。
+set ws_shitou_fight = "win"
+set res_shi_tou += 15
+set aff_shi_tou += 5
+set trait_temper += 5
+set stat_liliang += 3
+=> after
+
+~ lose
+
+narrator: 一團黑乎乎的東西迎面飛來。{{player_given}}躲閃不及，糊了一臉。
+narrator: [sfx=crowd_laugh]圍觀的孩子笑倒一片。是牛糞，還熱著。
+shi-tou: [expr=齜牙]哈！說了今天要贏你！
+set ws_shitou_fight = "lose"
+set mem_shi_tou_dung_fight = true
+set aff_shi_tou += 10
+set stat_yizhi += 3
+=> after
+
+~ draw
+
+narrator: 打到天黑，誰也打不倒誰。最後兩個人一起躺在老槐樹下，滿身泥。
+shi-tou: [expr=挑釁]……你這細胳膊，也還行。
+narrator: 石頭從懷裡摸出兩顆棗子，扔過來一顆。
+set ws_shitou_fight = "draw"
+set aff_shi_tou += 15
+set res_shi_tou += 10
+set trait_heart -= 5
+=> after
+
+~ refuse
+
+shi-tou: [expr=挑釁]……你說什麼？
+player: 不打了。打了兩年，沒意思。
+narrator: 石頭盯著{{player_given}}看了半天，把手裡的石頭扔進了草叢。
+shi-tou: 沒種。
+set ws_shitou_fight = "refuse"
+set res_shi_tou -= 10
+set chou_shi_tou += 5
+set trait_temper -= 10
+=> after
+
+~ refuse_absent
+
+narrator: 第二天日落，{{player_given}}沒有去。
+narrator: 後來聽說，石頭在老槐樹下一直等到天黑。從那以後，在路上碰見，石頭總是繞道走。
+set ws_shitou_fight = "refuse"
+set res_shi_tou -= 10
+set chou_shi_tou += 10
+=> END
+
+~ trick
+
+narrator: 小妹一溜煙跑了。沒多久，石家大人提著掃帚趕來，揪住石頭的耳朵就往家拖。
+shi-tou: [expr=齜牙]鄭家的！你使詐！
+narrator: 圍觀的孩子散了，有人小聲說：「告狀精。」
+set ws_shitou_fight = "trick"
+set chou_shi_tou += 15
+set trait_guile += 10
+=> END
+
+~ after
+
+zheng-he: [expr=笑]{{p_sibling}}加油！石頭也加油！……咦，打完了？
+set flag_ev_character_001_done = true
+=> END

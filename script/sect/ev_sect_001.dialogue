@@ -1,0 +1,110 @@
+# event: ev_sect_001
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, shi-tou, npc_sect_scout, npc_sect_elder
+# purpose: 擇徒網經過臨渙縣；決定主角入不入宗門、入哪一宗，並開啟石頭的宗門去處
+# status: L2
+
+~ start
+
+narrator: [bgm=town_autumn]元年秋。臨渙縣城隍廟前搭了一座木台，台下擠滿了孩子和大人。
+narrator: 台上坐著幾個穿各色衣裳的年輕人，袖口繡著不同的山。
+npc_sect_scout: [expr=neutral]一個一個來！伸手，捏骨；看眼，問話。不合的回家，合的留下！
+zhou-shi: [expr=精明]……說是九宗的外門弟子，替山上找苗子。去試試，又不花錢。
+shi-tou: [enter=right][expr=挑釁]鄭家的也來了？你那細胳膊，人家看都不看。
+=> test
+
+~ test
+
+narrator: 輪到{{player_given}}。外門弟子捏了捏手腕、肩胛，又盯著眼睛看了半晌。
+if stat_gengu_xian >= 200 or stat_wuxing >= 80:
+	npc_sect_scout: [expr=surprised]……你等等。別走。
+	narrator: 那人轉身低聲和同伴說了幾句，同伴拔腿就往城外跑。
+	=> gifted
+else:
+	npc_sect_scout: [expr=neutral]根骨……尚可。
+	=> ordinary
+
+~ ordinary
+
+npc_sect_scout: 想入哪一宗？
+- 五台宗（佛，拳掌刀棍）
+	set player_token = "fac_wutai"
+- 鶴鳴宗（道，劍掌）
+	set player_token = "fac_heming"
+- 泰山宗（儒，劍）
+	set player_token = "fac_taishan"
+- 祁連宗（俠，刀劍槍）
+	set player_token = "fac_qilian"
+- 太白宗（法，劍刀槍）
+	set player_token = "fac_taibai"
+- 天柱宗（墨，刀拳掌槍棍）
+	set player_token = "fac_tianzhu"
+- 雲夢宗（縱橫兵家，劍拳掌）
+	set player_token = "fac_yunmeng"
+- 衡山宗（陰陽家，指掌）
+	set player_token = "fac_hengshan"
+- 羅浮宗（逍遙，劍腿）
+	set player_token = "fac_luofu"
+- 不要令牌，我留在家裡。
+	set player_token = "none"
+	set trait_heart -= 5
+	set aff_zheng_shouzhuo += 5
+	set aff_zhou_shi += 5
+	npc_sect_scout: [expr=neutral]隨你。下一個！
+	=> shitou
+if player_token != "none":
+	narrator: [sfx=token]一塊巴掌大的木牌遞過來，一面刻著山，一面刻著日子。
+	npc_sect_scout: 收好。十歲前持此牌到山門報到，過期作廢。到了山上考得過考不過，看你自己。
+	zhou-shi: [expr=心疼]去那麼遠……也罷，總比留在這鄉下強。
+=> shitou
+
+~ shitou
+
+narrator: 石頭排在後頭，手在褲子上抹了又抹。
+shi-tou: [expr=挑釁]看什麼看，我才不稀罕。
+- 拉石頭上台：「試一下又不會少塊肉。」
+	set trait_mercy -= 5
+	set aff_shi_tou += 10
+	set flag_shitou_tested = true
+	narrator: 外門弟子捏了石頭的骨頭，愣了一下，又捏了一次。
+	npc_sect_scout: [expr=surprised]……這孩子，誰家的？
+	narrator: 那人回頭看{{player_given}}：你跟他熟？他該去哪一宗？
+	- 泰山宗：「讓他學學規矩。」
+		set ws_shitou_sect = "fac_taishan"
+	- 鶴鳴宗：「讓他靜一靜。」
+		set ws_shitou_sect = "fac_heming"
+	shi-tou: [expr=齜牙]要你多管閒事！
+	narrator: 嘴上這麼說，石頭沒有走。
+- 由他去。
+	shi-tou: [expr=挑釁]哼。
+	narrator: 石頭沒有上台。
+set flag_ev_sect_001_done = true
+=> END
+
+~ gifted
+
+narrator: 傍晚，一頂青布小轎停在鄭家門口。下來一位鬚髮花白的老者，身後跟著兩個弟子。
+npc_sect_elder: [expr=neutral]老朽聽說，槐里出了一塊璞玉。
+zheng-shouzhuo: [expr=憂心]這……小兒頑劣，怕是……
+npc_sect_elder: [expr=smile]頑劣不怕，怕的是埋沒。
+if player_gender == "female":
+	npc_sect_elder: 此女，我宗要了。
+else:
+	npc_sect_elder: 此子，我宗要了。
+do Game.assign_gifted_sect()
+zhou-shi: [expr=強笑]這是好事……是好事。
+zheng-he: [enter=left][expr=擔心]{{p_sibling}}要走了嗎？
+- 跟長老走。
+	set aff_zheng_shouzhuo += 5
+	set aff_zhou_shi += 5
+	set player_sect = player_gifted_sect
+	narrator: 第二天一早，小轎出了槐里。小妹追到老槐樹下才停。
+	set flag_ev_sect_001_done = true
+	=> END
+- 求長老讓自己再留一年。
+	set trait_heart -= 10
+	npc_sect_elder: [expr=neutral]一年？也好。根基打穩了再上山，不算遲。
+	narrator: 長老留下一塊玉牌：十歲前上山，玉牌為憑。
+	set player_token = "gifted"
+	set flag_ev_sect_001_done = true
+	=> END

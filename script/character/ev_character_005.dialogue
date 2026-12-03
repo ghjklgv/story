@@ -1,0 +1,83 @@
+# event: ev_character_005
+# location: loc_huaili
+# characters: player, shi-tou, npc_shi_mother
+# purpose: 石家家破，石頭離開槐里；序章累積的選擇決定石頭的去處（石頭的性別不得透露）
+# status: L2
+
+~ start
+
+if player_sect != "none":
+	=> letter
+narrator: [bgm=winter]第七年冬。雪下了三天。
+narrator: 石家已經一個月沒人出門。石頭也不再來找{{player_given}}打架了。
+narrator: 這天一早，鎮上傳開：石家的男人，昨夜沒熬過去。
+- 背一袋米送去石家。
+	=> rice
+- 去石家看看。
+	=> visit
+- 不去。
+	=> fate
+
+~ rice
+
+narrator: 米袋很沉。{{player_given}}一路背著，在雪地裡摔了兩跤。
+npc_shi_mother: [expr=neutral]……鄭家的孩子。
+narrator: 石頭坐在灶前，沒有回頭。
+shi-tou: 放那兒吧。
+set trait_mercy -= 10
+set en_shi_tou += 20
+set mem_shi_tou_helped_family = true
+=> visit_talk
+
+~ visit
+
+narrator: 石家的門沒關。屋裡冷得像冰窖，灶是涼的。
+npc_shi_mother: [expr=neutral]這孩子命硬，到哪都能活。
+=> visit_talk
+
+~ visit_talk
+
+- 「我去求我爹，讓你們家來我家幫工。」 [if home_clan_land != "lost" and home_clan_land != "lost_hostile"]
+	set trait_heart -= 5
+	set en_shi_tou += 15
+	set flag_hired_shi_family = true
+	shi-tou: [expr=挑釁]……誰要你可憐。
+	narrator: 第二天，石家的娘搬進了鄭家的下房。石頭沒有來。
+- 什麼都不說，坐到石頭旁邊。
+	set aff_shi_tou += 10
+	narrator: 兩個人對著涼掉的灶，坐到天黑。
+=> fate
+
+~ fate
+
+narrator: 第三天夜裡，石頭不見了。
+if ws_shitou_sect != "none" and flag_shitou_tested:
+	narrator: 鎮上的人說，有兩個穿長衫的人來過，說是山上的，當年就看中了石家的孩子。
+	set ws_shitou_path = ws_shitou_sect
+elif home_granary_choice == "keep" and not mem_shi_tou_helped_family:
+	narrator: 鎮上的人說，有個戲班路過，石家的娘收了五兩銀子。
+	set ws_shitou_path = "fac_yuyi"
+elif chou_shi_tou >= 40:
+	narrator: 那一夜，城西逼債的劉三死在自家門口，一刀斷喉。有人看見一個黑衣人扛著一個孩子出了城。
+	set ws_shitou_path = "fac_yeyu"
+else:
+	narrator: 鎮上的人說，那晚芒碭山下來收「人頭稅」的嘍囉，走的時候多了一個人。
+	set ws_shitou_path = "fac_lulin"
+narrator: 老槐樹下，雪地上擺著一塊石頭。上面用炭畫了個叉。
+if mem_shi_tou_helped_family or aff_shi_tou >= 30:
+	narrator: 石頭底下壓著一片樹皮，歪歪扭扭刻著幾個字：「那一架，算你贏。」
+set flag_ev_character_005_done = true
+=> END
+
+~ letter
+
+narrator: 山上收到家書，母親在末尾添了一句。
+zhou-shi: [expr=強笑]（信）石家的孩子走了，不知去了哪裡。
+if ws_shitou_sect != "none" and flag_shitou_tested:
+	set ws_shitou_path = ws_shitou_sect
+elif home_granary_choice == "keep":
+	set ws_shitou_path = "fac_yuyi"
+else:
+	set ws_shitou_path = "fac_lulin"
+set flag_ev_character_005_done = true
+=> END

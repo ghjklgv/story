@@ -1,0 +1,58 @@
+# event: ev_world_001
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, shi-tou
+# purpose: 旱年開倉：家業、鄉里人望與石頭一家的抉擇
+# status: L2
+
+~ start
+
+if player_sect != "none":
+	=> letter
+narrator: [bgm=drought]第二年秋。田裡的稻子只長到膝蓋，穗是空的。
+narrator: 佃戶們一早就聚在鄭家門口，沒人開口，也沒人走。
+zhou-shi: [expr=精明]倉裡的糧，夠咱們一家吃兩年。開了倉，明年我們吃什麼？
+zheng-shouzhuo: [expr=憂心]可他們今年就沒得吃……積善之家——
+zhou-shi: [expr=嗔怪]積善之家也得先活著！
+narrator: [sfx=footsteps]石頭扛著一個空米袋從門口經過，一眼也沒往裡看。
+shi-tou: [expr=挑釁]看什麼看。
+narrator: 父母都轉頭看向{{player_given}}。
+- 「爹，開倉吧。」
+	set home_granary_choice = "open"
+	set trait_mercy -= 10
+	set trait_heart -= 5
+	set aff_zheng_shouzhuo += 10
+	set aff_shi_tou += 10
+	do Game.adjust_home("granary", -60)
+	set home_renwang += 30
+	zheng-shouzhuo: [expr=欣慰]好孩子。
+	zhou-shi: [expr=心疼]……我去拿鑰匙。
+- 「娘說得對，先顧自己家。」
+	set home_granary_choice = "keep"
+	set trait_heart += 5
+	set aff_zhou_shi += 5
+	set home_renwang -= 15
+	zhou-shi: [expr=精明]你爹心軟，這個家總得有人算帳。
+	zheng-shouzhuo: [expr=強忍]……
+- 「減一半的租。石家那邊，我自己想辦法。」 [if trait_heart <= -20]
+	set home_granary_choice = "secret"
+	set trait_guile += 5
+	set en_shi_tou += 15
+	do Game.adjust_home("granary", -15)
+	narrator: 那天夜裡，一袋米悄悄放在了石家門口。第二天，袋子洗乾淨了，又悄悄放回鄭家後門。
+- 不說話。
+	set home_granary_choice = "default"
+	set home_renwang += 10
+	do Game.adjust_home("granary", -30)
+	narrator: 最後是父親讓了一步，母親也讓了一步：減租，不開倉。
+set flag_ev_world_001_done = true
+=> END
+
+~ letter
+
+narrator: 山上收到一封家書，是母親的字。
+zhou-shi: [expr=強笑]（信）今年收成稍薄，家中一切安好，勿念。你在山上，吃飽穿暖，好好學。
+set home_granary_choice = "default"
+set home_renwang += 10
+do Game.adjust_home("granary", -30)
+set flag_ev_world_001_done = true
+=> END

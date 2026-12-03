@@ -1,0 +1,52 @@
+# event: ev_world_003
+# location: loc_huaili
+# characters: player, zhou-shi, npc_county_wei, npc_teahouse_guest
+# purpose: 國喪加稅；第一次教玩家看穿「報喜不報憂」
+# status: L2
+
+~ start
+
+narrator: [bgm=mourning]第五年。鎮口告示牆上貼了一張白紙黑字的告示。
+narrator: 大行皇帝賓天，舉國哀悼。禁樂三月，禁婚嫁一年。各戶另徵「山陵錢」，限期繳清。
+npc_teahouse_guest: [expr=neutral]（壓低聲音）聽說新皇才六歲，朝裡是國舅爺說了算。
+if player_sect != "none":
+	=> letter
+narrator: 這個月，母親照樣張羅三餐，照樣嘮叨。
+narrator: 只是她頭上那根銀簪，換成了一根木簪。
+- 「娘，你的銀簪呢？」
+	set trait_heart -= 5
+	set aff_zhou_shi += 5
+	set flag_saw_wood_pin = true
+	zhou-shi: [expr=強笑]看什麼？木簪子輕，戴著舒服。
+	- 「是不是拿去當了？」
+		zhou-shi: [expr=心疼]……山陵錢，總得有人繳。你爹臉皮薄，開不了口跟族裡借。
+		- 把這兩年小任務攢下的錢拿出來。 [if money >= 500]
+			set money -= 500
+			set aff_zhou_shi += 10
+			zhou-shi: [expr=心疼]傻孩子……收起來，娘不缺這個。
+			narrator: 她嘴上這麼說，那天晚上卻把錢收進了帳房的抽屜。
+		- 抱住她，不說話。
+			set aff_zhou_shi += 5
+	- 不再追問。
+		narrator: 她轉身去了廚房。
+- 去縣城打聽山陵錢到底收多少。
+	set stat_jianghu += 10
+	set flag_learned_tax = true
+	narrator: 縣城告示上寫的是每戶三百文。槐里收的，是四百文。
+	npc_county_wei: [expr=neutral]多出來的？那是「腳錢」。送到京城，路遠著呢。
+- 沒注意。
+	narrator: 日子照樣過。
+set look_zhou_shi_wood_pin = true
+set flag_ev_world_003_done = true
+=> END
+
+~ letter
+
+narrator: 山上舉哀三日。月底收到家書，是母親的字。
+zhou-shi: [expr=強笑]（信）國喪，鎮上冷清些。家中一切安好，勿念。
+if stat_jianghu >= 100:
+	narrator: 信紙是舊帳本裁下來的，背面還留著半行字：「典……銀簪一支，錢……」
+	set flag_saw_wood_pin = true
+set look_zhou_shi_wood_pin = true
+set flag_ev_world_003_done = true
+=> END
