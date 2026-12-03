@@ -19,7 +19,7 @@
 | `player_gender` | enum | `"male"`／`"female"` | 開局選擇 | 主角性別 |
 | `player_given` | string | — | 開局自訂 | 主角的名；姓固定為鄭 |
 | `player_zi` | string | — | 開局自訂 | 主角的字 |
-| `stat_jianghu` | int | 0～100 | 0（家中成長期可能調整） | 江湖閱歷 |
+| `stat_jianghu` | int | 0～999 | 0（家中成長期可能調整） | 江湖閱歷 |
 | `stat_liliang` | int | 1～999 | 開局擲骰＋問答＋喜好 | 力量 |
 | `stat_minjie` | int | 1～999 | 開局擲骰＋問答＋喜好 | 敏捷 |
 | `stat_gengu_xian` | int | 1～999 | 開局擲骰＋問答＋喜好 | 先天根骨 |
