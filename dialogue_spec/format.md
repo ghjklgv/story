@@ -64,7 +64,8 @@ else:
 | `mem_` | 角色記得的具體事件 | bool | `mem_xxx_spared_brother` |
 | `flag_` | 事件是否發生 | bool | `flag_ev_home_001_done` |
 | `ach_` | 成就是否達成 | bool | `ach_xxx` |
-| `fac_` | 勢力狀態 | int／enum | `fac_xxx_attitude` |
+| `fac_` | 勢力狀態：武力、財力、人望 1～999；地盤、立場、存亡 | int／enum／bool | `fac_wutai_wuli`、`fac_wutai_stance` |
+| `rel_` | 勢力之間的關係 | int -300～300 | `rel_fac_wutai_fac_taishan` |
 | `rep_` | 勢力對主角的聲望 | int -300～300 | `rep_fac_wutai` |
 | `ws_` | 世界狀態 | bool／enum | `ws_xxx_alive` |
 | `ma_` | 武學層數與熟練等級 | 層數 `ma_xxx_layer`：int 0～總層數+1（總層數+1 為心隨意轉）；等級 `ma_xxx_level`：int 0～4（0 未學、1 入門、2 精通、3 圓滿、4 心隨意轉），由程式依層數計算，只讀 | `ma_xxx_layer`、`ma_xxx_level` |

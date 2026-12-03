@@ -17,6 +17,7 @@
 | `insight/` | 頓悟事件與契機 | `ev_insight_` |
 | `rumor/` | 傳聞、書信、見聞碎片 | `rum_`、`ltr_`、`note_` |
 | `action/` | 通用行動模板（見 `action-templates.md`） | `act_` |
+| `faction/` | 通用勢力互動模板（見 `faction-templates.md`） | `fx_` |
 
 ## 流程
 

@@ -138,7 +138,19 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 隱世 | `fac_jinglei` 驚雷谷、`fac_xuanbing` 玄冰淵 |
 | 朝堂（ID 為本文件新訂） | `fac_court` 朝廷、`fac_zhenyue` 鎮岳司；九鎮 `fac_zhen_qiuniu` 囚牛（清商軍）、`fac_zhen_yazi` 睚眥（天雄軍）、`fac_zhen_chaofeng` 嘲風（定遠軍）、`fac_zhen_pulao` 蒲牢（靖海軍）、`fac_zhen_suanni` 狻猊（護國軍）、`fac_zhen_baxia` 霸下（保寧軍）、`fac_zhen_bian` 狴犴（天平軍）、`fac_zhen_fuxi` 負屓（崇文軍）、`fac_zhen_chiwen` 螭吻（奉義軍） |
 
-### 3.3 勢力欄位
+### 3.3 勢力狀態與關係
+
+| 項目 | 變數 | 範圍 |
+|---|---|---|
+| 武力、財力、人望 | `fac_ID_wuli`、`fac_ID_caili`、`fac_ID_renwang` | 1～999 |
+| 地盤 | `fac_ID_dipan` | 州的清單 |
+| 立場 | `fac_ID_stance` | 擁護王朝／中立／反王朝 |
+| 存亡 | `fac_ID_alive` | bool |
+| 勢力之間的關係 | `rel_勢力A_勢力B` | -300～300：世仇、敵對、中立、友好、同盟 |
+
+勢力每月決策一次；互動種類與通用模板（`fx_`）見設計總綱 1.12、`events/faction-templates.md`。
+
+### 3.4 勢力欄位
 
 | 群組 | 欄位 |
 |---|---|
@@ -344,6 +356,7 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 | `insight/` | 頓悟與契機 | `ev_insight_` |
 | `rumor/` | 傳聞、書信、見聞 | `rum_`、`ltr_`、`note_` |
 | `action/` | 通用行動模板 | `act_` |
+| `faction/` | 通用勢力互動模板 | `fx_` |
 
 ### 8.2 事件欄位
 
@@ -386,6 +399,7 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 | `flag_` | 事件是否發生 | bool |
 | `ach_` | 成就是否達成 | bool |
 | `rep_` | 勢力對主角的聲望 | int -300～300 |
+| `rel_` | 勢力之間的關係 | int -300～300 |
 | `fac_` | 勢力狀態 | int／enum |
 | `ws_` | 世界狀態 | bool／enum |
 
@@ -419,6 +433,7 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 | 世界時間線事件 | `wt_` + 三位數 | `wt_001` |
 | 事件 | `ev_類型_` + 三位數 | `ev_home_001` |
 | 通用行動模板 | `act_` | `act_gift` |
+| 通用勢力互動模板 | `fx_` | `fx_ally` |
 | 成就 | `ach_` | `ach_xxx` |
 | 傳聞、書信、見聞 | `rum_`、`ltr_`、`note_` | `rum_012` |
 
@@ -430,7 +445,6 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 |---|---|
 | Q17 | 序章的活動清單與耗時 |
 | Q19 | 隊友的加入與離隊條件、作用 |
-| Q21 | 勢力之間、NPC 之間的互動規則 |
 | Q23 | 通緝 |
 | Q24 | 錢與資源 |
 | Q25 | 主角死亡與失敗 |
