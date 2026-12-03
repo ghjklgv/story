@@ -25,6 +25,7 @@
 | `home_land` | int | 0～ | 待定 | 家中田畝 |
 | `home_tenants` | int | 0～ | 待定 | 佃戶數 |
 | `home_granary` | int | 0～ | 待定 | 存糧 |
+| `home_renwang` | int | 0～ | 待定 | 鄉里人望：主角家在槐里的人望 |
 | `stat_tongji` | int | 0～5 | 0 | 通緝階段：1 記名、2 緝拿、3 海捕、4 天下通緝、5 正道追殺 |
 | `stat_age` | int | 8～ | 8 | 年齡，由元年推算，只讀 |
 | `stat_qixue` | int | 0～上限 | 上限 | 氣血；上限依根骨、力量由程式計算 |
@@ -65,7 +66,44 @@
 
 | 變數 | 型別 | 預設值 | 寫入事件 | 讀取事件 | 說明 |
 |---|---|---|---|---|---|
-| | | | | | |
+| `flag_ev_home_001_done` | bool | false | ev_home_001 | 多數序章事件 | 開蒙完成 |
+| `player_token` | enum | none | ev_sect_001、ev_sect_002 | ev_sect_002 | 令牌：宗門 ID／none／expired |
+| `player_sect` | enum | none | ev_sect_001、ev_sect_002 | ev_home_002、ev_world_004 | 主角所屬宗門 ID／none |
+| `flag_shitou_tested` | bool | false | ev_sect_001 | ev_character_005 | 石頭在擇徒時被看見天賦 |
+| `flag_ev_sect_002_left` | bool | false | ev_sect_002 | — | 持令牌離家 |
+| `flag_rum_001_heard` | bool | false | rum_001 | — | 聽過論劍傳聞 |
+| `ws_shitou_fight` | enum | none | ev_character_001 | ev_character_005 | 了結一架：win／lose／draw／refuse／trick |
+| `mem_shi-tou_dung_fight` | bool | false | ev_character_001、小任務 | 石頭成年重逢 | 被石頭砸一身大便 |
+| `home_granary_choice` | enum | default | ev_world_001 | ev_world_002、ev_character_005 | 旱年開倉：open／keep／secret／default |
+| `flag_met_gaibang` | bool | false | ev_world_002 | 成年後丐幫事件 | 結識丐幫 |
+| `flag_drove_refugees` | bool | false | ev_world_002 | — | 驅趕流民 |
+| `flag_called_wei` | bool | false | ev_world_002 | — | 請縣尉維持秩序 |
+| `flag_gaibang_tour` | bool | false | ev_world_002 | — | 跟丐幫弟子見識市井 |
+| `flag_asked_han` | bool | false | ev_character_002 | — | 追問老韓身分 |
+| `mem_han-jin_kept_secret` | bool | false | ev_character_002 | ev_character_003 | 替老韓保密 |
+| `flag_told_on_han` | bool | false | ev_character_002 | ev_character_003、ev_character_004 | 告發老韓 |
+| `flag_begged_han` | bool | false | ev_character_002 | — | 求老韓教武 |
+| `flag_broke_promise` | bool | false | 序章各事件 | ev_character_003 | 序章中曾失信（例如答應小妹的事沒做到） |
+| `flag_han_teaches` | bool | false | ev_character_003 | ev_character_004、成年後 | 老韓傳授祁連刀法 |
+| `flag_asked_han_promise` | bool | false | ev_character_003 | ev_character_004 | 問過老韓為何不許諾 |
+| `flag_refused_han` | bool | false | ev_character_003 | — | 拒絕老韓傳功 |
+| `flag_rum_002_heard` | bool | false | rum_002 | — | 聽過祁連犯禁傳聞 |
+| `flag_saw_han_portrait` | bool | false | rum_002 | ev_character_004 | 注意到海捕畫像像老韓 |
+| `ws_han_fate` | enum | none | ev_character_004 | ev_world_004 | 韓燼去向：fled／defended／taken |
+| `flag_learned_shahe` | bool | false | ev_character_004 | rum_003、成年後 | 得知沙河堡完整經過 |
+| `flag_saw_wood_pin` | bool | false | ev_world_003 | — | 注意到母親的木簪 |
+| `flag_learned_tax` | bool | false | ev_world_003 | — | 查出縣尉多收山陵錢 |
+| `look_zhou-shi_wood_pin` | bool | false | ev_world_003 | — | 母親銀簪換木簪 |
+| `home_clan_land` | enum | none | ev_home_002 | ev_character_005、ev_world_004 | 族田：kept／half／lost／lost_hostile |
+| `mem_shi-tou_helped_family` | bool | false | ev_character_005 | 石頭成年重逢 | 第 7 年冬送米到石家 |
+| `flag_chased_shitou` | bool | false | ev_character_005 | — | 追石頭 |
+| `flag_hired_shi_family` | bool | false | ev_character_005 | — | 收留石家當長工 |
+| `flag_rum_003_heard` | bool | false | rum_003 | — | 聽過拓跋烈傳聞 |
+| `flag_prepared_home` | bool | false | rum_003 | ev_world_004 | 勸家人預作準備 |
+| `flag_held_gate` | bool | false | ev_world_004 | 成年後 | 與韓燼守鎮口 |
+| `flag_escorted_family` | bool | false | ev_world_004 | 成年後 | 護家人南逃 |
+| `flag_saved_deeds` | bool | false | ev_world_004 | 成年後 | 搶出地契族譜 |
+| `flag_saved_children` | bool | false | ev_world_004 | 成年後 | 帶鄉里孩子躲進後山 |
 
 ## 系統呼叫 ID
 
