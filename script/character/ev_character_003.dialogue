@@ -20,7 +20,7 @@ han-jin: 但我不答應你什麼——不答應教完，不答應護你，什�
 	set flag_han_teaches = true
 	han-jin: [expr=不耐]別叫師父。叫老韓。
 	han-jin: 刀不是砍出去的，是答應了就得砍到底。記住這句，別的慢慢來。
-	do Game.learn_martial("ma_qilian_blade", 1)
+	do Game.learn_martial("ma_biancheng_dao", 1)
 - 「你為什麼不肯答應別人？」
 	set aff_han_jin += 5
 	set flag_asked_han_promise = true
@@ -29,7 +29,7 @@ han-jin: 但我不答應你什麼——不答應教完，不答應護你，什�
 	han-jin: 學不學？
 	- 學。
 		set flag_han_teaches = true
-		do Game.learn_martial("ma_qilian_blade", 1)
+		do Game.learn_martial("ma_biancheng_dao", 1)
 	- 不學。
 		set flag_refused_han = true
 - 「我爹說，江湖人都不可靠。」

@@ -112,3 +112,11 @@
 | 鄭禾 | 人名 | 小妹的預設名（可自訂），小名阿禾 | `characters/zheng-he.md` |
 | 鄭守拙 | 字 | 字退之 | `characters/zheng-shouzhuo.md` |
 | 沙河堡 | 地名 | 隴右邊城（暫名），十年前韓燼失守之地，遭拓跋烈所部偽裝的馬賊屠城 | `characters/han-jin.md` |
+| 關山吐納法 | 武學 | 祁連宗入門心法，黃上 | `bible/martial-arts.md` |
+| 汗血訣 | 武學 | 祁連宗核心心法，地中；運功時汗出如血 | `bible/martial-arts.md` |
+| 追風三千里 | 武學 | 祁連宗輕功，玄上 | `bible/martial-arts.md` |
+| 邊城刀法 | 武學 | 祁連宗刀法，玄中；韓燼傳給主角 | `bible/martial-arts.md` |
+| 祁連雪槍 | 武學 | 祁連宗槍法，玄中 | `bible/martial-arts.md` |
+| 掛劍 | 武學 | 祁連宗劍法，地上 | `bible/martial-arts.md` |
+| 長河落日 | 武學 | 祁連宗鎮派絕學，天下 | `bible/martial-arts.md` |
+| 孤城萬仞 | 武學 | 韓燼守槐里時頓悟的刀法 | `bible/martial-arts.md` |

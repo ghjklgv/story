@@ -101,3 +101,4 @@
 | 2026-12-03 | `events/` 新增序章事件 16 個（L2）；flags；`bible/home.md`；進度 | 序章事件展開到 L2：開蒙、擇徒網、持令牌上山、了結一架、旱年開倉、蝗過流民來、鐵匠的手、爐火傳刀、祁連來人、國喪、族田、石家的冬天、槐里烽火與三則傳聞；新增鄉里人望 `home_renwang` 等序章旗標 | 總編劇同意展開 | 序章 |
 | 2026-12-03 | `script/home/ev_home_001.dialogue`；劇本格式；速查表；flags；角色卡；事件檔 | 第一份劇本正文：開蒙。訂定規則：變數名稱中的角色 ID 以底線取代連字號，並全面修正既有變數 | 總編劇同意試寫 | 劇本、變數 |
 | 2026-12-03 | `script/` 序章劇本 16 份；劇本格式；數據架構；flags；泛用 NPC | 序章 16 個事件全部寫成劇本正文（L2）；新增系統呼叫 battle_result、sect_exam、assign_gifted_sect、adjust_home、learn_martial、request_leave、leave_granted、resolve_prologue；新增戰鬥 ID 前綴 `bt_`；登記 17 個泛用 NPC | 總編劇同意文風後續寫 | 序章、劇本 |
+| 2026-12-03 | `bible/martial-arts.md`；九宗；韓燼；劇本；flags；名詞表 | 武學建構框架與命名規則；祁連宗武學一覽：關山吐納法、汗血訣、追風三千里、邊城刀法、祁連雪槍、掛劍、長河落日；韓燼頓悟武學孤城萬仞 | 總編劇選定 | 武學、祁連宗 |

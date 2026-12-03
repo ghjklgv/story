@@ -130,5 +130,5 @@
 | `bt_huaili_gate` | 戰鬥 | ev_world_004 | 與韓燼守槐里鎮口 |
 | `ltr_home_001` | 書信 | ev_sect_002 | 入門後第一封家書 |
 | `ltr_player_warn_001` | 書信 | rum_003 | 主角寫信勸家人預作準備 |
-| `ma_qilian_blade` | 武學（暫定 ID） | ev_character_003 | 韓燼傳授的祁連宗刀法，條目待建 |
+| `ma_biancheng_dao` | 武學 | ev_character_003 | 邊城刀法：韓燼傳授的祁連宗刀法 |
 | `ev_home_003` | 事件（待建） | ev_world_004 | 成年，決定去向 |
