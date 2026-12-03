@@ -27,6 +27,7 @@ status: template
 | `fac_baibing` | 百兵谷 | 派 | 錘、劍、刀 | 見 `schools.md` | 龍泉（江南道） | 可 |
 | `fac_feiyan` | 飛燕幫 | 派 | 輕功、擒拿、暗器 | 見 `schools.md` | 長安（關內道） | 可 |
 | `fac_jing` | 鯨幫 | 派 | 刀、分水刺 | 見 `schools.md` | 泉州（江南道） | 可 |
+| `fac_lulin` | 綠林盟（暫名） | 派 | 刀、斧、弓 | 見 `schools.md` | 芒碭山（河南道） | 可 |
 
 ## 勢力關係矩陣（初始值）
 

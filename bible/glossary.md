@@ -40,3 +40,6 @@
 | 鐵旗老人 | 人名 | 天下鏢行祖師 | `bible/schools.md` |
 | 冶公 | 人名 | 百兵谷祖師 | `bible/schools.md` |
 | 燕三 | 人名 | 飛燕幫祖師 | `bible/schools.md` |
+| 綠林盟 | 勢力 | 九派之一，山寨響馬，總寨芒碭山（暫名） | `bible/schools.md` |
+| 王一斧 | 人名 | 綠林盟祖師 | `bible/schools.md` |
+| 三不劫 | 規矩 | 綠林寨規：不劫貧、不劫婦孺、不劫孝子 | `bible/schools.md` |
