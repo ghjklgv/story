@@ -43,3 +43,9 @@
 | 綠林盟 | 勢力 | 十派之一，山寨響馬，總寨芒碭山（暫名） | `bible/schools.md` |
 | 王一斧 | 人名 | 綠林盟祖師 | `bible/schools.md` |
 | 三不劫 | 規矩 | 綠林寨規：不劫貧、不劫婦孺、不劫孝子 | `bible/schools.md` |
+| 衡山宗 | 勢力 | 九宗之一，陰陽家，據衡山 | `bible/sects.md` |
+| 羅浮宗 | 勢力 | 九宗之一，莊子逍遙，據羅浮山 | `bible/sects.md` |
+| 夜雨樓 | 勢力 | 十派之一，刺客，總樓易州（暫名） | `bible/schools.md` |
+| 談天子 | 人名 | 衡山宗祖師 | `bible/sects.md` |
+| 夢蝶翁 | 人名 | 羅浮宗祖師 | `bible/sects.md` |
+| 隱娘 | 人名 | 夜雨樓祖師 | `bible/schools.md` |

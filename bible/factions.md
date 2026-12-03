@@ -19,6 +19,8 @@ status: template
 | `fac_taibai` | 太白宗 | 宗 | 劍、刀、槍 | 見 `sects.md` | 太白山（關內道） | 可 |
 | `fac_tianzhu` | 天柱宗 | 宗 | 刀、拳、掌、槍、棍 | 見 `sects.md` | 天柱山（淮南道） | 可 |
 | `fac_yunmeng` | 雲夢宗 | 宗 | 劍、拳、掌 | 見 `sects.md` | 雲夢山（河北道） | 可 |
+| `fac_hengshan` | 衡山宗 | 宗 | 指、掌 | 見 `sects.md` | 衡山（江南道） | 可 |
+| `fac_luofu` | 羅浮宗 | 宗 | 劍、腿 | 見 `sects.md` | 羅浮山（嶺南道） | 可 |
 | `fac_gaibang` | 丐幫 | 派 | 棍、掌 | 見 `schools.md` | 襄陽（山南道） | 可 |
 | `fac_baicao` | 百草谷 | 派 | 指、掌、暗器、醫毒 | 見 `schools.md` | 廣州（嶺南道） | 可 |
 | `fac_jubao` | 聚寶樓 | 派 | 劍、掌 | 見 `schools.md` | 成都（劍南道） | 可 |
@@ -28,6 +30,7 @@ status: template
 | `fac_feiyan` | 飛燕幫 | 派 | 指、腿、暗器 | 見 `schools.md` | 長安（關內道） | 可 |
 | `fac_jing` | 鯨幫 | 派 | 刀、槍 | 見 `schools.md` | 泉州（江南道） | 可 |
 | `fac_lulin` | 綠林盟（暫名） | 派 | 刀、棍 | 見 `schools.md` | 芒碭山（河南道） | 可 |
+| `fac_yeyu` | 夜雨樓（暫名） | 派 | 劍、暗器 | 見 `schools.md` | 易州（河北道） | 可 |
 
 ## 勢力關係矩陣（初始值）
 
