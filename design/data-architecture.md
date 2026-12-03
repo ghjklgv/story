@@ -126,10 +126,11 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 派 | 10 | 三教九流的江湖幫會，以行當為業 | 可拜入（宗門路線） |
 | 門 | 10 | 門閥世家，以府邸山莊為名 | 不收外人；客卿、聯姻（世家路線） |
 | 隱世 | 2 | 極陽、極陰，單傳 | 只能由掌門選中（隱世路線） |
+| 魔道 | 1 | 十萬大山，群魔盤踞 | 待定 |
 | 朝堂：朝廷 | 1 | 王朝中央 | — |
 | 朝堂：鎮岳司 | 1 | 朝廷管理江湖的衙門 | 可投身為鎮岳使（官府路線） |
 | 朝堂：九鎮 | 9 | 藩鎮，對應龍生九子；門閥五、寒門四 | 可投靠為門客（門客路線） |
-| 合計 | 42 | | 不加入任何勢力則為散修（江湖路線） |
+| 合計 | 43 | | 不加入任何勢力則為散修（江湖路線） |
 
 ### 3.2 勢力 ID
 
@@ -139,6 +140,7 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 派 | `fac_gaibang` 丐幫、`fac_baicao` 百草谷、`fac_jubao` 聚寶樓、`fac_yuyi` 羽衣樓、`fac_biaohang` 天下鏢行、`fac_baibing` 百兵谷、`fac_feiyan` 飛燕幫、`fac_jing` 鯨幫、`fac_lulin` 綠林盟（暫名）、`fac_yeyu` 夜雨樓（暫名） |
 | 門 | `fac_fengchi` 鳳池府、`fac_mingzhong` 鳴鐘山莊、`fac_wuyi` 烏衣園、`fac_qinxin` 琴心苑、`fac_chiwu` 尺五莊、`fac_dingxi` 定西府、`fac_sangzi` 桑梓莊、`fac_cangfeng` 藏鋒山莊、`fac_jingu` 金谷園、`fac_yuexiu` 越秀山莊 |
 | 隱世 | `fac_jinglei` 驚雷谷、`fac_xuanbing` 玄冰淵 |
+| 魔道 | `fac_shiwan` 十萬大山 |
 | 朝堂（ID 為本文件新訂） | `fac_court` 朝廷、`fac_zhenyue` 鎮岳司；九鎮 `fac_zhen_qiuniu` 囚牛（清商軍）、`fac_zhen_yazi` 睚眥（天雄軍）、`fac_zhen_chaofeng` 嘲風（定遠軍）、`fac_zhen_pulao` 蒲牢（靖海軍）、`fac_zhen_suanni` 狻猊（護國軍）、`fac_zhen_baxia` 霸下（保寧軍）、`fac_zhen_bian` 狴犴（天平軍）、`fac_zhen_fuxi` 負屓（崇文軍）、`fac_zhen_chiwen` 螭吻（奉義軍） |
 
 ### 3.3 勢力狀態與關係
