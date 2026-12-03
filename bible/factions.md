@@ -20,14 +20,14 @@ status: template
 | `fac_tianzhu` | 天柱宗 | 宗 | 刀、拳、掌、槍、棍 | 見 `sects.md` | 天柱山（淮南道） | 可 |
 | `fac_yunmeng` | 雲夢宗 | 宗 | 劍、拳、掌 | 見 `sects.md` | 雲夢山（河北道） | 可 |
 | `fac_gaibang` | 丐幫 | 派 | 棍、掌 | 見 `schools.md` | 襄陽（山南道） | 可 |
-| `fac_baicao` | 百草谷 | 派 | 指、掌、針 | 見 `schools.md` | 廣州（嶺南道） | 可 |
+| `fac_baicao` | 百草谷 | 派 | 指、掌、暗器、醫毒 | 見 `schools.md` | 廣州（嶺南道） | 可 |
 | `fac_jubao` | 聚寶樓 | 派 | 劍、掌 | 見 `schools.md` | 成都（劍南道） | 可 |
-| `fac_yuyi` | 羽衣樓 | 派 | 刀、槍、拳、輕功 | 見 `schools.md` | 揚州（淮南道） | 可 |
+| `fac_yuyi` | 羽衣樓 | 派 | 刀、槍、拳 | 見 `schools.md` | 揚州（淮南道） | 可 |
 | `fac_biaohang` | 天下鏢行 | 派 | 刀、槍、拳 | 見 `schools.md` | 太原（河東道） | 可 |
-| `fac_baibing` | 百兵谷 | 派 | 錘、劍、刀 | 見 `schools.md` | 龍泉（江南道） | 可 |
-| `fac_feiyan` | 飛燕幫 | 派 | 輕功、擒拿、暗器 | 見 `schools.md` | 長安（關內道） | 可 |
-| `fac_jing` | 鯨幫 | 派 | 刀、分水刺 | 見 `schools.md` | 泉州（江南道） | 可 |
-| `fac_lulin` | 綠林盟（暫名） | 派 | 刀、斧、弓 | 見 `schools.md` | 芒碭山（河南道） | 可 |
+| `fac_baibing` | 百兵谷 | 派 | 刀、槍、劍、棍 | 見 `schools.md` | 龍泉（江南道） | 可 |
+| `fac_feiyan` | 飛燕幫 | 派 | 指、腿、暗器 | 見 `schools.md` | 長安（關內道） | 可 |
+| `fac_jing` | 鯨幫 | 派 | 刀、槍 | 見 `schools.md` | 泉州（江南道） | 可 |
+| `fac_lulin` | 綠林盟（暫名） | 派 | 刀、棍 | 見 `schools.md` | 芒碭山（河南道） | 可 |
 
 ## 勢力關係矩陣（初始值）
 
@@ -56,7 +56,7 @@ status: template
 | 根據地 | |
 | 規模 | 人數、地盤、財力 |
 | 思想（宗） | 佛、道、儒、俠、法等（設計總綱 1.5） |
-| 武學類型 | 劍、刀、拳、掌、槍、棍等 |
+| 武學類型 | 刀、槍、劍、棍、拳、掌、指、腿、暗器、醫毒（設計總綱 5.11） |
 | 核心武學 | 連到 `martial-arts.md` |
 | 武學代價 | |
 
