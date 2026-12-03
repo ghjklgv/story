@@ -82,6 +82,8 @@ else:
 
 NPC 自身的性格軸與數值寫作 `trait_角色ID_軸`、`stat_角色ID_項目`，例如 `trait_xxx_mercy`、`stat_xxx_jianghu`。
 
+角色 ID（角色卡 slug）含連字號，用在變數名稱裡時一律把連字號換成底線：角色 `shi-tou` 的好感寫作 `aff_shi_tou`，記憶寫作 `mem_shi_tou_xxx`。台詞的說話者仍用原本的角色 ID（`shi-tou:`）。
+
 `dominant_trait` 由程式計算，見第 3 節。
 
 ## 3. 性格語氣版本

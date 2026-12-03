@@ -73,14 +73,14 @@
 | `flag_ev_sect_002_left` | bool | false | ev_sect_002 | — | 持令牌離家 |
 | `flag_rum_001_heard` | bool | false | rum_001 | — | 聽過論劍傳聞 |
 | `ws_shitou_fight` | enum | none | ev_character_001 | ev_character_005 | 了結一架：win／lose／draw／refuse／trick |
-| `mem_shi-tou_dung_fight` | bool | false | ev_character_001、小任務 | 石頭成年重逢 | 被石頭砸一身大便 |
+| `mem_shi_tou_dung_fight` | bool | false | ev_character_001、小任務 | 石頭成年重逢 | 被石頭砸一身大便 |
 | `home_granary_choice` | enum | default | ev_world_001 | ev_world_002、ev_character_005 | 旱年開倉：open／keep／secret／default |
 | `flag_met_gaibang` | bool | false | ev_world_002 | 成年後丐幫事件 | 結識丐幫 |
 | `flag_drove_refugees` | bool | false | ev_world_002 | — | 驅趕流民 |
 | `flag_called_wei` | bool | false | ev_world_002 | — | 請縣尉維持秩序 |
 | `flag_gaibang_tour` | bool | false | ev_world_002 | — | 跟丐幫弟子見識市井 |
 | `flag_asked_han` | bool | false | ev_character_002 | — | 追問老韓身分 |
-| `mem_han-jin_kept_secret` | bool | false | ev_character_002 | ev_character_003 | 替老韓保密 |
+| `mem_han_jin_kept_secret` | bool | false | ev_character_002 | ev_character_003 | 替老韓保密 |
 | `flag_told_on_han` | bool | false | ev_character_002 | ev_character_003、ev_character_004 | 告發老韓 |
 | `flag_begged_han` | bool | false | ev_character_002 | — | 求老韓教武 |
 | `flag_broke_promise` | bool | false | 序章各事件 | ev_character_003 | 序章中曾失信（例如答應小妹的事沒做到） |
@@ -93,9 +93,9 @@
 | `flag_learned_shahe` | bool | false | ev_character_004 | rum_003、成年後 | 得知沙河堡完整經過 |
 | `flag_saw_wood_pin` | bool | false | ev_world_003 | — | 注意到母親的木簪 |
 | `flag_learned_tax` | bool | false | ev_world_003 | — | 查出縣尉多收山陵錢 |
-| `look_zhou-shi_wood_pin` | bool | false | ev_world_003 | — | 母親銀簪換木簪 |
+| `look_zhou_shi_wood_pin` | bool | false | ev_world_003 | — | 母親銀簪換木簪 |
 | `home_clan_land` | enum | none | ev_home_002 | ev_character_005、ev_world_004 | 族田：kept／half／lost／lost_hostile |
-| `mem_shi-tou_helped_family` | bool | false | ev_character_005 | 石頭成年重逢 | 第 7 年冬送米到石家 |
+| `mem_shi_tou_helped_family` | bool | false | ev_character_005 | 石頭成年重逢 | 第 7 年冬送米到石家 |
 | `flag_chased_shitou` | bool | false | ev_character_005 | — | 追石頭 |
 | `flag_hired_shi_family` | bool | false | ev_character_005 | — | 收留石家當長工 |
 | `flag_rum_003_heard` | bool | false | rum_003 | — | 聽過拓跋烈傳聞 |

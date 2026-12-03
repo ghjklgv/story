@@ -114,7 +114,7 @@ tier: major
 
 | 記憶旗標 | 他會怎麼提起 |
 |---|---|
-| `mem_zheng-shouzhuo_open_granary` | 「那年你勸我開倉，我到現在都記得。」 |
+| `mem_zheng_shouzhuo_open_granary` | 「那年你勸我開倉，我到現在都記得。」 |
 
 ## 8. 命運線
 
@@ -157,7 +157,7 @@ tier: major
 
 | 時間或條件 | 變化 | 原因 | 外觀旗標 |
 |---|---|---|---|
-| 第 5 年後 | 鬢角花白 | 災年與家業吃緊 | `look_zheng-shouzhuo_grey` |
+| 第 5 年後 | 鬢角花白 | 災年與家業吃緊 | `look_zheng_shouzhuo_grey` |
 
 ## 11. 立繪與演出
 

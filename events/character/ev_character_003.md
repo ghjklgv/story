@@ -20,7 +20,7 @@ script: script/character/ev_character_003.dialogue
 | 項目 | 內容 |
 |---|---|
 | 時間窗口 | 第 4 年 |
-| 前置旗標 | 主角在槐里；`mem_han-jin_kept_secret` 或老韓敬重 ≥ 30；未 `flag_told_on_han` |
+| 前置旗標 | 主角在槐里；`mem_han_jin_kept_secret` 或老韓敬重 ≥ 30；未 `flag_told_on_han` |
 | 性格條件 | 主角未曾在序章中失信（例如答應小妹的事沒做到，會記為失信） |
 | 觸發方式 | 角色主動找上門：老韓託人叫主角「來拉風箱」 |
 

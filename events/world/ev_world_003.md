@@ -31,7 +31,7 @@ script: script/world/ev_world_003.dialogue
 
 ## 4. 不插手的結果
 
-母親典當嫁妝繳了山陵錢，銀簪換成木簪（`look_zhou-shi_wood_pin`）；家書寫「家中一切安好」。
+母親典當嫁妝繳了山陵錢，銀簪換成木簪（`look_zhou_shi_wood_pin`）；家書寫「家中一切安好」。
 
 ## 5. 選擇與結果
 

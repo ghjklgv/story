@@ -108,7 +108,7 @@ tier: major
 
 | 記憶旗標 | 他會怎麼提起 |
 |---|---|
-| `mem_zheng-he_taught_to_read` | 「這字是{{p_sibling}}教我認的。」 |
+| `mem_zheng_he_taught_to_read` | 「這字是{{p_sibling}}教我認的。」 |
 
 ## 8. 命運線
 
@@ -149,7 +149,7 @@ tier: major
 
 | 時間或條件 | 變化 | 原因 | 外觀旗標 |
 |---|---|---|---|
-| 成年 | 腰掛藥囊，指尖染藥色 | 習醫 | `look_zheng-he_healer` |
+| 成年 | 腰掛藥囊，指尖染藥色 | 習醫 | `look_zheng_he_healer` |
 
 ## 11. 立繪與演出
 

@@ -1,0 +1,112 @@
+# event: ev_home_001
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, zheng-he, shi-tou
+# purpose: 開場；父親教第一套拳，以三道問答決定主角的初始性格
+# status: L2
+
+~ start
+
+narrator: [bgm=home_spring]元年，春。槐里的老槐樹剛冒新芽。
+narrator: 鄭家院子裡，天才濛濛亮，地上已經畫好了一個圈。
+zheng-shouzhuo: [expr=溫和]{{player_given}}，站進來。
+zheng-shouzhuo: 爹年輕時跟族裡學過幾手拳腳，沒學成什麼，倒也沒忘乾淨。今天起，教給你。
+zhou-shi: [enter=right][expr=嗔怪]教歸教，別把孩子摔壞了。
+zheng-shouzhuo: [expr=溫和]知道，知道。
+zheng-shouzhuo: 動手之前，爹先問你一句。
+=> question_1
+
+~ question_1
+
+zheng-shouzhuo: 你學武，是想做什麼？
+- 保護爹娘和妹妹。
+	set trait_heart -= 10
+	set stat_yizhi += 3
+	zheng-shouzhuo: [expr=欣慰]……好。這話，爹記下了。
+- 行俠仗義，像說書人講的那樣。
+	set trait_mercy -= 10
+	set trait_order -= 5
+	set stat_yizhi += 3
+	zheng-shouzhuo: [expr=溫和]說書人講的俠客，十個裡有九個是編的。剩下那一個，你去做做看。
+- 不讓人欺負。
+	set trait_temper += 10
+	set stat_liliang += 3
+	zheng-shouzhuo: [expr=憂心]不讓人欺負，也別去欺負人。
+- 做天下第一。
+	set trait_order += 10
+	set stat_liliang += 3
+	zhou-shi: [expr=嗔怪]口氣倒不小。
+	zheng-shouzhuo: [expr=溫和]天下第一，也得先學會站穩。
+=> lesson
+
+~ lesson
+
+narrator: 父親教的是一套再粗淺不過的拳，七個架子，翻來覆去。
+narrator: 練到日頭升到牆頭，{{player_given}}的手臂已經抬不起來。
+zheng-he: [enter=left][expr=笑]{{p_sibling}}！{{p_sibling}}！我的風箏掛到石家的樹上了！
+narrator: [sfx=footsteps_run]小妹拉著衣角往外跑。父親擺擺手：去吧。
+=> question_2
+
+~ question_2
+
+narrator: 石家門口那棵棗樹不高，風箏卡在第二根橫枝上。
+narrator: 樹下已經有人了。
+shi-tou: [enter=right][expr=挑釁]喲，鄭家的。這風箏是我先看見的。
+narrator: 石頭一身泥，鼻涕掛到嘴邊，袖子一捲，抱住樹幹就往上爬。
+- 跟石頭搶，一起往上爬。
+	set trait_temper += 10
+	set stat_minjie += 3
+	narrator: [sfx=branch_snap]兩個人在樹上扭成一團，連人帶風箏摔進了泥坑。
+	shi-tou: [expr=齜牙]呸！算你今天運氣好！
+	narrator: 風箏破了一個洞，小妹倒是笑得直不起腰。
+- 站在樹下等石頭拿下來，再開口要。
+	set trait_temper -= 10
+	set stat_minjie += 2
+	shi-tou: [expr=挑釁]想要？叫一聲好聽的。
+	player: 那是我妹妹的。
+	shi-tou: ……拿去拿去，破風箏，誰稀罕。
+- 回去找大人來。
+	set trait_order -= 10
+	set stat_minjie += 2
+	narrator: 等父親趕來，石頭早溜得不見人影，風箏端端正正擺在門檻上。
+- 從樹的另一邊，悄悄爬上去。
+	set trait_guile += 10
+	set stat_minjie += 3
+	narrator: 石頭還在跟樹幹較勁，風箏已經到了{{player_given}}手裡。
+	shi-tou: [expr=齜牙]你使詐！鄭家的，你給我等著！
+zheng-he: [expr=笑]{{p_sibling}}最厲害了！
+=> question_3
+
+~ question_3
+
+narrator: 午後接著練。第五個架子要單腳站穩，{{player_given}}摔了第三次。
+zheng-shouzhuo: [expr=溫和]還練不練？
+- 咬著牙站起來：「再來。」
+	set stat_yizhi += 5
+	zheng-shouzhuo: [expr=欣慰]這股勁，比爹當年強。
+- 問：「爹，為什麼要這樣站？」
+	set skill_wenmo += 5
+	zheng-shouzhuo: [expr=溫和]下盤不穩，拳就是空的。讀書也一樣，根基不牢，字寫得再好看也沒用。
+- 趁父親轉身，溜到廊下歇著。
+	set trait_order += 5
+	zhou-shi: [expr=嗔怪]我可都看見了。
+	zheng-shouzhuo: [expr=溫和]……罷了，頭一天，歇一會兒也好。
+- 把剛學的架子，比劃給小妹看。
+	set trait_heart -= 10
+	zheng-he: [expr=笑]{{p_sibling}}，我也要學！
+	if player_gender == "female":
+		zheng-shouzhuo: [expr=溫和]好，好，姊妹倆一塊兒學。
+		zhou-shi: [expr=嗔怪]兩個丫頭都舞刀弄棒的，將來誰敢上門提親？
+	else:
+		zheng-shouzhuo: [expr=溫和]好，好，兄妹倆一塊兒學。
+		zhou-shi: [expr=嗔怪]你自己學就算了，別教壞妹妹。
+=> ending
+
+~ ending
+
+narrator: 天黑前，父親收了架子。
+zheng-shouzhuo: [expr=溫和]讀書明理，練武強身，兩樣都不能偏廢。明天卯時，還在這裡。
+zhou-shi: [expr=精明]先吃飯。練武的人，不吃飽哪來的力氣。
+set aff_zheng_shouzhuo += 5
+set flag_ev_home_001_done = true
+narrator: 這一年，{{player_given}}八歲。
+=> END

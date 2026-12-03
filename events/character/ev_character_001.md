@@ -43,7 +43,7 @@ script: script/character/ev_character_001.dialogue
 | 選項 | 性格門檻 | 性格偏移 | 關係變化 | 旗標 | 立即結果 |
 |---|---|---|---|---|---|
 | 正面打（勝） | — | 烈 +5 | 石頭敬重 +15、好感 +5 | `ws_shitou_fight` = win | 力量或敏捷 +3 |
-| 正面打（敗） | — | — | 石頭好感 +10 | `ws_shitou_fight` = lose | 意志 +3；被砸一身大便（`mem_shi-tou_dung_fight`） |
+| 正面打（敗） | — | — | 石頭好感 +10 | `ws_shitou_fight` = lose | 意志 +3；被砸一身大便（`mem_shi_tou_dung_fight`） |
 | 打成平手後一起躺在地上 | 依戰鬥結果 | 情 -5 | 石頭好感 +15、敬重 +10 | `ws_shitou_fight` = draw | 兩人分吃偷來的棗子 |
 | 不打：「我不跟你打了」 | — | 靜 -10 | 石頭敬重 -10、仇 +5 | `ws_shitou_fight` = refuse | — |
 | 使詐（叫大人、設陷阱） | 詭 ≥ 20 | 詭 +10 | 石頭仇 +15 | `ws_shitou_fight` = trick | 贏了，但鄉里孩子看不起 |
