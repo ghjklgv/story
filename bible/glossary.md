@@ -111,3 +111,4 @@
 | 石榴、石磊 | 人名 | 石頭的本名：主角為男時為女，名石榴；主角為女時為男，名石磊 | `characters/shi-tou.md` |
 | 鄭禾 | 人名 | 小妹的預設名（可自訂），小名阿禾 | `characters/zheng-he.md` |
 | 鄭守拙 | 字 | 字退之 | `characters/zheng-shouzhuo.md` |
+| 沙河堡 | 地名 | 隴右邊城（暫名），十年前韓燼失守之地，遭拓跋烈所部偽裝的馬賊屠城 | `characters/han-jin.md` |
