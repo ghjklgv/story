@@ -12,5 +12,6 @@
 | `clans.md` | 十門 |
 | `martial-arts.md` | 武學：性格傾向、代價、行事影響、相剋配對 |
 | `geography.md` | 地理與場景 |
-| `achievements.md` | 成就：白銀成就與結算要點 |
+| `achievements.md` | 成就：分級與登記 |
+| `items.md` | 物品：丹藥、天材地寶、裝備、秘笈 |
 | `glossary.md` | 名詞表 |
