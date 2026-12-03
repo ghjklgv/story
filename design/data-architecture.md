@@ -148,6 +148,7 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 武力、財力、人望 | `fac_ID_wuli`、`fac_ID_caili`、`fac_ID_renwang` | 1～999 |
 | 地盤 | `fac_ID_dipan` | 州的清單 |
 | 立場 | `fac_ID_stance` | 擁護王朝／中立／反王朝 |
+| 正邪 | `fac_ID_align` | 正道／邪異／魔道（朝堂不分） |
 | 存亡 | `fac_ID_alive` | bool |
 | 勢力之間的關係 | `rel_勢力A_勢力B` | -300～300：世仇、敵對、中立、友好、同盟 |
 
