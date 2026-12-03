@@ -5,7 +5,7 @@ status: template
 
 設定順序：先定核心武學與其代價（`martial-arts.md`），再推導門規與行事。
 
-各類勢力的詳細條目：九宗見 `sects.md`，十派見 `schools.md`；十門、朝堂勢力待建。
+各類勢力的詳細條目：九宗見 `sects.md`，十派見 `schools.md`，十門見 `clans.md`；朝堂勢力待建。
 
 ## 勢力一覽
 
@@ -33,6 +33,16 @@ status: template
 | `fac_yeyu` | 夜雨樓（暫名） | 派 | 劍、暗器 | 見 `schools.md` | 易州（河北道） | 可 |
 | `fac_jinglei` | 驚雷谷 | 隱世 | 拳 | 極陽成雷，單傳 | 不詳 | 僅由掌門選中 |
 | `fac_xuanbing` | 玄冰淵 | 隱世 | 掌 | 極陰盛冰，單傳 | 不詳 | 僅由掌門選中 |
+| `fac_fengchi` | 鳳池府 | 門 | 劍、指 | 見 `clans.md` | 洛陽（河南道） | 不收外人 |
+| `fac_mingzhong` | 鳴鐘山莊 | 門 | 槍、拳 | 見 `clans.md` | 太原（河東道） | 不收外人 |
+| `fac_wuyi` | 烏衣園 | 門 | 劍、指 | 見 `clans.md` | 金陵（江南道） | 不收外人 |
+| `fac_qinxin` | 琴心苑 | 門 | 掌、指 | 見 `clans.md` | 揚州（淮南道） | 不收外人 |
+| `fac_chiwu` | 尺五莊 | 門 | 劍、掌 | 見 `clans.md` | 長安（關內道） | 不收外人 |
+| `fac_dingxi` | 定西府 | 門 | 槍、刀 | 見 `clans.md` | 涼州（隴右道） | 不收外人 |
+| `fac_sangzi` | 桑梓莊 | 門 | 棍、拳 | 見 `clans.md` | 滎陽（河南道） | 不收外人 |
+| `fac_cangfeng` | 藏鋒山莊 | 門 | 劍 | 見 `clans.md` | 江陵（山南道） | 不收外人 |
+| `fac_jingu` | 金谷園 | 門 | 暗器（以錢為鏢） | 見 `clans.md` | 洛陽（河南道） | 不收外人 |
+| `fac_yuexiu` | 越秀山莊 | 門 | 刀、棍 | 見 `clans.md` | 廣州（嶺南道） | 不收外人 |
 
 ## 勢力關係矩陣（初始值）
 

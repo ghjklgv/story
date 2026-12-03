@@ -9,6 +9,7 @@
 | `factions.md` | 勢力：總表與模板 |
 | `sects.md` | 九宗 |
 | `schools.md` | 十派 |
+| `clans.md` | 十門 |
 | `martial-arts.md` | 武學：性格傾向、代價、行事影響、相剋配對 |
 | `geography.md` | 地理與場景 |
 | `achievements.md` | 成就：白銀成就與結算要點 |
