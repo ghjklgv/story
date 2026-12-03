@@ -31,7 +31,20 @@
 | `stat_neili_yin` | int | 0～上限 | 0 | 陰柔內力 |
 | `stat_neili_he` | int | 0～上限 | 0 | 陰陽融合內力 |
 | `stat_neili_max` | int | — | 程式計算 | 內力上限，依根骨，只讀 |
-| `skill_` | int | 1～999 | 依家中成長期 | 生活技能，各項見設計總綱 5.12 |
+| `skill_liandan` | int | 1～999 | 依家中成長期 | 煉丹 |
+| `skill_duanzao` | int | 1～999 | 依家中成長期 | 鍛造 |
+| `skill_yishu` | int | 1～999 | 依家中成長期 | 醫術 |
+| `skill_caiji` | int | 1～999 | 依家中成長期 | 採集 |
+| `skill_jianding` | int | 1～999 | 依家中成長期 | 鑑定 |
+| `skill_jingshang` | int | 1～999 | 依家中成長期 | 經商 |
+| `skill_nongshi` | int | 1～999 | 依家中成長期 | 農事 |
+| `skill_wenmo` | int | 1～999 | 依家中成長期 | 文墨 |
+| `skill_yinlv` | int | 1～999 | 依家中成長期 | 音律 |
+| `skill_yirong` | int | 1～999 | 依家中成長期 | 易容 |
+| `skill_miaoshou` | int | 1～999 | 依家中成長期 | 妙手 |
+| `skill_qishu` | int | 1～999 | 依家中成長期 | 騎術 |
+| `skill_shuixing` | int | 1～999 | 依家中成長期 | 水性 |
+| `skill_pengren` | int | 1～999 | 依家中成長期 | 烹飪 |
 | `dominant_trait` | enum | `"軸名+"`／`"軸名-"`／`"none"` | 程式計算 | 最突出的性格軸 |
 
 ## 登記表

@@ -1,6 +1,6 @@
 # CLAUDE.md — 武俠遊戲劇本專案
 
-每次接手本專案先讀本檔，再讀 `design/design-bible.md`。動筆前依任務讀取相關設定。
+每次接手本專案先讀本檔，再讀 `design/data-architecture.md`（資料結構總覽）與 `design/design-bible.md`（設計規則）。動筆前依任務讀取相關設定。
 
 ## 專案定位
 
@@ -59,6 +59,7 @@
 4. 更新 `tracking/progress.md` 的層級
 5. 連鎖影響回寫到相關角色卡（命運線）與勢力條目
 6. 新增劇本變數、系統呼叫或通用行動模板時，同步更新 `dialogue_spec/cheatsheet.md`
+7. 新增或修改資料結構、ID、勢力時，同步更新 `design/data-architecture.md`
 
 ## 命名規則
 
