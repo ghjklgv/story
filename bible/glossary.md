@@ -231,3 +231,16 @@
 | 奪魄掌 | 武學 | 雲夢宗掌，地中 | `bible/martial-arts.md` |
 | 雲夢大澤劍 | 武學 | 雲夢宗鎮派絕學，劍，天下 | `bible/martial-arts.md` |
 | 南柯術 | 武學 | 雲夢宗禁術，心法，地上 | `bible/martial-arts.md` |
+| 晝夜功 | 武學 | 衡山宗心法，黃上 | `bible/martial-arts.md` |
+| 星移步 | 武學 | 衡山宗輕功，黃中 | `bible/martial-arts.md` |
+| 點星指 | 武學 | 衡山宗指，黃上 | `bible/martial-arts.md` |
+| 寒暑掌 | 武學 | 衡山宗掌，黃上 | `bible/martial-arts.md` |
+| 五行功 | 武學 | 衡山宗心法，玄上 | `bible/martial-arts.md` |
+| 步天歌 | 武學 | 衡山宗輕功，玄下 | `bible/martial-arts.md` |
+| 推命指 | 武學 | 衡山宗指，玄中 | `bible/martial-arts.md` |
+| 飛霜掌 | 武學 | 衡山宗掌，玄中 | `bible/martial-arts.md` |
+| 渾天功 | 武學 | 衡山宗心法，地上 | `bible/martial-arts.md` |
+| 命星指 | 武學 | 衡山宗指，地中 | `bible/martial-arts.md` |
+| 吞月掌 | 武學 | 衡山宗掌，地中 | `bible/martial-arts.md` |
+| 天機指 | 武學 | 衡山宗鎮派絕學，指，天下 | `bible/martial-arts.md` |
+| 熒惑術 | 武學 | 衡山宗禁術，心法，地上 | `bible/martial-arts.md` |
