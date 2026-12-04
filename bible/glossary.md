@@ -258,3 +258,15 @@
 | 凌虛腿 | 武學 | 羅浮宗腿，地中 | `bible/martial-arts.md` |
 | 蝶影劍 | 武學 | 羅浮宗鎮派絕學，劍，天下 | `bible/martial-arts.md` |
 | 忘機術 | 武學 | 羅浮宗禁術，心法，地上 | `bible/martial-arts.md` |
+| 蓬蒿功 | 武學 | 丐幫心法，黃上 | `bible/martial-arts.md` |
+| 哀鴻步 | 武學 | 丐幫輕功，黃上 | `bible/martial-arts.md` |
+| 枯藤棍 | 武學 | 丐幫棍，黃上 | `bible/martial-arts.md` |
+| 乞火掌 | 武學 | 丐幫掌，黃上 | `bible/martial-arts.md` |
+| 寒衣功 | 武學 | 丐幫心法，玄中 | `bible/martial-arts.md` |
+| 鴻雁棍 | 武學 | 丐幫棍，玄中 | `bible/martial-arts.md` |
+| 牽衣掌 | 武學 | 丐幫掌，玄中 | `bible/martial-arts.md` |
+| 石縫功 | 武學 | 丐幫心法，地中 | `bible/martial-arts.md` |
+| 連枷棍 | 武學 | 丐幫棍，地中 | `bible/martial-arts.md` |
+| 凍骨掌 | 武學 | 丐幫掌，地中 | `bible/martial-arts.md` |
+| 苦海行舟 | 武學 | 丐幫幫主絕技，棍，地上 | `bible/martial-arts.md` |
+| 薤露訣 | 武學 | 丐幫禁術，心法，地上 | `bible/martial-arts.md` |
