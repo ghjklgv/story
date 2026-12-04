@@ -244,3 +244,17 @@
 | 吞月掌 | 武學 | 衡山宗掌，地中 | `bible/martial-arts.md` |
 | 天機指 | 武學 | 衡山宗鎮派絕學，指，天下 | `bible/martial-arts.md` |
 | 熒惑術 | 武學 | 衡山宗禁術，心法，地上 | `bible/martial-arts.md` |
+| 心齋功 | 武學 | 羅浮宗心法，黃上 | `bible/martial-arts.md` |
+| 斥鴳步 | 武學 | 羅浮宗輕功，黃上 | `bible/martial-arts.md` |
+| 秋毫劍 | 武學 | 羅浮宗劍，黃上 | `bible/martial-arts.md` |
+| 踏萍腿 | 武學 | 羅浮宗腿，黃上 | `bible/martial-arts.md` |
+| 無待功 | 武學 | 羅浮宗心法，玄中 | `bible/martial-arts.md` |
+| 御風步 | 武學 | 羅浮宗輕功，玄上 | `bible/martial-arts.md` |
+| 郢斤劍 | 武學 | 羅浮宗劍，玄中 | `bible/martial-arts.md` |
+| 長風腿 | 武學 | 羅浮宗腿，玄中 | `bible/martial-arts.md` |
+| 大椿功 | 武學 | 羅浮宗心法，地中 | `bible/martial-arts.md` |
+| 扶搖九萬里 | 武學 | 羅浮宗輕功，地上 | `bible/martial-arts.md` |
+| 無厚劍 | 武學 | 羅浮宗劍，地中 | `bible/martial-arts.md` |
+| 凌虛腿 | 武學 | 羅浮宗腿，地中 | `bible/martial-arts.md` |
+| 蝶影劍 | 武學 | 羅浮宗鎮派絕學，劍，天下 | `bible/martial-arts.md` |
+| 忘機術 | 武學 | 羅浮宗禁術，心法，地上 | `bible/martial-arts.md` |
