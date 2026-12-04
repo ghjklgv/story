@@ -111,6 +111,7 @@
 | `flag_rushed_home` | bool | false | ev_world_004 | ev_world_004 | 在宗門的主角第 8 年趕回槐里 |
 | `flag_left_sect_unauthorized` | bool | false | ev_world_004 | 成年後宗門事件 | 私自下山 |
 | `ws_family_fate` | enum | none | 序章結算 | ev_home_003、成年後 | 家人遭遇：safe／homeless／father_wounded／father_dead |
+| `ws_shahe_proof` | enum | none | 序章柴房線、烽火 | 成年後睚眥鎮、鎮岳司、韓燼線 | 沙河堡軍令與假家書的去處：none／han_jin／court／yazi／public／kept／burned／lost（`bible/prologue.md` 3.2） |
 | `ws_huaili_state` | enum | none | 序章結算 | 成年後 | 槐里狀態：held／ruined／occupied |
 | `ws_sister_path` | enum | with_family | 序章結算 | 成年後 | 小妹去處：with_family／baicao |
 | `flag_ev_home_003_done` | bool | false | ev_home_003 | — | 成年決定去向 |
