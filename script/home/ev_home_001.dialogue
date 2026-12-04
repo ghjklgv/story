@@ -107,6 +107,7 @@ narrator: 天黑前，父親收了架子。
 zheng-shouzhuo: [expr=溫和]讀書明理，練武強身，兩樣都不能偏廢。明天卯時，還在這裡。
 zhou-shi: [expr=精明]先吃飯。練武的人，不吃飽哪來的力氣。
 set aff_zheng_shouzhuo += 5
+do Game.learn_martial("ma_sang_zi_quan", 1)
 set flag_ev_home_001_done = true
 narrator: 這一年，{{player_given}}八歲。
 => END

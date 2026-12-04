@@ -198,6 +198,9 @@ else:
 | `do Game.make_promise("承諾ID", "期限")` | 登記主角許下的承諾（設計總綱 6.9）；期限可留空 |
 | `do Game.keep_promise("承諾ID")`、`do Game.break_promise("承諾ID")` | 兌現或背棄承諾；逾期由系統自動判定失信 |
 | `Game.recent_broken()` | 30 天內的失信次數 |
+| `do Game.give_item("物品ID", 數量)` | 給予主角物品 |
+| `do Game.choose_sect_for_route()` | 開啟選擇宗門的介面，結果寫入 `player_route_target` |
+| `do Game.start_route("路線")` | 序章結束，進入成年後的路線 |
 | `do Game.resolve_prologue("選擇")` | 序章終局結算：依序章累積狀態與終局選擇，決定家人遭遇與槐里狀態 |
 
 新增系統呼叫須先在本表登記。

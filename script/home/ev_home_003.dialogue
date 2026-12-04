@@ -1,0 +1,103 @@
+# event: ev_home_003
+# location: loc_huaili
+# characters: player, zheng-shouzhuo, zhou-shi, zheng-he, han-jin
+# purpose: 序章終章：依家人遭遇開場，主角十六歲，決定成年後的去向
+# status: L2
+
+~ start
+
+if ws_family_fate == "safe":
+	=> open_safe
+elif ws_family_fate == "homeless":
+	=> open_homeless
+elif ws_family_fate == "father_wounded":
+	=> open_wounded
+else:
+	=> open_dead
+
+~ open_safe
+
+narrator: [bgm=after_war]鄭家宅院燒了一半。剩下的廂房裡，一家人圍著一張缺了腳的桌子，吃了戰後第一頓飯。
+zheng-shouzhuo: [expr=溫和]田還在，人也在。積善之家……總算有點餘慶。
+zheng-shouzhuo: [expr=欣慰]{{player_given}}，你大了。想去哪，就去吧。記得寫信。
+zheng-he: [expr=賭氣]{{p_sibling}}又要走……
+=> han
+
+~ open_homeless
+
+narrator: [bgm=after_war]鄭家只剩一片焦黑的地基。一家人在廢墟上搭了個草棚。
+zhou-shi: [expr=強笑]房子燒了可以再蓋。人在就好。
+narrator: 母親從灶底下摸出一個布包，塞進{{player_given}}手裡。是家裡最後一點銀子。
+zhou-shi: [expr=心疼]拿著。你走了，家裡反倒少一張嘴。
+set money += 3000
+=> han
+
+~ open_wounded
+
+narrator: [bgm=after_war]南逃路上的一座破廟。父親躺在草堆上，胸口纏著布，說不出話，只握著{{player_given}}的手。
+zhou-shi: [expr=強忍]我帶你爹去南邊你外祖家。家裡的事，你別管。
+zhou-shi: [expr=心疼]出去闖吧。闖出個樣子來，比守著我們有用。
+zheng-he: [expr=擔心]{{p_sibling}}，我會照顧爹的。
+=> han
+
+~ open_dead
+
+narrator: [bgm=grief]南逃路上，只剩母親一個人坐在路邊。
+zhou-shi: [expr=強忍]你爹……沒跟上來。
+zhou-shi: [expr=心疼]阿禾也走散了。有人說，看見一群揹藥箱的人把她帶走了，往南邊去。
+narrator: 母親沒有哭。她把父親的方巾疊好，放進{{player_given}}的包袱裡。
+set flag_revenge_lulin = true
+=> han
+
+~ han
+
+if ws_han_fate == "survived":
+	narrator: 臨別時，路口站著一個高大的身影。右腿微跛，腰上重新佩了刀。
+	han-jin: [expr=沉默]我不答應你什麼。往哪走，我送你一程。
+elif ws_han_fate == "died":
+	narrator: 包袱裡多了一樣東西：一把漆都掉光了的刀。刀鞘上刻著兩個字：韓燼。
+	do Game.give_item("item_han_jin_blade", 1)
+=> choose
+
+~ choose
+
+narrator: [bgm=crossroad]這一年，{{player_given}}十六歲。往哪裡去？
+- 回山上去。 [if player_sect != "none"]
+	set player_route = "sect"
+	set player_route_target = player_sect
+	narrator: 宗門還在山上。江湖亂了，山上也不會清靜。
+- 上山拜師。 [if player_sect == "none"]
+	set player_route = "sect"
+	do Game.choose_sect_for_route()
+	narrator: 十歲那年沒去成的山門，如今自己走上去。
+- 去找破碗老六。 [if flag_met_gaibang]
+	set player_route = "school"
+	set player_route_target = "fac_gaibang"
+	narrator: 老六說過，哪天在外頭混不下去了，報他的名字。
+- 往南走，去找阿禾。 [if ws_sister_path == "baicao"]
+	set player_route = "school"
+	set player_route_target = "fac_baicao"
+	narrator: 揹藥箱的人往南去了。嶺南，廣州，百草谷。
+- 投靠藩鎮，謀個出身。
+	set player_route = "retainer"
+	- 狴犴鎮（天平軍，崔秉公），就在河南道。
+		set player_route_target = "fac_zhen_bian"
+	- 囚牛鎮（清商軍，蕭韶），過了淮河就是。
+		set player_route_target = "fac_zhen_qiuniu"
+- 去縣城應鎮岳司的招募。
+	set player_route = "office"
+	set player_route_target = "fac_zhenyue"
+	narrator: 縣城牆上貼著告示：鎮岳司招募差役，亂世缺人。
+- 回滎陽，投奔桑梓莊。
+	set player_route = "clan_return"
+	set player_route_target = "fac_sangzi"
+	if flag_saved_deeds:
+		narrator: 包袱裡有那本從火裡搶出來的族譜。宗家總得認這個。
+	else:
+		narrator: 宗家會收留一個落難的旁支子弟。至於認不認，是另一回事。
+- 哪裡都不投靠，先出去看看。
+	set player_route = "roam"
+	narrator: 天下這麼大，先走走再說。
+set flag_ev_home_003_done = true
+do Game.start_route(player_route)
+=> END

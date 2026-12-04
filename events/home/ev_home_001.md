@@ -56,7 +56,7 @@ script: script/home/ev_home_001.dialogue
 
 | 選項 | 性格門檻 | 性格偏移 | 關係變化 | 旗標 | 立即結果 |
 |---|---|---|---|---|---|
-| 三道問答 | — | 見上表 | 父親好感 +5 | `flag_ev_home_001_done` | 解鎖鄭氏粗淺拳腳（入門）；解鎖序章小任務（`bible/home.md`） |
+| 三道問答 | — | 見上表 | 父親好感 +5 | `flag_ev_home_001_done` | 解鎖桑梓拳（`ma_sang_zi_quan`，入門）；解鎖序章小任務（`bible/home.md`） |
 
 ## 6. 連鎖影響
 

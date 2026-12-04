@@ -89,7 +89,7 @@
 | `flag_refused_han` | bool | false | ev_character_003 | — | 拒絕老韓傳功 |
 | `flag_rum_002_heard` | bool | false | rum_002 | — | 聽過祁連犯禁傳聞 |
 | `flag_saw_han_portrait` | bool | false | rum_002 | ev_character_004 | 注意到海捕畫像像老韓 |
-| `ws_han_fate` | enum | none | ev_character_004 | ev_world_004 | 韓燼去向：fled／defended／taken |
+| `ws_han_fate` | enum | none | ev_character_004、序章結算 | ev_world_004、ev_home_003 | 韓燼去向：fled／defended／taken；序章結算後 survived／died |
 | `flag_learned_shahe` | bool | false | ev_character_004 | rum_003、成年後 | 得知沙河堡完整經過 |
 | `flag_saw_wood_pin` | bool | false | ev_world_003 | — | 注意到母親的木簪 |
 | `flag_learned_tax` | bool | false | ev_world_003 | — | 查出縣尉多收山陵錢 |
@@ -110,6 +110,13 @@
 | `flag_shahe_army_clue` | bool | false | rum_003 | 成年後 | 老兵說出拓跋烈的兵扮馬賊的線索 |
 | `flag_rushed_home` | bool | false | ev_world_004 | ev_world_004 | 在宗門的主角第 8 年趕回槐里 |
 | `flag_left_sect_unauthorized` | bool | false | ev_world_004 | 成年後宗門事件 | 私自下山 |
+| `ws_family_fate` | enum | none | 序章結算 | ev_home_003、成年後 | 家人遭遇：safe／homeless／father_wounded／father_dead |
+| `ws_huaili_state` | enum | none | 序章結算 | 成年後 | 槐里狀態：held／ruined／occupied |
+| `ws_sister_path` | enum | with_family | 序章結算 | 成年後 | 小妹去處：with_family／baicao |
+| `flag_ev_home_003_done` | bool | false | ev_home_003 | — | 成年決定去向 |
+| `player_route` | enum | none | ev_home_003 | 成年後 | 成年時選的路線：sect／school／clan_return／retainer／office／roam |
+| `player_route_target` | enum | none | ev_home_003 | 成年後 | 路線目標勢力 ID |
+| `flag_revenge_lulin` | bool | false | ev_home_003 | 成年後 | 父親死於綠林之手，主角記下此仇 |
 | `flag_ev_sect_001_done` | bool | false | ev_sect_001 | — | 事件完成 |
 | `flag_ev_character_001_done` | bool | false | ev_character_001 | — | 事件完成 |
 | `flag_ev_world_001_done` | bool | false | ev_world_001 | — | 事件完成 |
@@ -131,4 +138,6 @@
 | `ltr_home_001` | 書信 | ev_sect_002 | 入門後第一封家書 |
 | `ltr_player_warn_001` | 書信 | rum_003 | 主角寫信勸家人預作準備 |
 | `ma_biancheng_dao` | 武學 | ev_character_003 | 邊城刀法：韓燼傳授的祁連宗刀法 |
-| `ev_home_003` | 事件（待建） | ev_world_004 | 成年，決定去向 |
+| `ev_home_003` | 事件 | ev_world_004 | 十六歲：成年，決定去向 |
+| `item_han_jin_blade` | 物品 | ev_home_003 | 韓燼戰死後留下的刀 |
+| `ev_insight_001` | 事件（待建） | 序章結算 | 韓燼守槐里頓悟孤城萬仞 |
