@@ -185,6 +185,8 @@ else:
 | `do Game.spread_rumor("傳聞ID")` | 散布傳聞 |
 | `do Game.send_letter("書信ID", "延遲")` | 寄送家書或書信 |
 | `do Game.record("江湖錄條目ID")` | 寫入江湖錄 |
+| `Game.knows("角色ID", "消息ID")` | 某角色知道某消息到什麼程度：`"none"`／`"rumor"`／`"truth"`；角色ID 填 `player` 為主角（設計總綱 2.8） |
+| `do Game.learn("角色ID", "消息ID", "版本")` | 讓某角色得知某消息，版本為 `"rumor"` 或 `"truth"`；主角得知時同步更新人物簿與風聲頁 |
 | `do Game.trigger_insight("頓悟ID")` | 進入頓悟演出 |
 | `do Game.achieve("成就ID")` | 達成成就；白銀成就會詢問玩家是否結束遊戲 |
 | `do Game.npc_line(角色ID, "欄位")` | 通用行動模板中取用角色台詞（角色卡第 12 節）；無則用模板通用台詞 |

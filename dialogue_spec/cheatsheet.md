@@ -30,11 +30,14 @@
 | 基礎數值門檻 | `stat_liliang`、`stat_minjie`、`stat_gengu`、`stat_yizhi`、`stat_wuxing` | `[if stat_liliang >= 300]` |
 | 生活技能門檻 | `skill_` | `[if skill_yishu >= 200]`（醫術） |
 | 修為境界 | `stat_jingjie`（1～20） | `if stat_jingjie >= 13:`（宗師境以上） |
+| 江湖榜名次 | `rank_tian`、`rank_qianlong`、`rank_qifeng`（0 為未上榜；外貌二榜不收主角） | `if rank_tian > 0 and rank_tian <= 10:`（天榜前十） |
 | 武學程度 | `ma_xxx_level`（0 未學～4 心隨意轉） | `if ma_xxx_level >= 2:` |
 | NPC 對主角的態度 | `aff_`（好感）、`res_`（敬重）、`lov_`（情意）、`en_`（恩：他欠主角）、`zhai_`（債：主角欠他）、`chou_`（仇） | `if chou_xxx >= 50:` |
 | NPC 記得的事 | `mem_` | `if mem_xxx_saved_sister:` |
 | NPC 有沒有看見主角的外觀特徵 | `Game.sees()` | `if Game.sees("npc_guard", "black_nails") == "plain":` |
 | 事件做過沒 | `flag_` | `flag_ev_home_001_done` |
+| 某人知不知道某件事 | `Game.knows()` | `if Game.knows("shi-tou", "info_xxx") == "truth":` |
+| 讓某人得知某件事 | `Game.learn()` | `do Game.learn("player", "info_xxx", "rumor")` |
 | 世界狀態 | `ws_` | `ws_xxx_alive` |
 | 成就 | `ach_` | `ach_xxx` |
 
@@ -51,6 +54,7 @@
 | `dominant_trait` | 最突出的性格軸 |
 | `stat_gengu`、`stat_neili_max` | 總根骨、內力上限 |
 | `stat_xiuwei`、`stat_jingjie` | 修為、境界 |
+| `rank_` | 江湖榜名次 |
 | `ma_xxx_level` | 由層數換算的熟練等級 |
 | `Game.sees()` | 外觀是否被看見、是否被識破 |
 | 威力、勝負 | 戰鬥系統處理 |

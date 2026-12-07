@@ -60,6 +60,9 @@
 | `skill_qishu` | int | 1～999 | 依序章 | 騎術 |
 | `skill_shuixing` | int | 1～999 | 依序章 | 水性 |
 | `skill_pengren` | int | 1～999 | 依序章 | 烹飪 |
+| `rank_tian` | int | 0～100 | 程式計算 | 天榜名次，0 為未上榜，只讀 |
+| `rank_qianlong` | int | 0～50 | 程式計算 | 潛龍榜名次（男主角，30 歲以下），只讀 |
+| `rank_qifeng` | int | 0～50 | 程式計算 | 棲鳳榜名次（女主角，30 歲以下），只讀 |
 | `dominant_trait` | enum | `"軸名+"`／`"軸名-"`／`"none"` | 程式計算 | 最突出的性格軸 |
 
 ## 登記表
