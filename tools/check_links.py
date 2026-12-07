@@ -8,10 +8,11 @@ from collections import defaultdict
 ROOT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.')
 PREFIX = r'(?:flag|mem|aff|res|lov|en|zhai|chou|trait|stat|skill|rep|rel|fac|ws|ach|item|ma|src|exp|look|hide|home|rank|info|time|player|sister|prm)'
 VAR = re.compile(r'\b(' + PREFIX + r'_[A-Za-z0-9_]+|dominant_trait|money)\b')
-EVID = re.compile(r'\b((?:ev_[a-z]+_\d{3})|(?:rum|ltr|note)_\d{3})\b')
+EVID = re.compile(r'\b((?:ev_[a-z]+_\d{3})|(?:rum|ltr|note)_[a-z_]*\d{3})\b')
 STR_ID = re.compile(r'"((?:item|ma|ach|info|ev|rum|ltr|note|bt|prm|fac)_[A-Za-z0-9_]+)"')
 
 writes, reads = defaultdict(set), defaultdict(set)   # 變數 -> {事件}
+used_ids = set()                                      # 戰鬥、承諾等以字串使用的 ID
 links = defaultdict(set)                              # 事件 -> {被引用的事件}
 script_events = {}
 
@@ -36,6 +37,7 @@ for f in sorted(ROOT.glob('script/**/*.dialogue')):
                 if sid.startswith(('ev_', 'rum_', 'ltr_', 'note_')):
                     links[ev].add(sid)
                 elif sid.startswith(('bt_', 'prm_')):
+                    used_ids.add(sid)
                     continue
                 elif line.startswith('do Game.knows'):
                     reads[sid].add(ev)
@@ -110,7 +112,7 @@ dead = sorted(v for v in writes if v not in reads and v not in reg_readers and n
 done_flags = sorted(v for v in writes if re.fullmatch(r'flag_ev_\w+_done', v) and v not in reads and v not in reg_readers)
 unregistered = sorted(v for v in all_vars if v not in registered and not is_system(v)
                       and not v.startswith(('item_', 'ma_', 'ach_', 'info_')))
-unused = sorted(v for v in registered - all_vars if not is_system(v) and VAR.fullmatch(v))
+unused = sorted(v for v in registered - all_vars - used_ids if not is_system(v) and VAR.fullmatch(v))
 missing_events = sorted(f'{e}（被 {", ".join(sorted(src))} 引用）' for e, src in referenced.items()
                         if e not in event_files and e not in script_events)
 no_script = sorted(e for e, f in event_files.items() if e not in script_events and 'L1' not in f.read_text(encoding='utf-8')[:300])

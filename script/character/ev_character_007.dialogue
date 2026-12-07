@@ -1,0 +1,100 @@
+# event: ev_character_007
+# location: loc_huaili
+# characters: player, npc_tan_xiazi, npc_village_kid, npc_teahouse_guest
+# purpose: 衡山宗引子談瞎子；教學：風聲頁與人物簿（聽到預兆→找出時地→去改變）
+# status: L2
+
+~ start
+
+if flag_tan_prophecy:
+	if Game.at("loc_huaili_ferry"):
+		=> the_day
+	else:
+		=> missed
+narrator: [bgm=village_summer]第四年，入夏。鎮口算命攤前，瞎子談晦把三枚銅錢一枚一枚收回袖子裡。
+if flag_tan_read_three:
+	=> prophecy
+narrator: 他的攤子平常沒什麼人。給他三文錢，他會摸你的手骨，說些聽不懂的話。
+- 坐下，給三文錢，讓他算一卦。
+	set money -= 3
+	set flag_tan_read_three = true
+	npc_tan_xiazi: [expr=平靜]手骨硬，命也硬。……過幾天再來。我這幾天看見的東西，不太好。
+	set flag_ev_character_007_seen = true
+	=> END
+- 走開。
+	=> END
+
+~ prophecy
+
+npc_tan_xiazi: [expr=平靜]你又來了。正好。
+npc_tan_xiazi: 渡口撐船的周老四，家裡那個小兒子，七月初七，午時，水裡。
+npc_tan_xiazi: 我看見了。我看見的，從來沒錯過。
+do Game.learn("player", "info_tan_drowning", "rumor")
+narrator: （人物簿記下了一個人；風聲頁多了一條：七月初七，午時，渡口，周家小兒子。）
+- 「那我去救他。」
+	npc_tan_xiazi: [expr=平靜]命是改不了的。你去，也只是多看一回。
+	set flag_tan_challenged = true
+- 「你怎麼不去告訴他爹？」
+	npc_tan_xiazi: [expr=平靜]說了。他爹把我的攤子踢翻了。
+- 「瞎說。」
+	npc_tan_xiazi: [expr=平靜]但願。
+narrator: 離七月初七，還有十來天。
+do Game.schedule_event("ev_character_007", "第4年7月7日午時")
+set flag_tan_prophecy = true
+=> END
+
+~ the_day
+
+narrator: [bgm=river_noon]七月初七，午時。淮河渡口，日頭毒得睜不開眼。
+narrator: 周家的小兒子蹲在跳板盡頭，伸手撈一隻漂過來的木鴨子。
+- 衝過去，一把拽住他的後領。
+	=> saved
+- 喊他爹過來。
+	narrator: 周老四在船尾補網，回頭罵了一句，沒動。
+	narrator: 跳板一歪。
+	- 跳下水去撈。 [if skill_shuixing >= 20]
+		=> saved_water
+	- 還是衝過去拽。
+		=> saved_late
+
+~ saved
+
+narrator: [sfx=splash]跳板一歪，木鴨子漂走了。孩子在{{player_given}}手裡亂蹬，哇哇大哭。
+=> after_save
+
+~ saved_water
+
+narrator: [sfx=splash]河水比看起來急。{{player_given}}抓住孩子的時候，兩個人已經被沖出了十來丈。
+set skill_shuixing += 10
+=> after_save
+
+~ saved_late
+
+narrator: [sfx=splash]晚了一步。孩子落水，{{player_given}}跟著跳下去，嗆了好幾口水，總算把人拖上了岸。
+set stat_shangshi = 1
+=> after_save
+
+~ after_save
+
+narrator: 周老四抱著兒子，腿軟得站不起來。
+set ws_drown_saved = true
+set home_renwang += 5
+do Game.learn("player", "info_tan_drowning", "truth")
+narrator: 那天傍晚，算命攤收得很早。瞎子坐在老槐樹下，手裡捏著三枚銅錢，一直沒動。
+npc_tan_xiazi: [expr=動搖]……命，可改？
+npc_tan_xiazi: 你過來。我替你家也算一卦。從前不敢算，怕看見了也沒用。
+narrator: 他摸了很久。
+npc_tan_xiazi: [expr=沉重]第八年。北邊的火，會燒到這裡。你家門口的那條路，要先想好往哪裡走。
+set flag_tan_warning = true
+do Game.learn("player", "info_huaili_fire", "rumor")
+set flag_ev_character_007_done = true
+=> END
+
+~ missed
+
+narrator: 七月初七那天，渡口淹死了一個孩子。周老四的小兒子。
+narrator: 算命攤照常擺著。瞎子坐在那裡，好像什麼也沒發生過。
+set ws_drown_saved = false
+do Game.learn("player", "info_tan_drowning", "truth")
+set flag_ev_character_007_done = true
+=> END

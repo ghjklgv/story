@@ -1,0 +1,75 @@
+# event: ev_character_009
+# location: loc_huaili
+# characters: player, npc_da_jiao, npc_clan_steward, npc_village_kid
+# purpose: 天柱宗引子大腳；修橋。低悟性者的另一條路
+# status: L2
+
+~ start
+
+narrator: [bgm=after_rain]第四年秋。一場大水，把村口那座木橋沖得只剩兩根樁子。
+narrator: 河邊有個赤腳的挑夫，一個人在搬石頭。一塊磨盤大的青石，他扛起來就走。
+narrator: 村裡的人叫他大腳。他在槐里給人挑活，只吃飯，不收工錢。
+- 過去幫他搬。
+	=> help
+- 站著看。
+	narrator: 看了一下午，大腳一句話沒說，石頭搬了三十多塊。
+	set flag_ev_character_009_done = true
+	=> END
+
+~ help
+
+narrator: 一塊小石頭，{{player_given}}搬得滿頭大汗。大腳一手接過去，順手放到橋墩上。
+npc_da_jiao: [expr=直]你搬小的，我搬大的。
+narrator: 搬到第三天，鎮上的地主帶著兩個家丁來了。
+npc_clan_steward: [expr=smile]這岸邊的地，是我們莊上的。誰准你在這裡壘石頭？
+narrator: 宗家的三管事。他要的不是地，是過橋的錢。
+npc_da_jiao: [expr=直]橋是大家走的。
+- 跟管事講理：橋修好了，莊上的佃戶也要過河。 [if skill_wenmo >= 60 or home_renwang >= 30]
+	=> talk
+- 由大腳去。
+	=> push
+- 回家請爹出面。
+	=> father
+
+~ talk
+
+npc_clan_steward: [expr=neutral]……小小年紀，嘴倒利。罷了，修吧。橋修好了，記得是莊上讓的。
+set ws_bridge = "negotiated"
+set trait_guile -= 3
+=> done
+
+~ push
+
+narrator: 大腳沒說話，走到管事家院牆邊，雙手一推。
+narrator: [sfx=wall_collapse][shake]一丈長的土牆，倒了。
+npc_clan_steward: [expr=驚]你、你——
+npc_da_jiao: [expr=直]牆擋著路，我也推了。
+narrator: 三管事帶著家丁走了，再沒來過。宗家記下了這筆帳。
+set ws_bridge = "forced"
+set rep_fac_sangzi -= 10
+=> done
+
+~ father
+
+narrator: 父親去了一趟，回來時臉色不好看。橋可以修，但要鄭家出一半的工料錢。
+set money -= 300
+set ws_bridge = "paid"
+=> done
+
+~ done
+
+narrator: 第十天，橋修好了。比原來那座寬，也比原來那座穩。
+set flag_dajiao_bridge = true
+set stat_liliang += 5
+set stat_gengu_hou += 5
+set stat_gengu_xian += 2
+set home_renwang += 5
+if stat_wuxing <= 40 and stat_gengu_xian >= 50:
+	npc_da_jiao: [expr=罕見的笑]別人嫌你笨？天柱不嫌。
+	npc_da_jiao: 往南過了淮河，有座天柱山。山上的人只看你搬不搬得動石頭。
+	set flag_dajiao_tianzhu = true
+else:
+	npc_da_jiao: [expr=直]你力氣小，可是沒停。
+narrator: 那之後，大腳就住在了橋頭的窩棚裡。
+set flag_ev_character_009_done = true
+=> END

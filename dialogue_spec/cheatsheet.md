@@ -35,6 +35,7 @@
 | NPC 對主角的態度 | `aff_`（好感）、`res_`（敬重）、`lov_`（情意）、`en_`（恩：他欠主角）、`zhai_`（債：主角欠他）、`chou_`（仇） | `if chou_xxx >= 50:` |
 | NPC 記得的事 | `mem_` | `if mem_xxx_saved_sister:` |
 | NPC 有沒有看見主角的外觀特徵 | `Game.sees()` | `if Game.sees("npc_guard", "black_nails") == "plain":` |
+| 主角在不在某地 | `Game.at()` | `if Game.at("loc_huaili_ferry"):` |
 | 現在是什麼時辰 | `time_shichen` | `if time_shichen in ["子", "丑"]:`（深夜） |
 | 讓時間流逝 | `Game.advance_time()` | `do Game.advance_time("shichen", 2)` |
 | 事件做過沒 | `flag_` | `flag_ev_home_001_done` |

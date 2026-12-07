@@ -204,6 +204,8 @@ else:
 | `do Game.choose_sect_for_route()` | 開啟選擇宗門的介面，結果寫入 `player_route_target` |
 | `do Game.start_route("路線")` | 序章結束，進入成年後的路線 |
 | `do Game.resolve_prologue("選擇")` | 序章終局結算：依序章累積狀態與終局選擇，決定家人遭遇與槐里狀態 |
+| `Game.at("地點ID")` | 主角此刻是否在某地點（含所在時辰），回傳 bool；用於「人要在場才發生」的事件 |
+| `do Game.prologue_review()` | 序章結尾回顧「你成了什麼樣的人」，並使悟性、先天根骨定型（設計總綱 0.3；`bible/prologue.md` 第 5 節） |
 
 新增系統呼叫須先在本表登記。
 

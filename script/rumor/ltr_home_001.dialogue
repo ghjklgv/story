@@ -1,0 +1,20 @@
+# letter: ltr_home_001
+# from: zhou-shi
+# to: player
+# purpose: 入宗門後第一封家書；報喜不報憂的開始
+# status: L2
+
+~ start
+
+narrator: [bgm=letter]山下捎來一封信。信封上的字是母親的，筆畫很用力。
+zhou-shi: [expr=家書]吾兒見字如面。
+zhou-shi: 家中一切安好。你爹每日卯時，仍在院裡把那套拳打一遍，說是替你打的。
+zhou-shi: {{sister_name}}天天問你何時回來。我說山上的規矩大，叫她別鬧。
+zhou-shi: 山上冷，衣裳不夠就寫信來，別省。銀子夾在信裡，莫叫人看見。
+zhou-shi: 勿念。
+set money += 200
+if stat_jianghu >= 80:
+	narrator: 「家中一切安好」那幾個字，墨色比別處深，像是寫了又描過一遍。
+	set flag_letter_doubt = true
+set flag_ltr_home_001_read = true
+=> END

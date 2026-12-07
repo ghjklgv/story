@@ -482,7 +482,7 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 
 ### 9.3 系統呼叫
 
-`Game.start_battle`、`Game.battle_result`、`Game.advance_time`、`Game.schedule_event`、`Game.spread_rumor`、`Game.send_letter`、`Game.record`、`Game.trigger_insight`、`Game.achieve`、`Game.npc_line`、`Game.sees`、`Game.sect_exam`、`Game.assign_gifted_sect`、`Game.adjust_home`、`Game.learn_martial`、`Game.request_leave`、`Game.leave_granted`、`Game.resolve_prologue`、`Game.make_promise`、`Game.keep_promise`、`Game.break_promise`、`Game.recent_broken`、`Game.give_item`、`Game.choose_sect_for_route`、`Game.start_route`、`Game.knows`、`Game.learn`。用法見 `dialogue_spec/format.md` 第 8 節。
+`Game.start_battle`、`Game.battle_result`、`Game.advance_time`、`Game.schedule_event`、`Game.spread_rumor`、`Game.send_letter`、`Game.record`、`Game.trigger_insight`、`Game.achieve`、`Game.npc_line`、`Game.sees`、`Game.sect_exam`、`Game.assign_gifted_sect`、`Game.adjust_home`、`Game.learn_martial`、`Game.request_leave`、`Game.leave_granted`、`Game.resolve_prologue`、`Game.make_promise`、`Game.keep_promise`、`Game.break_promise`、`Game.recent_broken`、`Game.give_item`、`Game.choose_sect_for_route`、`Game.start_route`、`Game.knows`、`Game.learn`、`Game.at`、`Game.prologue_review`。用法見 `dialogue_spec/format.md` 第 8 節。
 
 ### 9.4 演出標籤
 

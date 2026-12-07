@@ -1,0 +1,119 @@
+# event: ev_world_005
+# location: loc_mangdang_foot
+# characters: player, npc_bandit, npc_lao_fan, npc_ya_heshang
+# purpose: 綠林盟引子老樊；教學：結陣與破陣、留活口、應對方式
+# status: L2
+
+~ start
+
+if player_sect != "none" and not flag_home_visit:
+	=> END
+narrator: [bgm=mountain_road]第六年秋。宗家收走族田後，家裡的帳一天比一天緊。
+narrator: 母親讓{{player_given}}把兩匹布送到芒碭山腳的集上，換一副給父親治咳嗽的藥。
+narrator: 山路拐彎處，五個頭包綠巾的漢子攔在路中間，刀都沒出鞘，卻站成了一個半圓。
+npc_bandit: [expr=smile]小娃娃，這條路是芒碭山的。過路，留下一匹布。
+narrator: 路邊的石頭上，坐著一個穿破袈裟的老和尚，像是走累了在歇腳。
+if flag_monk_approved or flag_monk_seen:
+	narrator: 是破廟裡那個不說話的老和尚。
+=> choice
+
+~ choice
+
+- 「這布是換藥給我爹治病的。」
+	=> filial
+- 交出一匹布。
+	set money -= 100
+	set ws_foothill = "paid"
+	narrator: 漢子們讓開了路。一個嘍囉在背後笑：鄭家的崽子，也就這點膽子。
+	=> market
+- 擺開架子。
+	=> fight
+- 往回走，繞小路。 [if stat_jianghu >= 150]
+	set ws_foothill = "avoided"
+	narrator: 多走了大半天的山路，天黑才到集上。藥鋪已經關了門，只好在山腳借宿一夜。
+	do Game.advance_time("shichen", 6)
+	=> market
+
+~ filial
+
+narrator: 為首的漢子愣了一下，回頭朝路邊的茶棚喊了一聲：樊爺！
+narrator: 茶棚裡走出一個粗壯的漢子，脖子上的刺青拿布纏著也遮不住。
+npc_lao_fan: [expr=豪爽]給爹換藥的？
+npc_lao_fan: 綠林三不劫：不劫貧，不劫婦孺，不劫孝子。今天算你一個。
+npc_lao_fan: 讓路。
+narrator: 他從腰間解下一條洗得發白的綠巾，扔了過來。
+npc_lao_fan: 拿著。哪天山上的兄弟到你們那裡去，把這個掛在門口。
+do Game.give_item("item_acc_lvjin", 1)
+set flag_got_lvjin = true
+set ws_foothill = "fan_passed"
+set trait_heart -= 3
+=> market
+
+~ fight
+
+narrator: 五個人一齊動了，卻不是一齊撲上來。左右兩個往前逼，中間一個退半步，後面兩個繞到兩側。
+narrator: 打倒一個，旁邊立刻有人補上；打中一個，另一個就從背後遞刀。
+narrator: 路邊的老和尚抬起一隻手，指了指中間那個退半步的人。
+narrator: 那人手裡沒刀，只拿著一根短哨。他吹一聲，陣就換一次。
+do Game.start_battle("bt_foothill_formation")
+if Game.battle_result() == "win":
+	=> spare_or_kill
+else:
+	=> lose
+
+~ spare_or_kill
+
+narrator: 吹哨的人一倒，剩下四個就亂了。不一會兒，五個人全躺在了路上。
+- 刀架在吹哨的人脖子上：「說，山上最近要幹什麼？」
+	npc_bandit: [expr=怕]……大當家說，等北邊亂了，要往南邊的鎮子借糧。槐里、張家莊，都在單子上。
+	do Game.learn("player", "info_lulin_raid_plan", "truth")
+	set flag_foothill_asked = true
+	- 放他們走。
+		=> spare
+	- 一刀了結。
+		=> kill
+- 放他們走。
+	=> spare
+- 一刀了結。
+	=> kill
+
+~ spare
+
+set ws_foothill = "spared"
+set trait_mercy -= 10
+narrator: 五個人互相攙著，往山上去了。
+narrator: 茶棚裡的人看完了全場，朝這邊點了點頭。
+npc_lao_fan: [expr=豪爽]手下留了情。山上的兄弟，記你這一回。
+set rep_fac_lulin += 15
+if flag_monk_approved or flag_monk_seen:
+	narrator: 路邊的老和尚雙手合十，起身往山裡去了。
+	set flag_monk_approved = true
+=> market
+
+~ kill
+
+set ws_foothill = "killed"
+set trait_mercy += 15
+set rep_fac_lulin -= 30
+narrator: 路上躺著的人，有兩個不會再起來了。
+narrator: 老和尚閉著眼睛坐了很久，起身走了，沒有回頭。
+set flag_monk_turned_away = true
+narrator: 那天夜裡，芒碭山上點起了很多火把。
+do Game.learn("npc_lao_fan", "info_foothill_killing", "truth")
+=> market
+
+~ lose
+
+narrator: 刀背砸在背上，{{player_given}}趴在地上，布被搶走了。
+narrator: 茶棚裡有人喊了一聲：夠了。那幾個人才住手。
+set ws_foothill = "robbed"
+set money -= 200
+set stat_shangshi = 1
+=> market
+
+~ market
+
+narrator: 到了集上，藥換回來了。回家的路上，{{player_given}}一直在想：山上的人，記住我了沒有？
+set stat_jianghu += 20
+set flag_ev_world_005_done = true
+=> END
