@@ -11,7 +11,7 @@ npc_storyteller: [sfx=gavel]話說天下九宗，各據名山！
 npc_storyteller: 五台的拳，打得山門前的石獅子低頭；鶴鳴的劍，練到後來連人都淡了；泰山的禮，一揖下去，叫你不好意思拔刀……
 - 聽下去（中層）
 	npc_storyteller: 祁連的人說一不二，答應的事拿命去換；太白的人鐵面無私，親爹犯法也照抓。
-	npc_storyteller: 天柱的苦行僧一拳破萬法，雲夢的先生一張嘴頂十萬兵。
+	npc_storyteller: 天柱的苦修力士一拳破萬法，雲夢的先生一張嘴頂十萬兵。
 	npc_storyteller: 衡山的人會算命，羅浮的人抓不住——今兒在這座山，明兒就不知飄到哪兒去了。
 	npc_storyteller: 三年一回論劍，九宗輪流作東。今年誰家拔了頭籌？且聽下回分解！
 	set stat_jianghu += 5

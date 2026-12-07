@@ -25,7 +25,8 @@ else:
 	set stat_jianghu += 10
 	set flag_met_gaibang = true
 	do Game.adjust_home("granary", -10)
-	npc_gaibang_liu: [expr=smile]小{{p_hero}}，你家的粥稀了點，不過心意是稠的。
+	narrator: 粥棚旁邊，小妹蹲在瓦罐前替一個發熱的流民孩子熬草藥，臉上沾了鍋灰，手卻穩得很。
+	npc_gaibang_liu: [expr=smile]小{{p_hero}}，你家的粥稀了點，不過心意是稠的。你家小妹更是個好苗子。
 	npc_gaibang_liu: 我叫破碗老六。哪天在外頭混不下去了，報我的名字，丐幫的兄弟給你一口飯。
 - 關上門，守住自家。
 	set trait_mercy += 10

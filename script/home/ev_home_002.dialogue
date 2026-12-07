@@ -6,7 +6,7 @@
 
 ~ start
 
-if player_sect != "none":
+if player_sect != "none" and not flag_home_visit:
 	=> letter
 narrator: [bgm=tension_home]第六年。一輛騾車停在鄭家門口，下來一個穿綢衫的中年人，手裡捧著一只木匣。
 npc_clan_steward: [expr=smile]守拙兄，別來無恙。

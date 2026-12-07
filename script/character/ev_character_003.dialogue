@@ -6,7 +6,7 @@
 
 ~ start
 
-if not (mem_han_jin_kept_secret or res_han_jin >= 30) or flag_told_on_han or flag_broke_promise:
+if player_sect != "none" or not (mem_han_jin_kept_secret or res_han_jin >= 30) or flag_told_on_han or flag_broke_promise:
 	=> END
 narrator: [bgm=forge_night]第四年。老韓託人捎話：來拉風箱。
 narrator: 到了才發現，爐子沒生火。屋裡只點著一盞油燈，桌上橫著一個長布包。

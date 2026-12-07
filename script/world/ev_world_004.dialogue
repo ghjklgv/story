@@ -13,7 +13,7 @@ narrator: 北邊的人往南逃，南邊的路上全是北邊的人。流民和�
 narrator: [sfx=war_drum]這天傍晚，鎮北的天燒紅了一片。
 zheng-shouzhuo: [expr=憂心]是張家莊……下一個就是咱們。
 if flag_prepared_home:
-	narrator: 半個月前，家裡已經把一半的糧食和小妹送去了南邊的舅家。院牆也加高了三尺。
+	narrator: 半個月前，家裡已經把一半的糧食和細軟送去了南邊的舅家，院牆也加高了三尺。
 if home_renwang >= 40:
 	narrator: 鎮上的青壯，拿著鋤頭扁擔，自己聚到了鄭家門口。
 => choice
@@ -51,6 +51,8 @@ set aff_zheng_shouzhuo += 10
 set aff_zhou_shi += 10
 set aff_zheng_he += 10
 set flag_escorted_family = true
+if ws_han_fate == "defended":
+	narrator: 鎮口火光裡，老韓沒有動，橫刀獨自迎了上去。
 zheng-shouzhuo: [expr=強忍]帶你娘和妹妹走！別回頭！
 zheng-he: [expr=擔心]{{p_sibling}}！爹還沒跟上來！
 do Game.resolve_prologue("escort")
@@ -60,6 +62,8 @@ do Game.resolve_prologue("escort")
 
 set trait_guile += 5
 set flag_saved_deeds = true
+if ws_han_fate == "defended":
+	narrator: 鎮口火光裡，老韓沒有動，橫刀獨自迎了上去。
 narrator: 帳房裡全是煙。地契在第二個抽屜，族譜在神龕後面。
 do Game.resolve_prologue("deeds")
 => end_prologue
@@ -69,6 +73,8 @@ do Game.resolve_prologue("deeds")
 set trait_mercy -= 10
 set home_renwang += 20
 set flag_saved_children = true
+if ws_han_fate == "defended":
+	narrator: 鎮口火光裡，老韓沒有動，橫刀獨自迎了上去。
 narrator: 十幾個孩子，一個牽一個，摸黑上了後山。最小的那個，是小妹。
 do Game.resolve_prologue("children")
 => end_prologue

@@ -6,6 +6,8 @@
 
 ~ start
 
+if player_sect != "none":
+	=> END
 narrator: [bgm=tension_01]鎮口來了兩個外鄉人，一男一女，披風上落滿了塵土，腰間都掛著刀。
 npc_qilian_elder_brother: [expr=neutral]打聽一下，這裡有沒有一個跛腳的鐵匠？
 if flag_saw_han_portrait and not flag_told_on_han:
