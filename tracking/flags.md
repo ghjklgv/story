@@ -37,11 +37,11 @@
 | `stat_jianghu` | int | 0～999 | 0（序章中可能調整） | 江湖閱歷 |
 | `stat_liliang` | int | 1～999 | 開局擲骰＋問答＋喜好 | 力量 |
 | `stat_minjie` | int | 1～999 | 開局擲骰＋問答＋喜好 | 敏捷 |
-| `stat_gengu_xian` | int | 1～999 | 開局擲骰＋問答＋喜好 | 先天根骨 |
+| `stat_gengu_xian` | int | 1～999 | 開局小幅隨機＋問答＋喜好；序章成形 | 先天根骨，16 歲定型 |
 | `stat_gengu_hou` | int | 0～上限 | 0 | 後天根骨，上限由先天根骨決定 |
 | `stat_gengu` | int | — | 程式計算 | 總根骨（先天＋後天），只讀 |
 | `stat_yizhi` | int | 1～100 | 開局擲骰＋問答＋喜好 | 意志 |
-| `stat_wuxing` | int | 1～100 | 開局擲骰＋問答＋喜好 | 悟性（天生） |
+| `stat_wuxing` | int | 1～100 | 開局小幅隨機＋問答＋喜好；序章成形 | 悟性，16 歲定型 |
 | `stat_neili_yang` | int | 0～上限 | 0 | 陽剛內力 |
 | `stat_neili_yin` | int | 0～上限 | 0 | 陰柔內力 |
 | `stat_neili_he` | int | 0～上限 | 0 | 陰陽融合內力 |
