@@ -44,7 +44,7 @@ if flag_proof_half:
 		set res_han_jin += 20
 		han-jin: [expr=沉默]……原來是這樣。
 		if flag_proof_full:
-			han-jin: [expr=殺氣]那封信，是假的。十一年了。
+			han-jin: [expr=殺氣]那封信，是假的。十八年了。
 		narrator: 他把紙折好，貼身收著。
 	- 交給鎮岳司的鍾先生，讓朝廷拿去討賊。 [if flag_met_zhong]
 		set ws_shahe_proof = "court"
@@ -73,7 +73,7 @@ elif flag_kept_fake_letter:
 
 if ws_han_fate == "defended":
 	narrator: 鎮口老槐樹下，站著一個高大的身影。右腿微跛，手裡是那把漆都掉光了的刀。
-	han-jin: [expr=沉默]十年前我跑過一次。
+	han-jin: [expr=沉默]十八年前我跑過一次。
 - 跟老韓一起守鎮口。 [if ws_han_fate == "defended"]
 	=> hold_gate
 - 護著爹娘和小妹，往南邊逃。

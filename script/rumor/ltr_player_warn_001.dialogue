@@ -13,6 +13,7 @@ narrator: [bgm=letter]{{player_given}}鋪開紙，想了很久才落筆。
 	set trait_heart -= 3
 - 只寫一句：爹，牆加高些。
 	set trait_temper -= 3
+set mem_zhou_shi_first_letter = true
 narrator: 二十天後，父親回了信。
 zheng-shouzhuo: [expr=家書]信收到了。為父與你娘商量過，已將半倉糧食與你娘的首飾，送去南邊你舅家寄放。
 zheng-shouzhuo: 院牆也請人加高了三尺。鄉里笑我們膽小，笑就笑吧。

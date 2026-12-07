@@ -78,6 +78,7 @@ narrator: 石頭一身泥，鼻涕掛到嘴邊，袖子一捲，抱住樹幹就�
 zheng-he: [expr=笑]{{p_sibling}}最厲害了！
 - 答應小妹：明天再幫她把風箏補好。
 	do Game.make_promise("prm_sister_kite", "3day")
+	set mem_zheng_he_kite_promise = true
 	zheng-he: [expr=笑]說好了喔！
 - 什麼也沒說。
 => question_3

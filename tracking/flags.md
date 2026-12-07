@@ -207,6 +207,9 @@
 | `flag_letter_doubt` | bool | false | ltr_home_001 | 成年後 | 看出家書「安好」兩字描過 |
 | `flag_ltr_home_001_read` | bool | false | ltr_home_001 | — | 讀過入門後第一封家書 |
 | `flag_ltr_player_warn_001_read` | bool | false | ltr_player_warn_001 | — | 收到父親回信 |
+| `mem_zheng_shouzhuo_open_granary` | bool | false | ev_world_001 | 成年後家人台詞 | 父親記得主角勸他開倉 |
+| `mem_zhou_shi_first_letter` | bool | false | ltr_player_warn_001 | 成年後家人台詞 | 母親記得主角頭一回寫信回家 |
+| `mem_zheng_he_kite_promise` | bool | false | ev_home_001 | 成年後小妹台詞 | 小妹記得主角答應補風箏 |
 ## 系統呼叫 ID
 
 | ID | 類型 | 使用事件 | 說明 |

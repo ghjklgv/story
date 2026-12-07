@@ -17,7 +17,7 @@ do Game.give_item("item_misc_fake_letter", 1)
 set flag_proof_full = true
 narrator: 裡面是另外半張軍令，和一封信。信上寫著：妻兒困於西門外，速來。落款是一個女人的名字。
 if flag_han_knows_shahe:
-	narrator: 老韓說過，十一年前那一夜，他接到一封信。
+	narrator: 老韓說過，十七年前那一夜，他接到一封信。
 do Game.learn("player", "info_fake_letter", "truth")
 => ambush
 

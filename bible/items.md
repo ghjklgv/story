@@ -552,7 +552,7 @@ updated: 2026-12-04
 | `item_misc_langtou_pai` | 狼頭銅牌 | 信物 | — | 賀蘭朔的遺物；背面刻痕指向芒碭山腳荒廟 | 柴房（`ev_home_004`） |
 | `item_misc_half_order_a` | 半張軍令（油布包） | 信物 | — | 「扮作馬賊，取沙河堡」，蓋天雄軍帥印；沙河堡真相的證據 | 柴房（`ev_home_004`） |
 | `item_misc_half_order_b` | 另半張軍令 | 信物 | — | 與前半張合起來是完整軍令 | 荒廟（`ev_world_006`） |
-| `item_misc_fake_letter` | 假家書 | 信物 | — | 十一年前騙韓燼離開城門的信 | 荒廟（`ev_world_006`） |
+| `item_misc_fake_letter` | 假家書 | 信物 | — | 當年騙韓燼離開沙河堡城門的信 | 荒廟（`ev_world_006`） |
 | `item_acc_lvjin` | 綠巾 | 信物 | — | 樊三所贈；綠林來時掛在門口，家裡少遭一劫（護家分） | 芒碭山腳（`ev_world_005`） |
 ---
 

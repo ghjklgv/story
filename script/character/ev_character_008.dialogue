@@ -67,7 +67,7 @@ do Game.learn("npc_pei_xianggong", "info_shahe_massacre", "truth")
 narrator: 鐵匠鋪的爐火已經熄了。老韓接過那半張紙，只看了一眼紅印，手就停住了。
 han-jin: [expr=沉默]……
 narrator: 很久，他才開口，聲音很低。
-han-jin: 天雄軍的帥印。十一年前，我在沙河堡城頭，見過這方印蓋的公文。
+han-jin: 天雄軍的帥印。十五年前，我在沙河堡城頭，見過這方印蓋的公文。
 han-jin: 那夥馬賊……是他的人。
 narrator: 他把紙還給{{player_given}}，轉身把熄了的爐子重新點上，一夜沒有停錘。
 set ws_order_reader = "han"

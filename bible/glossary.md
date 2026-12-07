@@ -114,6 +114,7 @@
 | 周氏 | 人名 | 主角之母 | `bible/home.md` |
 | 阿禾 | 人名 | 小妹的預設小名（預設名「禾」，可自訂） | `bible/home.md` |
 | 老韓、韓燼 | 人名 | 槐里鎮口的跛腳鐵匠，本名韓燼，祁連宗逃人 | `bible/home.md` |
+| 顏天衡 | 人名 | 字持正，號「執禮劍」，泰山宗掌門首席親傳弟子（入魔線私稱「誅心劍魔」） | `characters/yan-tianheng.md` |
 | 石頭 | 人名 | 槐里佃戶家的孩子，主角的玩伴兼死對頭；真實性別與主角相反 | `bible/home.md` |
 | 石榴、石磊 | 人名 | 石頭的本名：主角為男時為女，名石榴；主角為女時為男，名石磊 | `characters/shi-tou.md` |
 | 鄭禾 | 人名 | 小妹的預設名（可自訂），小名阿禾 | `characters/zheng-he.md` |
@@ -448,12 +449,12 @@
 | 談晦 | 人名 | 談瞎子，鎮口算命，衡山宗 | `bible/prologue.md` |
 | 空缽 | 人名 | 啞和尚，鎮外破廟，五台宗 | `bible/prologue.md` |
 | 麻六 | 人名 | 走街貨郎，飛燕幫 | `bible/prologue.md` |
-| 顏介 | 人名 | 顏先生，私塾先生，泰山宗 | `bible/prologue.md` |
+| 顏介 | 人名 | 顏先生，私塾先生，泰山宗；顏天衡的族叔 | `bible/prologue.md` |
 | 譚磐 | 人名 | 大腳，赤腳挑夫，天柱宗 | `bible/prologue.md` |
 | 樊三 | 人名 | 芒碭山腳茶棚老闆，綠林盟 | `bible/prologue.md` |
 | 鍾離硯 | 人名 | 鍾先生，賣布的鎮岳使 | `bible/prologue.md` |
 | 狼頭銅牌 | 物品 | 賀蘭朔的遺物，背面刻痕指向荒廟 | `bible/items.md` |
-| 假家書 | 物品 | 十一年前騙韓燼離開沙河堡城門的信 | `bible/items.md` |
+| 假家書 | 物品 | 當年騙韓燼離開沙河堡城門的信 | `bible/items.md` |
 | 綠巾 | 物品 | 樊三所贈的綠林信物 | `bible/items.md` |
 | 臨渙縣城 | 地名 | 槐里所屬縣城，`loc_linhuan` | `bible/geography.md` |
 | 芒碭山腳荒廟 | 地名 | 藏另半張軍令的山神廟，`loc_mangdang_temple` | `bible/geography.md` |

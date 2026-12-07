@@ -50,7 +50,7 @@ script: script/world/ev_world_006.dialogue
 
 | 項目 | 內容 |
 |---|---|
-| 產生的消息 | `info_fake_letter`：十一年前騙韓燼離開城門的是一封假信 |
+| 產生的消息 | `info_fake_letter`：十七年前騙韓燼離開城門的是一封假信 |
 | 規模 | 天下（未擴散） |
 | 在場者 | 主角、晏更夫 |
 | 各圈版本 | — |
