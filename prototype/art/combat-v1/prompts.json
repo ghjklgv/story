@@ -1,0 +1,33 @@
+{
+  "generator": "built-in image_gen",
+  "date": "2026-12-05",
+  "layout": {
+    "columns": 2,
+    "rows": 3,
+    "poses": [
+      "idle",
+      "attack",
+      "defend",
+      "damage",
+      "cast",
+      "dead"
+    ],
+    "source_facing": "right"
+  },
+  "assets": [
+    {
+      "file": "investigator-poses.png",
+      "reference": "../street-v1/investigator.png",
+      "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-73028a03-013f-48b1-9faf-c98bb3c15141.png",
+      "prompt": "Use case: stylized-concept. Production transparent 2D hand-painted wuxia RPG combat pose atlas, based on reference ADULT woman investigator. Preserve her distinctive face, tied dark hair, navy long coat, bronze shoulder guard, leather belt and boots. New 6–8 head proportion full-body combat asset, exquisite clean commercial fantasy CG, silk/leather/metal texture, precise anatomy. She now holds a drawn straight jian sword, no scroll. ALL SIX poses face RIGHT, three-quarter side view toward an offscreen opponent, NOT frontal portrait.\nEXACT layout: landscape canvas 2 equal columns by 3 equal rows, six independent full-body figures with ample transparent gutters, each entirely inside own cell, feet at 90% cell height, same head scale. Row 1: ready sword stance / forward lunge sword strike. Row 2: sword raised defensive parry / recoil from a light hit. Row 3: controlled sword energy casting pose / defeated kneeling with sword lowered. Same adult person and exact costume in all cells. Flat clean true transparent alpha, no painted black/gray background or glow or checkerboard, no ground, no text, no frame, no labels. Every weapon/hair/boot within own cell. No blood or wounds. Stance silhouettes clearly distinct; suitable for pose switching and tween animation, not paper doll pieces.\nCRITICAL: Each of the six figures occupies only 60% of its cell width; weapons compact, short enough that the sword tip ends far before cell boundary. Use a wide LANDSCAPE canvas with 2 columns and 3 rows, small figures with lots of transparent space. No part of one pose can overlap or enter another cell. Do not add hazy glow.",
+      "transparent": true
+    },
+    {
+      "file": "bladefighter-poses.png",
+      "reference": "../street-v1/bladefighter.png",
+      "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-5f24b8c4-30b8-4b54-9ce2-616a933ed0ad.png",
+      "prompt": "Use case: stylized-concept. Production transparent 2D hand-painted wuxia RPG combat pose atlas, based on reference ADULT woman ferry bladefighter. Preserve her distinctive face, tied dark hair with red ribbon, sleeveless worn burgundy tunic, muscular arms, rope coil at belt, dark split coat tails, leather bracers and boots. New 6–8 head proportion full-body combat asset, exquisite clean commercial fantasy CG, precise anatomy and cloth texture. She now holds a drawn single-edged dao saber, no scroll. ALL SIX poses face RIGHT, three-quarter side view toward an offscreen opponent, NOT frontal portrait.\nEXACT layout: wide landscape canvas 2 equal columns by 3 equal rows, six independent small full-body figures with ample transparent gutters. Same head size in all cells, each figure including blade occupies only 60% of its cell width, feet at 90% cell height.\nRow 1: ready saber stance / forward lunge saber strike.\nRow 2: raised saber defensive parry / recoil from a light hit.\nRow 3: controlled saber energy casting pose / defeated kneeling with saber lowered.\nSame adult person and exact costume in all cells. True transparent alpha, no ground, no painted background or glow/checkerboard, no text, no frame or labels. Keep saber compact so no tip ever approaches cell boundary. Every weapon/hair/boot wholly within own cell. No blood or wounds. Distinct silhouettes for pose switching and tween animation, not paper doll parts.",
+      "transparent": true
+    }
+  ]
+}

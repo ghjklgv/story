@@ -1,0 +1,15 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "file": "materials-atlas.png",
+      "source": "C:/Users/devin/.codex/generated_images/01a245e9-31ce-7071-922f-24d4ffb3823c/exec-fb9bd8e9-966b-48f9-a92c-bd40f664a745.png",
+      "prompt": "Use case: stylized-concept. Asset type: original hand-painted game material atlas, NOT a scene. A perfectly square texture atlas with EXACTLY FOUR equal square quadrants meeting exactly at image center, no gutters, no borders, no labels, no lettering. TOP LEFT: seamless tileable irregular small worn charcoal-grey and warm grey granite cobblestone paving, mixed sizes, moss and dark earth between stones, a few weathered cracks, delicate hand-painted pixel-like texture. TOP RIGHT: seamless traditional Chinese dark slate-blue grey clay roof tiles, fine overlapping rows, moss and chipped edges, subtle variation, non-photoreal artisanal detail. BOTTOM LEFT: seamless aged dark walnut timber planks, visible fine grain, knots, scratches, narrow joints, warm umber with muted desaturated ochre, no metal. BOTTOM RIGHT: seamless weathered warm off-white lime plaster with pale grey stains, fine hairline cracks and patches, quiet matte subtle texture. All quadrants flat orthographic albedo under even diffuse neutral light, NO perspective, NO directional cast shadows, NO glossy highlights, NO objects, NO frame. Cohesive premium HD-2D RPG environment surface art, densely detailed but readable, restrained earthy palette. Each quadrant should be independently seamless at all edges. 2048x2048 square."
+    },
+    {
+      "file": "foliage-atlas.png",
+      "source": "C:/Users/devin/.codex/generated_images/01a245e9-31ce-7071-922f-24d4ffb3823c/exec-5685f26c-17e4-422d-a8a1-3f896a0bc943.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent PNG foliage card atlas for a 3D HD-2D wuxia game. Square image with EXACTLY FOUR distinct willow and riverside foliage clusters in a 2 by 2 grid, each isolated with generous transparent margin inside its quadrant, NO text, NO labels, NO ground, NO pots, NO tree trunk, NO scene background. Top left: a lush irregular clump of drooping willow leaves with fine thin woody twigs. Top right: another different airy willow cluster with long hanging tendrils and many natural holes between small leaves. Bottom left: dense riverside shrubs and grasses, irregular silhouette. Bottom right: reeds and leafy riparian grasses with a few subtle seedheads. Original premium hand-painted pixel-art foliage with fine clustered pixels, deep muted jade and forest green shadows, desaturated olive sunlit tips, restrained natural color, detailed leaf texture, avoid spherical cloud shapes. Nearly frontal elevated RPG view, only subtle soft diffuse lighting, no baked ground shadow. Actual transparent background around and between leaves. Four equally sized independent quadrants, keep every plant within its quadrant."
+    }
+  ]
+}

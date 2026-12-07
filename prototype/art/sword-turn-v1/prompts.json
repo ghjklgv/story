@@ -1,0 +1,25 @@
+{
+  "generator": "built-in image_gen",
+  "date": "2026-12-05",
+  "file": "investigator-turn.png",
+  "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-1b84de06-d28a-48fa-a83b-db5139da3d30.png",
+  "reference": "../street-v1/investigator.png",
+  "layout": {
+    "columns": 3,
+    "rows": 3,
+    "stages": [
+      "ready",
+      "anticipation",
+      "coil",
+      "drive",
+      "strike",
+      "follow_through",
+      "recovery",
+      "settle",
+      "ready_again"
+    ]
+  },
+  "initial_prompt": "Use case: stylized-concept. Production full-body COMBAT ANIMATION KEYFRAME ATLAS for a refined Chinese wuxia RPG, using the supplied ADULT woman investigator as identity/costume reference. Preserve her face, tied dark hair, navy embroidered long coat, bronze shoulder armor on her anatomical right shoulder, leather belt, dark trousers and boots. Replace the scroll with one drawn straight jian sword in right hand. Make her look like a beautifully lit high-quality stylized 3D game character rendered into 2D sprites: convincing anatomical volume, solid silk folds, bronze and leather material, natural youthful ADULT face, refined cinematic warm key/cool fill, no plastic doll skin.\nCRITICAL this is ONE coherent sword move, not nine unrelated poses. Fixed orthographic camera at chest height, same character scale, same lighting, same clothes and anatomy in ALL frames. Visible changing torso orientation and foreshortening, shoulders and hips counter-rotate, near arm correctly overlaps chest, coat tails and ponytail lag behind rotation. She faces an opponent to the RIGHT.\nEXACT LAYOUT: perfectly square canvas, 3 equal columns by 3 equal rows, NINE complete full-body characters. Read in row-major order:\n1. READY: front three-quarter view, sword low, balanced stance.\n2. ANTICIPATION: shifts weight onto rear foot, torso turns toward right, elbow draws back.\n3. COIL: clear right-facing side view, shoulders rotate away from hips, sword drawn back with tip angled up behind shoulder.\n4. DRIVE: uncoils torso and steps forward, sword thrust halfway extended toward right, clear depth and arm foreshortening.\n5. STRIKE: deepest right-facing lunge, right arm fully extends jian horizontally, hips side-on, strong believable balanced anatomy.\n6. FOLLOW-THROUGH: torso turns further showing some back/shoulder thickness, arm begins drawing sword back, cloth still follows previous momentum.\n7. RECOVERY: brings rear leg in, blade retracts across chest, torso returns toward camera.\n8. SETTLE: shoulders become front three-quarter, sword lowers, coat catches up.\n9. READY AGAIN: exact same posture and orientation as frame 1, closing the animation loop.\nLAYOUT CRITICAL: every cell has the SAME ground baseline at 90% of its height, character pelvis/root at 48% of cell width. Every figure fits fully inside own cell including sword, use only central 76% cell width with transparent gutters. The figures must NOT cross cell boundaries, no giant sword or wide trails. Feet and sword tips fully visible. Equal head size in all nine figures. Hair silhouette, armor side and sword hand must stay consistent, no mirroring between frames.\nGenuine transparent alpha canvas, zero scenery, no glow halo or painted black background, no floor/shadows, no text/labels/borders/grid lines, no speed lines, no blood. Crisp isolated silhouettes, no motion blur or ghost double limbs. Anatomically correct hands gripping exactly one sword in each frame. This atlas is intended for real frame playback, not a reference poster.",
+  "layout_refinement_prompt": "Use case: precise-object-edit. Clean and re-layout this NINE-frame full-body sword animation atlas for actual game use. Preserve the SAME nine poses in SAME 3x3 order, same adult woman's face, clothing, armor side, body and sword, same refined semi-realistic stylized-3D rendered art style. Do not invent new poses or extra characters.\nONLY fixes:\n1) Uniformly reduce ALL NINE complete figures to 72% of their current size WITHIN each own cell. Each full body with ALL hair and entire sword must fit within central 76% width and 80% height of a perfectly equal cell. In particular the sword tip of the center-row center-column thrust must end well before its cell's right boundary. No figure may overlap another cell. Leave generous clean transparent gutters.\n2) All nine figures must keep identical head scale, pelvis/root centered at 48% of each cell's width, soles at exactly 88% of cell height. Keep camera fixed.\n3) Remove ALL colored red/yellow speckle, noisy edge outlines and stray pixels around cutout edges. Restore crisp clean natural antialiased hair, cloth and metal edges. No halo, glow, detached marks or backdrop. Fully transparent alpha background throughout all empty space.\nSquare image, exactly 3 equal columns x 3 equal rows, no grid/text/labels, no shadows/ground. Keep the same sequence: ready, anticipation, side coil, drive, side lunge, follow-through showing back shoulder, retract, settle, ready. All boots and sword tips visible with margin. Do not crop any character or weapon.",
+  "transparent": true
+}

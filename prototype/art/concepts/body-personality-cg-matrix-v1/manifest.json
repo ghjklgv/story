@@ -1,0 +1,551 @@
+{
+  "mode": "built-in image_gen",
+  "status": "complete",
+  "scope": "25 representative adult combinations from body × personality; bust assigned cyclically, not all 125 permutations",
+  "rows": [
+    {
+      "id": "slender",
+      "name": "纖瘦"
+    },
+    {
+      "id": "balanced",
+      "name": "勻稱"
+    },
+    {
+      "id": "curvy",
+      "name": "豐滿"
+    },
+    {
+      "id": "plus-size",
+      "name": "肥胖"
+    },
+    {
+      "id": "muscular",
+      "name": "壯碩"
+    }
+  ],
+  "columns": [
+    {
+      "id": "formal",
+      "name": "守禮"
+    },
+    {
+      "id": "free",
+      "name": "灑脫"
+    },
+    {
+      "id": "calm",
+      "name": "沉靜"
+    },
+    {
+      "id": "fierce",
+      "name": "剛烈"
+    },
+    {
+      "id": "affectionate",
+      "name": "重情"
+    }
+  ],
+  "cases": [
+    {
+      "id": "r1c1",
+      "row": 0,
+      "column": 0,
+      "body": "纖瘦",
+      "personality": "守禮",
+      "bust": "平",
+      "filename": "r1c1-slender-formal.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 纖瘦: A genuinely slender adult build: narrow shoulders, slim upper arms, a narrow natural waist, slim hips and long slim legs. Keep slender limbs and waist independent of the assigned bust size.\nBUST — 平: Flat bust: near-flat natural upper chest silhouette under a shallow individually fitted bodice; NO large cups or breast projection. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 守禮: Formal and composed: neatly aligned cross/sweetheart collar with an ivory inner neckline insert, beautifully embroidered shoulder-covering silk shawl, a tidy waist sash, layered inner skirt panel limiting upper thigh exposure, elegant covered boots. Attractive adult glamour with lower skin exposure than uninhibited version. Pose upright and graceful, small composed smile. Jade-green, warm ivory and gold; refined jade ornaments.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r1c1, but print NO text.",
+      "result": {
+        "id": "r1c1",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-43aaa1ad-5e73-4e27-85d6-20ca9deabc93.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r1c1-slender-formal.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r1c2",
+      "row": 0,
+      "column": 1,
+      "body": "纖瘦",
+      "personality": "灑脫",
+      "bust": "小",
+      "filename": "r1c2-slender-free.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 纖瘦: A genuinely slender adult build: narrow shoulders, slim upper arms, a narrow natural waist, slim hips and long slim legs. Keep slender limbs and waist independent of the assigned bust size.\nBUST — 小: Small bust: modest low upper-chest projection and small correctly tailored bodice panels. Keep overall waist, hips and assigned body build unchanged.\nPERSONALITY / COSTUME — 灑脫: Uninhibited and confident: correctly supported opaque shaped open-neck fantasy bodice with individually tailored panels, exposed shoulders, deliberate bare midriff and side waist, dramatic high-slit silk skirt over secure opaque fitted shorts, flowing loose sash ends, sheathed saber, graceful boots. More skin exposure and open stance. Deep vermilion/crimson, smoky black and gold, dynamic ribbons; vivid but elegant, not garish.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r1c2, but print NO text.",
+      "result": {
+        "id": "r1c2",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-fd4a8182-432a-464d-8783-ccf48085209d.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r1c2-slender-free.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r1c3",
+      "row": 0,
+      "column": 2,
+      "body": "纖瘦",
+      "personality": "沉靜",
+      "bust": "適中",
+      "filename": "r1c3-slender-calm.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 纖瘦: A genuinely slender adult build: narrow shoulders, slim upper arms, a narrow natural waist, slim hips and long slim legs. Keep slender limbs and waist independent of the assigned bust size.\nBUST — 適中: Medium bust: moderate natural projection and clearly fitted shaped bodice panels, not huge breasts. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 沉靜: Quiet and poised: elegant tailored midnight-blue and ivory dress, restrained silver/gold embroidery, refined secure neckline showing collarbones and limited upper chest, airy long detached sleeves, mostly covered waist, a controlled split skirt with opaque lining, straight sword in scabbard. Calm confident expression, compact poised silhouette, blue-jade earrings, neatly arranged long dark hair. Skin exposure between formal and uninhibited, clean sophisticated styling.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r1c3, but print NO text.",
+      "result": {
+        "id": "r1c3",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-c4f0d43d-44ca-46b9-9196-503845864d3c.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r1c3-slender-calm.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r1c4",
+      "row": 0,
+      "column": 3,
+      "body": "纖瘦",
+      "personality": "剛烈",
+      "bust": "大",
+      "filename": "r1c4-slender-fierce.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/02-crimson-warrior.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 纖瘦: A genuinely slender adult build: narrow shoulders, slim upper arms, a narrow natural waist, slim hips and long slim legs. Keep slender limbs and waist independent of the assigned bust size.\nBUST — 大: Large bust: visibly full chest with proper larger opaque support panels, independent natural chest-to-waist taper. Keep assigned waist width and limb mass unchanged.\nPERSONALITY / COSTUME — 剛烈: Bold martial character: engraved antique-gold and black-metal fitted light armor with independently shaped chest and waist sections, one asymmetric shoulder plate, secured short sleeves exposing strong arms, deliberate waist opening, crimson split battle skirt over secure opaque shorts, sheathed saber, sculpted knee guards and high boots. Strong assured stance, direct lively eyes and slight confident smile. Deep red, bronze gold and charcoal; combine firm metal edges with silky ribbons.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r1c4, but print NO text.",
+      "result": {
+        "id": "r1c4",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-9b052bc1-6736-4c4d-8e09-fdbf09c059d5.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r1c4-slender-fierce.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r1c5",
+      "row": 0,
+      "column": 4,
+      "body": "纖瘦",
+      "personality": "重情",
+      "bust": "超大",
+      "filename": "r1c5-slender-affectionate.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/03-peach-affectionate.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 纖瘦: A genuinely slender adult build: narrow shoulders, slim upper arms, a narrow natural waist, slim hips and long slim legs. Keep slender limbs and waist independent of the assigned bust size.\nBUST — 超大: Very full bust: strongly pronounced adult fantasy chest volume with broad correctly tailored opaque support panels and substantial side straps, distinct from merely medium/large. Maintain assigned waist/limb mass, with cloth folds, support and neckline construction appropriate to personality.\nPERSONALITY / COSTUME — 重情: Warm affectionate elegance: dusty-rose/champagne/ivory detailed embroidered silk outfit, properly fitted opaque structured bodice with an attractive moderate open neckline, soft dropped gauze sleeves, a small shaped waist opening, layered draped split skirt over opaque fitted lining, jade keepsake and handmade tassel at belt, small folded fan. Warm poised expression and gentle confident stance. Precious fine gold/pink blossoms, affectionate details, softly luminous sophisticated glamour.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r1c5, but print NO text.",
+      "result": {
+        "id": "r1c5",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-25f89451-e9ba-4aae-be81-df502b489cf2.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r1c5-slender-affectionate.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r2c1",
+      "row": 1,
+      "column": 0,
+      "body": "勻稱",
+      "personality": "守禮",
+      "bust": "小",
+      "filename": "r2c1-balanced-formal.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 勻稱: A balanced average adult feminine build: moderate shoulder width, natural medium waist, medium hips and softly sculpted substantial thighs; neither very thin, overweight nor heavily muscular.\nBUST — 小: Small bust: modest low upper-chest projection and small correctly tailored bodice panels. Keep overall waist, hips and assigned body build unchanged.\nPERSONALITY / COSTUME — 守禮: Formal and composed: neatly aligned cross/sweetheart collar with an ivory inner neckline insert, beautifully embroidered shoulder-covering silk shawl, a tidy waist sash, layered inner skirt panel limiting upper thigh exposure, elegant covered boots. Attractive adult glamour with lower skin exposure than uninhibited version. Pose upright and graceful, small composed smile. Jade-green, warm ivory and gold; refined jade ornaments.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r2c1, but print NO text.",
+      "result": {
+        "id": "r2c1",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-bf1dc9d8-c417-40f4-a4da-ea07b5e6a4df.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r2c1-balanced-formal.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r2c2",
+      "row": 1,
+      "column": 1,
+      "body": "勻稱",
+      "personality": "灑脫",
+      "bust": "適中",
+      "filename": "r2c2-balanced-free.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 勻稱: A balanced average adult feminine build: moderate shoulder width, natural medium waist, medium hips and softly sculpted substantial thighs; neither very thin, overweight nor heavily muscular.\nBUST — 適中: Medium bust: moderate natural projection and clearly fitted shaped bodice panels, not huge breasts. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 灑脫: Uninhibited and confident: correctly supported opaque shaped open-neck fantasy bodice with individually tailored panels, exposed shoulders, deliberate bare midriff and side waist, dramatic high-slit silk skirt over secure opaque fitted shorts, flowing loose sash ends, sheathed saber, graceful boots. More skin exposure and open stance. Deep vermilion/crimson, smoky black and gold, dynamic ribbons; vivid but elegant, not garish.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r2c2, but print NO text.",
+      "result": {
+        "id": "r2c2",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-d3446e8b-8d1f-4eb1-b6bf-f35d883198ce.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r2c2-balanced-free.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r2c3",
+      "row": 1,
+      "column": 2,
+      "body": "勻稱",
+      "personality": "沉靜",
+      "bust": "大",
+      "filename": "r2c3-balanced-calm.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 勻稱: A balanced average adult feminine build: moderate shoulder width, natural medium waist, medium hips and softly sculpted substantial thighs; neither very thin, overweight nor heavily muscular.\nBUST — 大: Large bust: visibly full chest with proper larger opaque support panels, independent natural chest-to-waist taper. Keep assigned waist width and limb mass unchanged.\nPERSONALITY / COSTUME — 沉靜: Quiet and poised: elegant tailored midnight-blue and ivory dress, restrained silver/gold embroidery, refined secure neckline showing collarbones and limited upper chest, airy long detached sleeves, mostly covered waist, a controlled split skirt with opaque lining, straight sword in scabbard. Calm confident expression, compact poised silhouette, blue-jade earrings, neatly arranged long dark hair. Skin exposure between formal and uninhibited, clean sophisticated styling.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r2c3, but print NO text.",
+      "result": {
+        "id": "r2c3",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-de9066f8-66f1-4400-8b96-a2ed02f35c6b.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r2c3-balanced-calm.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r2c4",
+      "row": 1,
+      "column": 3,
+      "body": "勻稱",
+      "personality": "剛烈",
+      "bust": "超大",
+      "filename": "r2c4-balanced-fierce.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/02-crimson-warrior.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 勻稱: A balanced average adult feminine build: moderate shoulder width, natural medium waist, medium hips and softly sculpted substantial thighs; neither very thin, overweight nor heavily muscular.\nBUST — 超大: Very full bust: strongly pronounced adult fantasy chest volume with broad correctly tailored opaque support panels and substantial side straps, distinct from merely medium/large. Maintain assigned waist/limb mass, with cloth folds, support and neckline construction appropriate to personality.\nPERSONALITY / COSTUME — 剛烈: Bold martial character: engraved antique-gold and black-metal fitted light armor with independently shaped chest and waist sections, one asymmetric shoulder plate, secured short sleeves exposing strong arms, deliberate waist opening, crimson split battle skirt over secure opaque shorts, sheathed saber, sculpted knee guards and high boots. Strong assured stance, direct lively eyes and slight confident smile. Deep red, bronze gold and charcoal; combine firm metal edges with silky ribbons.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r2c4, but print NO text.",
+      "result": {
+        "id": "r2c4",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-809fdd5b-8050-4ce2-a4c2-fa4427ea0704.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r2c4-balanced-fierce.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r2c5",
+      "row": 1,
+      "column": 4,
+      "body": "勻稱",
+      "personality": "重情",
+      "bust": "平",
+      "filename": "r2c5-balanced-affectionate.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/03-peach-affectionate.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 勻稱: A balanced average adult feminine build: moderate shoulder width, natural medium waist, medium hips and softly sculpted substantial thighs; neither very thin, overweight nor heavily muscular.\nBUST — 平: Flat bust: near-flat natural upper chest silhouette under a shallow individually fitted bodice; NO large cups or breast projection. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 重情: Warm affectionate elegance: dusty-rose/champagne/ivory detailed embroidered silk outfit, properly fitted opaque structured bodice with an attractive moderate open neckline, soft dropped gauze sleeves, a small shaped waist opening, layered draped split skirt over opaque fitted lining, jade keepsake and handmade tassel at belt, small folded fan. Warm poised expression and gentle confident stance. Precious fine gold/pink blossoms, affectionate details, softly luminous sophisticated glamour.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r2c5, but print NO text.",
+      "result": {
+        "id": "r2c5",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-01292eb4-1d3f-490f-af63-22889ff21468.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r2c5-balanced-affectionate.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r3c1",
+      "row": 2,
+      "column": 0,
+      "body": "豐滿",
+      "personality": "守禮",
+      "bust": "適中",
+      "filename": "r3c1-curvy-formal.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 豐滿: A genuinely soft fuller adult build: visibly full upper arms, substantial soft rounded waist with natural abdomen, wider hips and full thick thighs. This fullness exists independently of breast volume. Do NOT use a skinny body with merely larger breasts or a tiny corset waist.\nBUST — 適中: Medium bust: moderate natural projection and clearly fitted shaped bodice panels, not huge breasts. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 守禮: Formal and composed: neatly aligned cross/sweetheart collar with an ivory inner neckline insert, beautifully embroidered shoulder-covering silk shawl, a tidy waist sash, layered inner skirt panel limiting upper thigh exposure, elegant covered boots. Attractive adult glamour with lower skin exposure than uninhibited version. Pose upright and graceful, small composed smile. Jade-green, warm ivory and gold; refined jade ornaments.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r3c1, but print NO text.",
+      "result": {
+        "id": "r3c1",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-10d4d681-888a-4af1-aee7-632dbbf8990c.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r3c1-curvy-formal.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r3c2",
+      "row": 2,
+      "column": 1,
+      "body": "豐滿",
+      "personality": "灑脫",
+      "bust": "大",
+      "filename": "r3c2-curvy-free.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 豐滿: A genuinely soft fuller adult build: visibly full upper arms, substantial soft rounded waist with natural abdomen, wider hips and full thick thighs. This fullness exists independently of breast volume. Do NOT use a skinny body with merely larger breasts or a tiny corset waist.\nBUST — 大: Large bust: visibly full chest with proper larger opaque support panels, independent natural chest-to-waist taper. Keep assigned waist width and limb mass unchanged.\nPERSONALITY / COSTUME — 灑脫: Uninhibited and confident: correctly supported opaque shaped open-neck fantasy bodice with individually tailored panels, exposed shoulders, deliberate bare midriff and side waist, dramatic high-slit silk skirt over secure opaque fitted shorts, flowing loose sash ends, sheathed saber, graceful boots. More skin exposure and open stance. Deep vermilion/crimson, smoky black and gold, dynamic ribbons; vivid but elegant, not garish.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r3c2, but print NO text.",
+      "result": {
+        "id": "r3c2",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-e4d4184f-4d63-4473-8434-fe5004e4e361.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r3c2-curvy-free.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r3c3",
+      "row": 2,
+      "column": 2,
+      "body": "豐滿",
+      "personality": "沉靜",
+      "bust": "超大",
+      "filename": "r3c3-curvy-calm.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 豐滿: A genuinely soft fuller adult build: visibly full upper arms, substantial soft rounded waist with natural abdomen, wider hips and full thick thighs. This fullness exists independently of breast volume. Do NOT use a skinny body with merely larger breasts or a tiny corset waist.\nBUST — 超大: Very full bust: strongly pronounced adult fantasy chest volume with broad correctly tailored opaque support panels and substantial side straps, distinct from merely medium/large. Maintain assigned waist/limb mass, with cloth folds, support and neckline construction appropriate to personality.\nPERSONALITY / COSTUME — 沉靜: Quiet and poised: elegant tailored midnight-blue and ivory dress, restrained silver/gold embroidery, refined secure neckline showing collarbones and limited upper chest, airy long detached sleeves, mostly covered waist, a controlled split skirt with opaque lining, straight sword in scabbard. Calm confident expression, compact poised silhouette, blue-jade earrings, neatly arranged long dark hair. Skin exposure between formal and uninhibited, clean sophisticated styling.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r3c3, but print NO text.",
+      "result": {
+        "id": "r3c3",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-0a8fe8ee-0a52-4740-bd3f-2ec524f337f6.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r3c3-curvy-calm.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r3c4",
+      "row": 2,
+      "column": 3,
+      "body": "豐滿",
+      "personality": "剛烈",
+      "bust": "平",
+      "filename": "r3c4-curvy-fierce.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/02-crimson-warrior.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 豐滿: A genuinely soft fuller adult build: visibly full upper arms, substantial soft rounded waist with natural abdomen, wider hips and full thick thighs. This fullness exists independently of breast volume. Do NOT use a skinny body with merely larger breasts or a tiny corset waist.\nBUST — 平: Flat bust: near-flat natural upper chest silhouette under a shallow individually fitted bodice; NO large cups or breast projection. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 剛烈: Bold martial character: engraved antique-gold and black-metal fitted light armor with independently shaped chest and waist sections, one asymmetric shoulder plate, secured short sleeves exposing strong arms, deliberate waist opening, crimson split battle skirt over secure opaque shorts, sheathed saber, sculpted knee guards and high boots. Strong assured stance, direct lively eyes and slight confident smile. Deep red, bronze gold and charcoal; combine firm metal edges with silky ribbons.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r3c4, but print NO text.",
+      "result": {
+        "id": "r3c4",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-4f60a058-d183-45bd-a50a-b86ae16400a8.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r3c4-curvy-fierce.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r3c5",
+      "row": 2,
+      "column": 4,
+      "body": "豐滿",
+      "personality": "重情",
+      "bust": "小",
+      "filename": "r3c5-curvy-affectionate.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/03-peach-affectionate.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 豐滿: A genuinely soft fuller adult build: visibly full upper arms, substantial soft rounded waist with natural abdomen, wider hips and full thick thighs. This fullness exists independently of breast volume. Do NOT use a skinny body with merely larger breasts or a tiny corset waist.\nBUST — 小: Small bust: modest low upper-chest projection and small correctly tailored bodice panels. Keep overall waist, hips and assigned body build unchanged.\nPERSONALITY / COSTUME — 重情: Warm affectionate elegance: dusty-rose/champagne/ivory detailed embroidered silk outfit, properly fitted opaque structured bodice with an attractive moderate open neckline, soft dropped gauze sleeves, a small shaped waist opening, layered draped split skirt over opaque fitted lining, jade keepsake and handmade tassel at belt, small folded fan. Warm poised expression and gentle confident stance. Precious fine gold/pink blossoms, affectionate details, softly luminous sophisticated glamour.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r3c5, but print NO text.",
+      "result": {
+        "id": "r3c5",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-aaf1a9d7-48e5-48b6-a5b1-ff84383a3f41.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r3c5-curvy-affectionate.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r4c1",
+      "row": 3,
+      "column": 0,
+      "body": "肥胖",
+      "personality": "守禮",
+      "bust": "大",
+      "filename": "r4c1-plus-size-formal.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 肥胖: A clearly FAT PLUS-SIZE ADULT body: genuinely broad soft torso and rounded abdomen, a wide waist, thick full upper arms, broad hips and heavy thighs, softly full youthful adult cheeks. Comfortable individually tailored clothing follows the substantial waist and belly; NO cinched tiny waist. Do not merely enlarge breasts or turn this into an average/skinny woman.\nBUST — 大: Large bust: visibly full chest with proper larger opaque support panels, independent natural chest-to-waist taper. Keep assigned waist width and limb mass unchanged.\nPERSONALITY / COSTUME — 守禮: Formal and composed: neatly aligned cross/sweetheart collar with an ivory inner neckline insert, beautifully embroidered shoulder-covering silk shawl, a tidy waist sash, layered inner skirt panel limiting upper thigh exposure, elegant covered boots. Attractive adult glamour with lower skin exposure than uninhibited version. Pose upright and graceful, small composed smile. Jade-green, warm ivory and gold; refined jade ornaments.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r4c1, but print NO text.",
+      "result": {
+        "id": "r4c1",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-03df7ce3-4ddb-4536-bbe5-9bf9adc5966f.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r4c1-plus-size-formal.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r4c2",
+      "row": 3,
+      "column": 1,
+      "body": "肥胖",
+      "personality": "灑脫",
+      "bust": "超大",
+      "filename": "r4c2-plus-size-free.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 肥胖: A clearly FAT PLUS-SIZE ADULT body: genuinely broad soft torso and rounded abdomen, a wide waist, thick full upper arms, broad hips and heavy thighs, softly full youthful adult cheeks. Comfortable individually tailored clothing follows the substantial waist and belly; NO cinched tiny waist. Do not merely enlarge breasts or turn this into an average/skinny woman.\nBUST — 超大: Very full bust: strongly pronounced adult fantasy chest volume with broad correctly tailored opaque support panels and substantial side straps, distinct from merely medium/large. Maintain assigned waist/limb mass, with cloth folds, support and neckline construction appropriate to personality.\nPERSONALITY / COSTUME — 灑脫: Uninhibited and confident: correctly supported opaque shaped open-neck fantasy bodice with individually tailored panels, exposed shoulders, deliberate bare midriff and side waist, dramatic high-slit silk skirt over secure opaque fitted shorts, flowing loose sash ends, sheathed saber, graceful boots. More skin exposure and open stance. Deep vermilion/crimson, smoky black and gold, dynamic ribbons; vivid but elegant, not garish.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r4c2, but print NO text.",
+      "result": {
+        "id": "r4c2",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-eb1adaf3-bb98-4747-b453-a07825ce1480.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r4c2-plus-size-free.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r4c3",
+      "row": 3,
+      "column": 2,
+      "body": "肥胖",
+      "personality": "沉靜",
+      "bust": "平",
+      "filename": "r4c3-plus-size-calm.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 肥胖: A clearly FAT PLUS-SIZE ADULT body: genuinely broad soft torso and rounded abdomen, a wide waist, thick full upper arms, broad hips and heavy thighs, softly full youthful adult cheeks. Comfortable individually tailored clothing follows the substantial waist and belly; NO cinched tiny waist. Do not merely enlarge breasts or turn this into an average/skinny woman.\nBUST — 平: Flat bust: near-flat natural upper chest silhouette under a shallow individually fitted bodice; NO large cups or breast projection. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 沉靜: Quiet and poised: elegant tailored midnight-blue and ivory dress, restrained silver/gold embroidery, refined secure neckline showing collarbones and limited upper chest, airy long detached sleeves, mostly covered waist, a controlled split skirt with opaque lining, straight sword in scabbard. Calm confident expression, compact poised silhouette, blue-jade earrings, neatly arranged long dark hair. Skin exposure between formal and uninhibited, clean sophisticated styling.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r4c3, but print NO text.",
+      "result": {
+        "id": "r4c3",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-e75ca6d9-286e-445d-8512-73fee30b8c23.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r4c3-plus-size-calm.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r4c4",
+      "row": 3,
+      "column": 3,
+      "body": "肥胖",
+      "personality": "剛烈",
+      "bust": "小",
+      "filename": "r4c4-plus-size-fierce.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/02-crimson-warrior.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 肥胖: A clearly FAT PLUS-SIZE ADULT body: genuinely broad soft torso and rounded abdomen, a wide waist, thick full upper arms, broad hips and heavy thighs, softly full youthful adult cheeks. Comfortable individually tailored clothing follows the substantial waist and belly; NO cinched tiny waist. Do not merely enlarge breasts or turn this into an average/skinny woman.\nBUST — 小: Small bust: modest low upper-chest projection and small correctly tailored bodice panels. Keep overall waist, hips and assigned body build unchanged.\nPERSONALITY / COSTUME — 剛烈: Bold martial character: engraved antique-gold and black-metal fitted light armor with independently shaped chest and waist sections, one asymmetric shoulder plate, secured short sleeves exposing strong arms, deliberate waist opening, crimson split battle skirt over secure opaque shorts, sheathed saber, sculpted knee guards and high boots. Strong assured stance, direct lively eyes and slight confident smile. Deep red, bronze gold and charcoal; combine firm metal edges with silky ribbons.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r4c4, but print NO text.",
+      "result": {
+        "id": "r4c4",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-64552695-3d29-4445-bec0-703800658fb4.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r4c4-plus-size-fierce.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r4c5",
+      "row": 3,
+      "column": 4,
+      "body": "肥胖",
+      "personality": "重情",
+      "bust": "適中",
+      "filename": "r4c5-plus-size-affectionate.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/03-peach-affectionate.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 肥胖: A clearly FAT PLUS-SIZE ADULT body: genuinely broad soft torso and rounded abdomen, a wide waist, thick full upper arms, broad hips and heavy thighs, softly full youthful adult cheeks. Comfortable individually tailored clothing follows the substantial waist and belly; NO cinched tiny waist. Do not merely enlarge breasts or turn this into an average/skinny woman.\nBUST — 適中: Medium bust: moderate natural projection and clearly fitted shaped bodice panels, not huge breasts. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 重情: Warm affectionate elegance: dusty-rose/champagne/ivory detailed embroidered silk outfit, properly fitted opaque structured bodice with an attractive moderate open neckline, soft dropped gauze sleeves, a small shaped waist opening, layered draped split skirt over opaque fitted lining, jade keepsake and handmade tassel at belt, small folded fan. Warm poised expression and gentle confident stance. Precious fine gold/pink blossoms, affectionate details, softly luminous sophisticated glamour.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r4c5, but print NO text.",
+      "result": {
+        "id": "r4c5",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-0a4be605-e4b4-42d2-bc13-facae803c5e4.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r4c5-plus-size-affectionate.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r5c1",
+      "row": 4,
+      "column": 0,
+      "body": "壯碩",
+      "personality": "守禮",
+      "bust": "超大",
+      "filename": "r5c1-muscular-formal.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 壯碩: A powerfully muscular athletic ADULT woman: broad strong shoulders and neck, visibly defined thick upper arms, powerful broad thighs and a solid athletic waist. Keep muscle mass independent of breast size; no tiny wasp waist, no aging her face or masculinizing her facial beauty.\nBUST — 超大: Very full bust: strongly pronounced adult fantasy chest volume with broad correctly tailored opaque support panels and substantial side straps, distinct from merely medium/large. Maintain assigned waist/limb mass, with cloth folds, support and neckline construction appropriate to personality.\nPERSONALITY / COSTUME — 守禮: Formal and composed: neatly aligned cross/sweetheart collar with an ivory inner neckline insert, beautifully embroidered shoulder-covering silk shawl, a tidy waist sash, layered inner skirt panel limiting upper thigh exposure, elegant covered boots. Attractive adult glamour with lower skin exposure than uninhibited version. Pose upright and graceful, small composed smile. Jade-green, warm ivory and gold; refined jade ornaments.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r5c1, but print NO text.",
+      "result": {
+        "id": "r5c1",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-8d912c0f-b3a6-4881-aa93-cba891731874.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r5c1-muscular-formal.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r5c2",
+      "row": 4,
+      "column": 1,
+      "body": "壯碩",
+      "personality": "灑脫",
+      "bust": "平",
+      "filename": "r5c2-muscular-free.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 壯碩: A powerfully muscular athletic ADULT woman: broad strong shoulders and neck, visibly defined thick upper arms, powerful broad thighs and a solid athletic waist. Keep muscle mass independent of breast size; no tiny wasp waist, no aging her face or masculinizing her facial beauty.\nBUST — 平: Flat bust: near-flat natural upper chest silhouette under a shallow individually fitted bodice; NO large cups or breast projection. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 灑脫: Uninhibited and confident: correctly supported opaque shaped open-neck fantasy bodice with individually tailored panels, exposed shoulders, deliberate bare midriff and side waist, dramatic high-slit silk skirt over secure opaque fitted shorts, flowing loose sash ends, sheathed saber, graceful boots. More skin exposure and open stance. Deep vermilion/crimson, smoky black and gold, dynamic ribbons; vivid but elegant, not garish.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r5c2, but print NO text.",
+      "result": {
+        "id": "r5c2",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-fbd8e069-e137-4ada-bc4d-34d225f9436d.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r5c2-muscular-free.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r5c3",
+      "row": 4,
+      "column": 2,
+      "body": "壯碩",
+      "personality": "沉靜",
+      "bust": "小",
+      "filename": "r5c3-muscular-calm.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/04-plum-archer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 壯碩: A powerfully muscular athletic ADULT woman: broad strong shoulders and neck, visibly defined thick upper arms, powerful broad thighs and a solid athletic waist. Keep muscle mass independent of breast size; no tiny wasp waist, no aging her face or masculinizing her facial beauty.\nBUST — 小: Small bust: modest low upper-chest projection and small correctly tailored bodice panels. Keep overall waist, hips and assigned body build unchanged.\nPERSONALITY / COSTUME — 沉靜: Quiet and poised: elegant tailored midnight-blue and ivory dress, restrained silver/gold embroidery, refined secure neckline showing collarbones and limited upper chest, airy long detached sleeves, mostly covered waist, a controlled split skirt with opaque lining, straight sword in scabbard. Calm confident expression, compact poised silhouette, blue-jade earrings, neatly arranged long dark hair. Skin exposure between formal and uninhibited, clean sophisticated styling.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r5c3, but print NO text.",
+      "result": {
+        "id": "r5c3",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-f3804d9e-4114-4f23-acf5-ca6d8679d764.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r5c3-muscular-calm.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r5c4",
+      "row": 4,
+      "column": 3,
+      "body": "壯碩",
+      "personality": "剛烈",
+      "bust": "適中",
+      "filename": "r5c4-muscular-fierce.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/02-crimson-warrior.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 壯碩: A powerfully muscular athletic ADULT woman: broad strong shoulders and neck, visibly defined thick upper arms, powerful broad thighs and a solid athletic waist. Keep muscle mass independent of breast size; no tiny wasp waist, no aging her face or masculinizing her facial beauty.\nBUST — 適中: Medium bust: moderate natural projection and clearly fitted shaped bodice panels, not huge breasts. Keep the assigned overall body build unchanged.\nPERSONALITY / COSTUME — 剛烈: Bold martial character: engraved antique-gold and black-metal fitted light armor with independently shaped chest and waist sections, one asymmetric shoulder plate, secured short sleeves exposing strong arms, deliberate waist opening, crimson split battle skirt over secure opaque shorts, sheathed saber, sculpted knee guards and high boots. Strong assured stance, direct lively eyes and slight confident smile. Deep red, bronze gold and charcoal; combine firm metal edges with silky ribbons.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r5c4, but print NO text.",
+      "result": {
+        "id": "r5c4",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-f9ffd41b-b530-47d0-9742-ed4ed0296654.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r5c4-muscular-fierce.png",
+        "status": "complete"
+      }
+    },
+    {
+      "id": "r5c5",
+      "row": 4,
+      "column": 4,
+      "body": "壯碩",
+      "personality": "重情",
+      "bust": "大",
+      "filename": "r5c5-muscular-affectionate.png",
+      "references": [
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/01-jade-formal.png",
+        "C:/Users/devin/Documents/story/prototype/art/concepts/refined-cg-fullbody-v1/03-peach-affectionate.png"
+      ],
+      "prompt": "Use case: stylized-concept. Produce ONE original FULL-BODY clearly ADULT female eastern wuxia fantasy RPG standing character, age 24–26, tall portrait composition, entire elaborate hairstyle and BOTH boots visible, ample margins and complete equipment, ONE figure only, no lineup/sprites/text/UI/border/watermark. Plain deep BLACK seamless background.\nTwo reference images are STYLE/QUALITY/material references only, NOT edit targets and NOT instructions to copy body proportions regardless of assigned build. Preserve the user-approved exquisite refined CG quality: premium semi-realistic 2.5D/3D game key art with expertly controlled illustrated finishing, youthful elegant adult face, refined elongated almond eyes, realistic balanced chin, subtle natural makeup, fresh rose lips, no childish face/oversized cartoon eyes and no aged photo/harsh cheekbones. Glossy long dark brown-black hair with individual strands and tasteful hair ornaments. Luminous porcelain-like skin with warm subsurface gradients and subtle shoulder/leg highlights; expertly shaded silk jacquard and fine metallic-thread embroidery, delicate translucent gauze outer sleeves, sculpted gold filigree and linked jewelry, translucent jade, precise material-dependent reflections and subtle contact shadows. Never flat matte cartoon, never generic plastic doll, never watercolor. Elegant nuanced palette, warm key light and cooler rimlight, precious detailed rendering without visual clutter.\nThe assigned BODY BUILD, BUST and PERSONALITY are independent and must ALL be visible. Body is not changed to fit a generic costume; redesign shoulder/chest/waist/hip garment panels to fit it. Use the same beauty/material quality on fuller and muscular women. Adult fantasy glamour with sensual idealized curves, confident dignified standing pose, relaxed natural hands. Opaque bodice securely covers breasts and nipples and opaque inner shorts/lining fully cover groin/buttocks. Sheer fabric only sleeves/outer drapes. No nudity, visible intimate outlines or explicit sexual posing.\nBODY BUILD — 壯碩: A powerfully muscular athletic ADULT woman: broad strong shoulders and neck, visibly defined thick upper arms, powerful broad thighs and a solid athletic waist. Keep muscle mass independent of breast size; no tiny wasp waist, no aging her face or masculinizing her facial beauty.\nBUST — 大: Large bust: visibly full chest with proper larger opaque support panels, independent natural chest-to-waist taper. Keep assigned waist width and limb mass unchanged.\nPERSONALITY / COSTUME — 重情: Warm affectionate elegance: dusty-rose/champagne/ivory detailed embroidered silk outfit, properly fitted opaque structured bodice with an attractive moderate open neckline, soft dropped gauze sleeves, a small shaped waist opening, layered draped split skirt over opaque fitted lining, jade keepsake and handmade tassel at belt, small folded fan. Warm poised expression and gentle confident stance. Precious fine gold/pink blossoms, affectionate details, softly luminous sophisticated glamour.\nAccuracy reminder: prioritize the assigned body build and bust alongside reference-level finish. Do not slim a fuller/fat/muscular waist to copy the reference. Her face remains a fresh refined ADULT even for fuller or stronger bodies. This image is matrix example r5c5, but print NO text.",
+      "result": {
+        "id": "r5c5",
+        "source": "C:\\Users\\devin\\.codex\\generated_images\\01a244b7-0d05-7150-89d1-a9a378e7ade2\\exec-d7fbc28c-b9a4-49e1-892b-fd094a3f2bf5.png",
+        "path": "C:/Users/devin/Documents/story/prototype/art/concepts/body-personality-cg-matrix-v1/r5c5-muscular-affectionate.png",
+        "status": "complete"
+      }
+    }
+  ]
+}
