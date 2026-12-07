@@ -11,6 +11,9 @@ zhou-shi: [expr=心疼]乾糧、銀子、換洗衣裳，都在包袱裡。銀子
 zheng-shouzhuo: [expr=強忍]去吧。考不上就回來，家裡有飯吃。
 narrator: 走到鎮口老槐樹下，身後有人在喊。
 zheng-he: [enter=left][expr=擔心]{{p_sibling}}！{{p_sibling}}要記得回來！
+narrator: 小妹跑得氣喘吁吁，把一個歪歪扭扭的草編平安符塞進{{player_given}}手裡。
+do Game.give_item("item_acc_pingan", 1)
+set flag_got_pingan = true
 - 回頭，用力揮手。
 	set trait_heart -= 5
 	set aff_zheng_he += 5

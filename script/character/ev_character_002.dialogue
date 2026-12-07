@@ -6,6 +6,8 @@
 
 ~ start
 
+if player_sect != "none":
+	=> END
 narrator: [bgm=night_village]第三年秋。白天傳來消息：芒碭山的人劫了北邊的張家莊。
 narrator: 夜裡，鐵匠鋪的爐火早熄了。後巷有人在說話。
 npc_bandit: [expr=smile]……槐里這破地方，聽說鄭家倉裡還有糧。

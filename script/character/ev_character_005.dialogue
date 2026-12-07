@@ -57,7 +57,7 @@ if ws_shitou_sect != "none" and flag_shitou_tested:
 elif home_granary_choice == "keep" and not mem_shi_tou_helped_family:
 	narrator: 鎮上的人說，有個戲班路過，石家的娘收了五兩銀子。
 	set ws_shitou_path = "fac_yuyi"
-elif chou_shi_tou >= 40:
+elif chou_shi_tou >= 15:
 	narrator: 那一夜，城西逼債的劉三死在自家門口，一刀斷喉。有人看見一個黑衣人扛著一個孩子出了城。
 	set ws_shitou_path = "fac_yeyu"
 else:

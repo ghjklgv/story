@@ -6,6 +6,8 @@
 
 ~ start
 
+if player_sect != "none":
+	=> END
 narrator: [bgm=village_summer]第二年，入夏。
 npc_village_kid: [expr=neutral]{{player_given}}，石頭讓我拿這個給你。
 narrator: 一塊拳頭大的石頭，上面用炭畫了個叉。
