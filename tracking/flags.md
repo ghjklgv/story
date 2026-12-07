@@ -31,6 +31,8 @@
 | `stat_qixue` | int | 0～上限 | 上限 | 氣血；上限依根骨、力量由程式計算 |
 | `stat_shangshi` | int | 0～3 | 0 | 傷勢：0 無傷、1 輕傷、2 重傷、3 垂危 |
 | `stat_shouyuan` | int | — | 約 60 | 壽元 |
+| `stat_pilao` | int | 0～100 | 0 | 疲勞；由系統依行動與休息增減 |
+| `time_shichen` | enum | 子～亥 | 依開局 | 現在時辰，只讀 |
 | `rep_勢力ID` | int | -300～300 | 0 | 各勢力對主角的聲望 |
 | `stat_jianghu` | int | 0～999 | 0（序章中可能調整） | 江湖閱歷 |
 | `stat_liliang` | int | 1～999 | 開局擲骰＋問答＋喜好 | 力量 |
@@ -132,6 +134,20 @@
 | `flag_ev_home_002_done` | bool | false | ev_home_002 | — | 事件完成 |
 | `flag_ev_character_005_done` | bool | false | ev_character_005 | — | 事件完成 |
 | `flag_ev_world_004_done` | bool | false | ev_world_004 | — | 事件完成 |
+
+| `flag_home_visit` | bool | false | 系統：宗門弟子獲准下山（`Game.request_leave`、`Game.leave_granted`）並人在槐里期間為 true，離開槐里即為 false | ev_home_002 | 主角正在回鄉探親；序章在宗門時，家中事件依此決定親歷或改為家書 |
+| `flag_gifted_pending` | bool | false | ev_sect_001 | ev_sect_001 | 天賦出眾、等宗門高層上門 |
+| `flag_got_pingan` | bool | false | ev_sect_001、ev_sect_002、ev_home_003 | ev_home_003 | 已收到小妹的平安符，避免重複給予 |
+| `aff_zheng_shouzhuo` | int | 見角色卡 | ev_home_001、ev_home_002、ev_sect_001、ev_world_001、ev_world_004、rum_003 | 成年後 | 父親對主角的好感 |
+| `aff_zhou_shi` | int | 見角色卡 | ev_sect_001、ev_world_001、ev_world_003、ev_world_004 | 成年後 | 母親對主角的好感 |
+| `aff_zheng_he` | int | 見角色卡 | ev_sect_002、ev_world_004 | 成年後 | 小妹對主角的好感 |
+| `aff_han_jin` | int | 見角色卡 | ev_character_002、ev_character_003 | ev_character_002 | 韓燼對主角的好感 |
+| `res_han_jin` | int | 見角色卡 | ev_character_002、ev_character_003、ev_world_004 | ev_character_003 | 韓燼對主角的敬重 |
+| `en_han_jin` | int | 0 | ev_character_004 | 成年後 | 韓燼欠主角的恩 |
+| `aff_shi_tou` | int | 見角色卡 | ev_character_001、ev_character_005、ev_sect_001、ev_world_001 | ev_character_005 | 石頭對主角的好感 |
+| `res_shi_tou` | int | 見角色卡 | ev_character_001 | 成年後 | 石頭對主角的敬重 |
+| `chou_shi_tou` | int | 0 | ev_character_001 | ev_character_005 | 石頭對主角的仇 |
+| `en_shi_tou` | int | 0 | ev_character_005、ev_world_001 | 成年後 | 石頭欠主角的恩 |
 
 ## 系統呼叫 ID
 

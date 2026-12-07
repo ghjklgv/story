@@ -180,7 +180,7 @@ else:
 | 呼叫 | 用途 |
 |---|---|
 | `do Game.start_battle("戰鬥ID")` | 進入戰鬥 |
-| `do Game.advance_time("單位", 數量)` | 推進遊戲時間 |
+| `do Game.advance_time("單位", 數量)` | 推進遊戲時間；單位為 `"ke"`（刻）、`"shichen"`（時辰）、`"day"`、`"month"` |
 | `do Game.schedule_event("事件ID", "時間")` | 排程後續事件（連鎖） |
 | `do Game.spread_rumor("傳聞ID")` | 散布傳聞 |
 | `do Game.send_letter("書信ID", "延遲")` | 寄送家書或書信 |
