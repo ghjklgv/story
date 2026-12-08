@@ -1,0 +1,16 @@
+# 示範：把柴房的事告訴老韓
+
+~ start
+
+narrator: 鐵匠鋪還沒開門。{{player_given}}拍了半天，老韓才把門拉開一條縫。
+han-jin: [expr=冷淡]大清早的，叫魂？
+- 壓低聲音：「有個受傷的胡人，要找打鐵的韓。」
+	narrator: 老韓的手按在門板上，停住了。
+	han-jin: ……胡人？
+	han-jin: 不認得。
+	narrator: 門關上了。那天夜裡，鐵匠鋪的爐火一直燒到天亮，叮叮噹噹沒停過。
+	set flag_told_han = true
+	do Game.record("note_han_forge_night")
+- 「沒事，路過。」
+	han-jin: 路過就滾。
+=> END

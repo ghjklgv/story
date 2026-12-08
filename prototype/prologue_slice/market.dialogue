@@ -1,0 +1,21 @@
+# 示範：跟娘趕集（小任務 5）
+
+~ start
+
+if new_watchman and not flag_seen_watchman:
+	narrator: 集上的人比往常少。賣布的攤子旁站著一個面生的瘦高個，臉白得不像曬過太陽。
+	zhou-shi: [expr=精明]鎮上新來的更夫。白天睡覺，夜裡打梆子，怪人一個。
+	zhou-shi: 別盯著人家看。走，買鹽去。
+	set flag_seen_watchman = true
+	do Game.record("note_new_watchman")
+elif market_visits == 1:
+	zhou-shi: [expr=精明]{{player_given}}，跟緊了。看娘怎麼講價。
+	narrator: 一斤鹽，賣鹽的開口十二文，娘還九文，最後十文成交。
+	zhou-shi: 記住了，嫌貨的才是買貨人。
+elif market_visits == 2:
+	narrator: 走街的貨郎搖著撥浪鼓。他攤子上的東西，一天一個樣。
+	zhou-shi: [expr=嗔怪]別碰。他那些簪子，誰知道是哪兒來的。
+	do Game.record("note_peddler")
+else:
+	narrator: 娘挑挑揀揀，買了一籃子菜，又多要了一把蔥。
+=> END

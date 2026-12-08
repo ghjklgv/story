@@ -1,0 +1,49 @@
+# 示範：石頭第一次找上門（bt_shitou_01，教意圖、出招、氣勢）
+
+~ start
+
+narrator: 三月中，日頭偏西。院門外有人拿石子砸門板，一下，又一下。
+shi-tou: [expr=挑釁]鄭家的！出來！
+shi-tou: 風箏的事還沒完。有種別躲在你爹後頭！
+zheng-he: [expr=擔心]{{p_sibling}}，別理他……
+- 出去跟石頭打。
+	set flag_shitou_01_fought = true
+	do Game.start_battle("bt_shitou_01")
+	if Game.battle_result() == "win":
+		=> win
+	else:
+		=> lose
+- 「我不跟你打。」
+	=> refuse
+
+~ win
+
+narrator: 石頭坐在地上揉屁股，半天沒爬起來。
+shi-tou: [expr=哭]不算！剛才是我腳滑！
+shi-tou: 你等著。等我學了新招再來！
+set res_shi_tou += 5
+set stat_liliang += 2
+set trait_temper += 3
+=> after
+
+~ lose
+
+narrator: {{player_given}}被按在地上，啃了一嘴土。
+shi-tou: [expr=齜牙]哈！服不服？
+narrator: 石頭一溜煙跑到巷口，回頭做了個鬼臉。
+set aff_shi_tou += 3
+set stat_yizhi += 2
+=> after
+
+~ refuse
+
+shi-tou: [expr=挑釁]孬種！
+narrator: 石頭朝院門啐了一口，踢著石子走了。阿禾拍著胸口，長長吐了一口氣。
+set res_shi_tou -= 5
+set trait_temper -= 3
+=> after
+
+~ after
+
+set flag_shitou_01_done = true
+=> END

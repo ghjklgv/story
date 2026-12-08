@@ -1,0 +1,19 @@
+# 示範：私塾背書（小任務 4）
+
+~ start
+
+if school_visits == 1:
+	narrator: 私塾裡七八個孩子搖頭晃腦。顏先生拿戒尺在桌上敲了三下。
+	npc_teacher_yan: 遲了。站著讀。
+	narrator: 那天{{player_given}}站著讀完了半本《千字文》。
+elif school_visits == 3:
+	npc_teacher_yan: 「信使可覆，器欲難量。」這一句，怎麼講？
+	- 「答應了的事，要做得到。」
+		npc_teacher_yan: [expr=溫和]……坐下吧。今天不用站著了。
+		set trait_order -= 2
+	- 「不知道。」
+		npc_teacher_yan: 不知道就抄。抄十遍，就知道了。
+		set stat_yizhi += 1
+else:
+	narrator: 搖頭晃腦，一天就這麼過去了。
+=> END

@@ -1,0 +1,19 @@
+# 示範：主角自己找石頭打架（可重複）
+
+~ start
+
+narrator: 石家門口那棵棗樹下，石頭正拿樹枝在地上畫什麼，一見人來就用腳抹掉了。
+shi-tou: [expr=挑釁]喲，自己送上門來了？
+do Game.start_battle("bt_shitou_rep")
+if Game.battle_result() == "win":
+	shi-tou: [expr=哭]今天不算。我還沒吃飯。
+	set stat_liliang += 1
+	set res_shi_tou += 2
+elif Game.battle_result() == "lose":
+	shi-tou: [expr=齜牙]哈！再來幾回都一樣！
+	set stat_yizhi += 1
+	set aff_shi_tou += 2
+else:
+	shi-tou: ……算了，打不動了。明天再說。
+	set aff_shi_tou += 2
+=> END

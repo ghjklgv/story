@@ -1,0 +1,21 @@
+# 示範：父親試手（bt_father_spar，教招架三條件）
+
+~ start
+
+narrator: 七個架子總算記全了。這天收工前，父親沒讓{{player_given}}走。
+zheng-shouzhuo: [expr=溫和]架子是死的，人是活的。今天為父出拳，你來接。
+if flag_shitou_01_fought:
+	zheng-shouzhuo: 跟石家那孩子打，是不是光顧著往前衝？
+else:
+	zheng-shouzhuo: 往後總有人要跟你動手。先學會接，再學打。
+zheng-shouzhuo: 為父的拳會慢。看清楚了，再接。
+do Game.start_battle("bt_father_spar")
+if parry_count >= 3:
+	zheng-shouzhuo: [expr=欣慰]接住了。《中庸》說「致廣大而盡精微」。接拳也是這個理：看得全，接得細。
+	set aff_zheng_shouzhuo += 3
+	set stat_yizhi += 2
+else:
+	zheng-shouzhuo: [expr=溫和]不急。手裡先留一分勁，看清了再接。明天再來。
+zhou-shi: [expr=嗔怪]兩個都過來吃飯！打打打，飯都涼了。
+set flag_father_spar_done = true
+=> END

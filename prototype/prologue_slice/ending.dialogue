@@ -1,0 +1,12 @@
+# 示範：第一章收尾
+
+~ start
+
+narrator: 元年就這麼過去了。
+if flag_found_oilcloth:
+	narrator: 枕頭底下那半張紙，{{player_given}}夜裡拿出來看過好幾回。那方紅印上的字，還是一個也認不出來。
+elif flag_called_constable:
+	narrator: 那道拖在雪地上的痕，開春就化了。
+narrator: 鎮上的更夫，每夜照舊打著梆子，從鄭家牆外走過。
+narrator: 槐里似乎還藏著別的事。
+=> END

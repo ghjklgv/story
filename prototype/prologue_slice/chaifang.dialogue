@@ -1,0 +1,58 @@
+# 示範：柴房裡的人（第一章柴房線開端；依 bible/prologue.md 3、3.1 骨架）
+
+~ start
+
+narrator: 十一月，頭一場雪下了一整天。
+narrator: 半夜，{{player_given}}起來解手，聽見柴房裡有東西碰倒了柴捆。
+narrator: 不是貓。貓沒有那麼重。
+- 抄起門閂，推門進去。
+	set trait_temper += 2
+	=> inside
+- 先湊到門縫往裡看。
+	set trait_guile += 2
+	=> inside
+- 回屋叫醒爹。
+	narrator: 父親披上衣服，提著燈去了柴房，回來時臉色很難看。
+	=> tell_father
+
+~ inside
+
+narrator: 柴堆後頭蜷著一個人。皮襖結了冰，腰上纏的布條全黑了。
+narrator: 鼻樑高，眼窩深，頭髮編成辮子。不像槐里的人，也不像縣城的人。
+npc_wounded: [expr=痛苦]……別、別喊。
+npc_wounded: 鎮上……打鐵的。姓韓。找他。
+npc_wounded: 就說……沙河堡的人……來了。
+do Game.record("note_stranger")
+narrator: 院牆外，梆子聲由遠而近，在鄭家牆外停了一停，又走遠了。
+- 把他藏好，偷偷拿飯和藥來。
+	set trait_heart -= 5
+	set flag_hid_stranger = true
+	narrator: 灶上還有半個餅。娘的藥箱裡有一包金創藥，少一包，娘大概數不出來。
+	npc_wounded: ……好孩子。
+- 回屋告訴爹。
+	narrator: 父親提著燈到柴房看了一眼，在雪地裡站了很久。
+	=> tell_father
+- 天亮就去叫官差。
+	set trait_order -= 5
+	set trait_mercy += 3
+	=> constable
+=> END
+
+~ tell_father
+
+zheng-shouzhuo: [expr=憂心]是個胡人，傷得很重。
+zheng-shouzhuo: 「見義不為，無勇也。」可這個人，為父不知道他是誰，也不知道誰在找他。
+zheng-shouzhuo: 先讓他躺著。這件事不許跟任何人講，你娘也不許。
+set flag_told_father_stranger = true
+set aff_zheng_shouzhuo += 3
+=> END
+
+~ constable
+
+narrator: 天沒亮，{{player_given}}踩著雪跑到鎮口，敲開了值夜官差的門。
+npc_constable: 胡人？受了傷的？
+npc_constable: [expr=冷淡]……你回去，別聲張。
+narrator: 那人被拖出柴房時已經走不動了，雪地上拖出長長一道痕。
+narrator: 第三天，鎮外的雪地裡找到一具凍僵的屍首。官差說是他自己跑的，怨不得人。
+set flag_called_constable = true
+=> END

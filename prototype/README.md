@@ -34,6 +34,15 @@ v0.2 新增河畔渡口：可從驛站東側出口前往，沿渡口西側小路
 
 這版採用固定成年角色與三組美術，尚未把身材、裝備、性格組合即時套用到新立繪。小人仍無逐格步行動畫；探索已有驛站、渡口兩區，驛站是固定 2D 背景，渡口預設為 3D HD-2D 試作並可切回原背景。場景說明見 [STREET.md](STREET.md)、[HD2D.md](HD2D.md)。
 
+## 序章第一章可玩切片（程式繪製）
+
+`prologue_slice.tscn`：元年春到冬，主角八歲。建角 → 開蒙（讀正式劇本 `script/home/ev_home_001.dialogue`）→ 在槐里地圖上選地點、花天數做小任務 → 石頭三次找上門、父親試手（序章戰鬥教學，依 `bible/prologue.md` 第 5 節暫定版）→ 十一月柴房裡的人 → 章末結算。畫面全部程式繪製，不讀 `art/`；示範劇本在 `prologue_slice/`，不是正式劇本或設定。
+
+- 開啟：Godot 編輯器開本專案，開 `prologue_slice.tscn` 按 F6；或 `Godot --path . prologue_slice.tscn`。
+- 操作：點地圖上的地點，右側選要做的事；對話點擊或 Enter 繼續，選項可按數字鍵。戰鬥操作同 `canvas_combat_demo`。
+- 戰鬥：沿用 `canvas_combat_demo.gd`，以 `setup` 字典嵌入教學戰（孩童招式、決鬥身位、教學台詞），打完發出 `battle_finished`。
+- 自動試玩：`Godot --headless --path . --script prologue_test.gd`；`-- --choice=last` 走另一條路線；去掉 `--headless` 加 `-- --screenshots` 輸出畫面到 `artifacts/prologue-slice/`。
+
 ## 啟動
 
 合練流程測試：在本目錄執行 `Godot --headless --path . --script team_quest_test.gd`。移除 `--headless` 並加上 `-- --screenshots` 可輸出任務流程畫面。測試會還原既有探索存檔。

@@ -1,0 +1,25 @@
+# 示範：幫老韓拉風箱（小任務 10）
+
+~ start
+
+if han_visits == 1:
+	narrator: 鐵匠鋪的爐子燒得正旺。老韓赤著膊，頭也不抬。
+	han-jin: [expr=冷淡]幹什麼的？
+	- 「來幫你拉風箱。」
+		han-jin: ……拉。拉不動就滾。
+	- 「看你打鐵。」
+		han-jin: 看夠了就滾。
+		narrator: 話是這麼說，人也沒趕。過了一個時辰，風箱的拉桿塞到了{{player_given}}手裡。
+elif han_visits == 3:
+	narrator: 歇手的時候，老韓沒去摸酒葫蘆，站在門口望著北邊，望了很久。
+	narrator: 北邊什麼也沒有，只有官道，和一片沒長莊稼的坡。
+	han-jin: [expr=冷淡]看什麼看。拉你的風箱。
+	do Game.record("note_han_north")
+elif han_visits == 5:
+	narrator: 老韓掄鎚的時候，左腳一直虛著，整個人的分量都壓在右腿上。
+	narrator: 可那隻握鎚的手，從頭到尾一下也沒晃過。
+	do Game.record("note_han_hand")
+else:
+	narrator: 風箱呼嗒呼嗒地響。收工時，老韓扔過來兩文錢。
+	han-jin: 明天還來？
+=> END

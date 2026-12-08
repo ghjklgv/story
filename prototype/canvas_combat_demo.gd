@@ -10,6 +10,8 @@ extends Control
 ## 人物、場景、特效全部以程式繪製，不讀 art/ 任何素材。人物與地點為示範用佔位，不是正式設定。
 
 signal choice_made(choice: Dictionary)
+## 嵌入模式（setup 不為空）打完時發出：win／lose／draw
+signal battle_finished(result: String)
 
 const W := 1280.0
 const H := 800.0
@@ -47,6 +49,10 @@ const SK := {
 	"stone": {"grade": "黃下", "name": "飛蝗石", "el": "none", "pow": 0.8, "reach": "ranged", "gain": 1, "desc": "暗器，打得到後排。不耗內力，累積一點氣勢。"},
 	"read": {"grade": "黃上", "name": "識破", "kind": "reveal", "mp": 8, "cost": 1, "desc": "看穿敵方首領的弱點與虛招。虛招看穿了，才招架得住。"},
 	"xiujian": {"grade": "黃上", "name": "袖箭", "el": "none", "pow": 1.1, "reach": "ranged", "mp": 6, "cost": 1, "interrupt": true, "desc": "機括袖箭，遠處也能打斷蓄力。"},
+	"sz_chong": {"grade": "黃上", "name": "沖拳", "el": "none", "pow": 1.0, "reach": "melee", "gain": 1, "range": 0, "desc": "桑梓拳第一架。不耗氣勢，打中累積一點氣勢。"},
+	"sz_jie": {"grade": "黃上", "name": "截拳", "el": "none", "pow": 0.6, "reach": "melee", "range": 0, "interrupt": true, "desc": "短打截住對方的勢頭：打中蓄力中的人就打斷他，算拆招。"},
+	"sz_sao": {"grade": "黃上", "name": "掃腿", "el": "none", "pow": 0.8, "reach": "melee", "range": 0, "cost": 1, "delay": 25.0, "stagger": 10.0, "desc": "低掃下盤，對方行動延後。"},
+	"sz_ding": {"grade": "黃上", "name": "頂心肘", "el": "none", "pow": 1.8, "reach": "melee", "range": 0, "cost": 2, "stagger": 20.0, "desc": "桑梓拳第五架，整個人撞進去。打在破綻上最狠。"},
 	"plum": {"grade": "玄上", "name": "梅花鏢", "el": "none", "pow": 0.65, "reach": "ranged", "aoe": true, "mp": 20, "cost": 2, "desc": "一手五鏢，全體敵人各中一記。"},
 }
 ## 內功與輕功：常駐效果可疊加；心法可在運功時單獨觸發
@@ -64,6 +70,20 @@ const ART := {
 	"tuna": {"name": "吐納法", "type": "心法", "passive": {"mp_regen": 3}, "p_desc": "每次行動內力 +3",
 		"trigger": "調息", "t_desc": "內力 +30，氣勢 +1"},
 	"yanzi": {"name": "燕子翻", "type": "輕功", "passive": {"spd": 1.0}, "parry": "dodge", "p_desc": "速度 +1；招架可閃身"},
+	"sangzi": {"name": "桑梓拳", "type": "拳", "passive": {}, "parry": "hard", "p_desc": "純外功；招架可硬接"},
+}
+## 教學戰敵人的招式。shout：宣告意圖時喊出來的話；hidden：意圖一律顯示「？」
+const TUT_MOVES := {
+	"punch": {"name": "揮拳", "icon": "拳", "pow": 1.0, "kind": "melee", "range": 0, "col": Color("#e8dcc4"), "line": "%s掄起拳頭砸向%s。"},
+	"headbutt": {"name": "頭槌", "icon": "撞", "pow": 1.5, "heavy": true, "kind": "melee", "range": 0, "col": Color("#ff9a6a"), "danger": true, "line": "%s低頭一撞，直衝%s心口。"},
+	"pounce_charge": {"name": "蹲身蓄力", "icon": "蓄", "charge": "pounce", "col": Color("#ff9a6a"), "line": "%s蹲下身子，兩腳在地上蹭了又蹭。"},
+	"pounce": {"name": "飛撲", "icon": "撲", "pow": 2.0, "heavy": true, "kind": "melee", "range": 0, "col": Color("#ff5a4a"), "danger": true, "exhaust": true, "line": "%s整個人飛撲過來，要把%s壓在地上。"},
+	"dirt": {"name": "撒土", "icon": "土", "pow": 0.45, "kind": "ranged", "range": -1, "hidden": true, "drain": 1, "col": Color("#c9a76a"), "line": "%s抓起一把土，劈頭蓋臉撒向%s。"},
+	"pole_grab": {"name": "抄竹竿", "icon": "退", "move": 2, "col": Color("#9fd8b0"), "line": "%s往後一跳，從牆根抄起一根曬衣的竹竿。"},
+	"pole": {"name": "竹竿戳", "icon": "竿", "pow": 1.1, "kind": "melee", "range": 2, "col": Color("#e8dcc4"), "line": "%s端著竹竿往%s身上戳。"},
+	"spar": {"name": "直拳", "icon": "拳", "pow": 0.8, "kind": "melee", "range": 0, "col": Color("#e8dcc4"), "line": "%s擺好架子，一拳直直送向%s。"},
+	"spar_heavy": {"name": "劈拳", "icon": "劈", "pow": 1.3, "heavy": true, "kind": "melee", "range": 0, "col": Color("#ff9a6a"), "danger": true, "line": "%s沉肩一拳劈下。"},
+	"feint": {"name": "虛拳", "icon": "虛", "pow": 0.6, "kind": "melee", "range": 0, "hidden": true, "col": Color("#b39ddb"), "line": "%s手一晃，拳從另一邊來了。"},
 }
 ## 招架方式
 const PARRY := {
@@ -139,6 +159,13 @@ var units: Array = []
 var items := 3
 var over := false
 var auto_fate := ""
+## 教學戰設定；空字典時是原本的黑風坡／斷橋 demo
+var setup: Dictionary = {}
+var result := ""
+var dist := 0
+var spar_count := 0
+var coach_said := {}
+var tut_hint := ""
 var pour_on := false
 var stats := {}
 var log_lines: Array = []
@@ -289,8 +316,9 @@ func _build_ui() -> void:
 	add_child(top)
 	speed_btn = _plain_button("速度 1×", _toggle_speed)
 	top.add_child(speed_btn)
-	top.add_child(_plain_button("說明", _on_help))
-	top.add_child(_plain_button("重來", _restart))
+	if setup.is_empty():
+		top.add_child(_plain_button("說明", _on_help))
+		top.add_child(_plain_button("重來", _restart))
 
 	log_box = VBoxContainer.new()
 	log_box.position = Vector2(W - 330, 80)
@@ -410,6 +438,9 @@ func _mk(d: Dictionary) -> Fighter:
 	return f
 
 func _new_state() -> void:
+	if not setup.is_empty():
+		_setup_state()
+		return
 	# 關係：好感、情意、恩（角色對對方）；性格：heart 負＝情、正＝冷；temper 負＝靜、正＝烈（設計總綱 3.2、5.1）
 	units = [
 		_mk({"id": "hero", "name": "主角", "short": "主", "side": "ally", "row": "front", "slot": 0, "el": "yang", "maxhp": 240, "maxmp": 80, "atk": 32.0, "def": 8.0, "spd": 11.0,
@@ -450,7 +481,7 @@ func _new_state() -> void:
 	items = 3
 	over = false
 	auto_fate = ""
-	stats = {"parry": 0, "parry_break": 0, "protect": 0, "reson": 0, "kills": 0, "spares": 0, "actions": 0, "hero_actions": 0, "chain_max": 0, "breaks": 0, "taken": 0, "raw": 0, "healed": 0, "enemy_attacks": 0, "pour": 0, "surge": 0, "free": 0}
+	stats = _blank_stats()
 	log_lines = []
 	current = null
 	chain = null
@@ -461,6 +492,59 @@ func _new_state() -> void:
 			u.ct += 30.0  # 地圖先手示範：偷襲成功
 	layout(true)
 	pick_boss_intent(get_unit("boss"))
+
+func _blank_stats() -> Dictionary:
+	return {"parry": 0, "parry_break": 0, "protect": 0, "reson": 0, "kills": 0, "spares": 0, "actions": 0, "hero_actions": 0, "chain_max": 0, "breaks": 0, "taken": 0, "raw": 0, "healed": 0, "enemy_attacks": 0, "pour": 0, "surge": 0, "free": 0, "interrupts": 0, "hidden_hits": 0}
+
+## 教學戰：由外部（序章切片）給定雙方與台詞
+func _setup_state() -> void:
+	encounter = setup.get("encounter", "tutorial")
+	units = []
+	for d in setup.allies:
+		units.append(_mk(d))
+	var ed: Dictionary = setup.enemy.duplicate()
+	ed["id"] = "boss"
+	ed["side"] = "enemy"
+	ed["row"] = "front"
+	units.append(_mk(ed))
+	items = setup.get("items", 0)
+	over = false
+	auto_fate = "spare"
+	stats = _blank_stats()
+	log_lines = []
+	current = null
+	chain = null
+	boss_step = 0
+	dist = 0
+	spar_count = 0
+	coach_said = {}
+	result = ""
+	for u in units:
+		u.ct = randf() * 10.0 + (20.0 if u.side == "ally" else 0.0)
+	layout(true)
+	pick_boss_intent(get_unit("boss"))
+
+## 教學台詞：每個時機只說一次；說話的人頭上冒對話框，並寫進紀錄
+func coach(key: String) -> void:
+	var lines: Dictionary = setup.get("coach", {})
+	if not lines.has(key) or coach_said.has(key):
+		return
+	coach_said[key] = true
+	var c: Array = lines[key]
+	var who = get_unit(c[0]) if c[0] != "" else null
+	if who == null:
+		for u in units:
+			if u.name == c[0]:
+				who = u
+	var pos := Vector2(W / 2.0, 300.0) if who == null else Vector2(who.px, who.py - 190.0 * scale_of(who) - 14.0)
+	if c[1] != "":
+		fx = fx.filter(func(f): return f.k != "say")
+		fx.append({"k": "say", "pos": pos, "text": c[1], "t0": gt, "life": 3.4})
+		add_log(("%s：「%s」" % [who.name, c[1]]) if who != null else c[1])
+	if c.size() > 2:
+		tut_hint = c[2]
+		if desc_label != null:
+			desc_label.text = "【教學】" + tut_hint
 
 func get_unit(id: String):
 	for u in units:
@@ -564,6 +648,8 @@ func layout(snap := false) -> void:
 			for i in range(m.size()):
 				var u: Fighter = m[i]
 				u.hx = ROWX[side][row] + (ys[i] - 490.0) * 0.8 * (-1.0 if side == "ally" else 1.0)
+				if not setup.is_empty():
+					u.hx += (-60.0 + dist * 120.0) if side == "enemy" else (60.0 - dist * 40.0)
 				u.hy = ys[i]
 				if snap:
 					u.px = u.hx
@@ -778,6 +864,9 @@ func _poly_line(L: CanvasItem, pts: PackedVector2Array, col: Color, w: float) ->
 # 繪圖：背景（只畫一次，Godot 會快取繪圖指令）
 # ============================================================
 func _draw_backdrop(L: Node2D) -> void:
+	if setup.get("scene", "") != "":
+		_draw_village(L, setup.scene)
+		return
 	var R := RandomNumberGenerator.new()
 	R.seed = 7
 	var stops := [[0.0, Color("#1d2236")], [0.45, Color("#4a3a4e")], [0.8, Color("#c06a45")], [1.0, Color("#e8a060")]]
@@ -870,6 +959,65 @@ func _draw_backdrop(L: Node2D) -> void:
 		_q(pts, Vector2(x - w * 0.9, y - h * 0.9), Vector2(x - w * 0.2, y - h), 8)
 		_q(pts, Vector2(x + w * 0.7, y - h * 0.95), Vector2(x + w, y), 8)
 		_grad_poly(L, pts, Color("#6d5c4c"), Color("#2a221b"), Vector2(x - w, y - h), Vector2(x + w, y))
+
+## 序章教學戰的場景：yard 鄭家院子；tree 鎮口老槐樹下
+func _draw_village(L: Node2D, kind: String) -> void:
+	var R := RandomNumberGenerator.new()
+	R.seed = 11
+	var season: String = setup.get("season", "spring")
+	var sky_top := Color("#8fb4cf") if season != "autumn" else Color("#c9a27a")
+	var sky_bot := Color("#e9e2c8") if season != "autumn" else Color("#f0d2a0")
+	_vgrad(L, Rect2(0, 0, W, HORIZON + 40), sky_top, sky_bot)
+	for i in range(8):
+		L.draw_colored_polygon(_ellipse(Vector2(R.randf() * W, 60 + R.randf() * 140), 120 + R.randf() * 160, 10 + R.randf() * 8), Color(1, 1, 1, 0.35))
+	var hill := PackedVector2Array()
+	var x := 0.0
+	while x <= W:
+		hill.append(Vector2(x, HORIZON - 20.0 - (sin(x * 0.006 + 1.3) * 0.5 + 0.5) * 50.0))
+		x += 16.0
+	hill.append(Vector2(W, HORIZON + 40))
+	hill.append(Vector2(0, HORIZON + 40))
+	L.draw_colored_polygon(hill, Color("#7d9a7a") if season == "spring" else (Color("#a08a5a") if season == "autumn" else Color("#6f8a64")))
+	var g0 := HORIZON + 20.0
+	_vgrad(L, Rect2(0, g0, W, H - g0), Color("#b89a72"), Color("#6d5843"))
+	# 房舍
+	var houses := [[90.0, 200.0], [300.0, 150.0], [980.0, 190.0], [1170.0, 140.0]] if kind == "tree" else [[60.0, 520.0]]
+	for hdef in houses:
+		var hx: float = hdef[0]
+		var hw: float = hdef[1]
+		var hy := g0 + 6.0
+		var hh := hw * (0.42 if kind == "tree" else 0.3)
+		L.draw_rect(Rect2(hx, hy - hh, hw, hh), Color("#d9ccb0"))
+		L.draw_rect(Rect2(hx, hy - hh, hw, 6), Color("#8a7a60"))
+		L.draw_colored_polygon(PackedVector2Array([Vector2(hx - 18, hy - hh), Vector2(hx + hw * 0.5, hy - hh - hw * 0.22), Vector2(hx + hw + 18, hy - hh)]), Color("#3f4548"))
+		L.draw_rect(Rect2(hx + hw * 0.42, hy - hh * 0.62, hw * 0.16, hh * 0.62), Color("#5a4632"))
+	if kind == "yard":
+		# 院牆與柴堆
+		L.draw_rect(Rect2(0, g0 - 70, W, 70), Color("#cdbf9f"))
+		L.draw_rect(Rect2(0, g0 - 78, W, 10), Color("#4a4f52"))
+		for i in range(14):
+			L.draw_rect(Rect2(i * 92.0, g0 - 70, 2, 70), Color(0, 0, 0, 0.06))
+		for i in range(18):
+			L.draw_rect(Rect2(1060 + (i % 6) * 26.0, g0 + 60 - (i / 6) * 14.0, 24, 12), Color("#7a5a3a"))
+		L.draw_colored_polygon(_ellipse(Vector2(640, g0 + 190), 230, 60, 40), Color(0.35, 0.27, 0.18, 0.25))
+		L.draw_arc(Vector2(640, g0 + 190), 230, 0, TAU, 60, Color(0.25, 0.2, 0.14, 0.0), 1.0)
+		var ring := _ellipse(Vector2(640, g0 + 190), 230, 60, 48)
+		ring.append(ring[0])
+		L.draw_polyline(ring, Color(0.3, 0.22, 0.14, 0.5), 2.0, true)
+	else:
+		# 老槐樹
+		var tx := 640.0
+		var ty := g0 + 10.0
+		_grad_poly(L, PackedVector2Array([Vector2(tx - 34, ty), Vector2(tx - 20, ty - 150), Vector2(tx + 16, ty - 150), Vector2(tx + 40, ty)]), Color("#5a4632"), Color("#3a2c1e"), Vector2(tx - 30, 0), Vector2(tx + 30, 0))
+		var leaf := Color("#5f8a4c") if season == "spring" else (Color("#c08a3a") if season == "autumn" else Color("#4f7a40"))
+		for i in range(26):
+			var a := R.randf() * TAU
+			var r := R.randf() * 150.0
+			L.draw_circle(Vector2(tx + cos(a) * r * 1.4, ty - 210 + sin(a) * r * 0.55), 40 + R.randf() * 26, Color(leaf, 0.85).darkened(R.randf() * 0.25))
+	for i in range(600):
+		var yy := g0 + pow(R.randf(), 0.7) * (H - g0)
+		var xx := R.randf() * W
+		L.draw_line(Vector2(xx, yy), Vector2(xx + (R.randf() - 0.5) * 4, yy - 3 - R.randf() * 6), Color(0.35, 0.3, 0.2, 0.25), 1.0)
 
 func _draw_bridge(L: Node2D) -> void:
 	# 遠處斷橋：兩座橋墩、半截橋面、垂下的斷索
@@ -1087,6 +1235,15 @@ func _draw_fighter(L: Node2D, u: Fighter) -> void:
 			_grad_poly(L, mk, _a(Color("#c8ccd0")), _a(Color("#5d636a")), hc + Vector2(-2, -7), hc + Vector2(11, 8))
 			L.draw_rect(Rect2(hc.x + 4, hc.y - 2, 5, 1.6), _a(Color("#101214")))
 			L.draw_line(hc + Vector2(2, -6), hc + Vector2(6, 9), _a(Color(0.1, 0.1, 0.1, 0.6)), 1.0)
+		"twin":
+			L.draw_colored_polygon(_arc_poly(hc + Vector2(-1, -3), 10.5, PI * 1.05, PI * 1.95), dark)
+			L.draw_circle(hc + Vector2(-8, -10), 4.5, dark)
+			L.draw_circle(hc + Vector2(4, -12), 4.5, dark)
+		"messy":
+			L.draw_colored_polygon(_arc_poly(hc + Vector2(-1, -3), 11.5, PI * 0.95, PI * 2.0), dark)
+			for j in range(5):
+				var a := PI * (1.1 + j * 0.2)
+				L.draw_line(hc + Vector2(cos(a), sin(a)) * 9.0, hc + Vector2(cos(a), sin(a)) * 15.0, dark, 3.0)
 		"hat":
 			L.draw_colored_polygon(_arc_poly(hc + Vector2(-1, -2), 10.5, PI, TAU), dark)
 			var hp2 := PackedVector2Array([hc + Vector2(-27, -6), hc + Vector2(0, -22), hc + Vector2(27, -6)])
@@ -1138,6 +1295,10 @@ func _draw_weapon(L: Node2D, kind: String) -> void:
 				var tip := Vector2(sin(r), -cos(r)) * 12.0
 				var side := Vector2(cos(r), sin(r)) * 1.5
 				L.draw_colored_polygon(PackedVector2Array([-side, tip, side]), s1)
+		"pole":
+			L.draw_line(Vector2(0, 30), Vector2(0, -110), _a(Color("#b8a35a")), 3.0, true)
+			for j in range(4):
+				L.draw_line(Vector2(-2, -j * 32.0), Vector2(2, -j * 32.0), _a(Color("#7a6a3a")), 2.0)
 		"bow":
 			var pts := PackedVector2Array()
 			for i in range(17):
@@ -1191,6 +1352,10 @@ func intent_info(e: Fighter) -> Dictionary:
 	if it.is_empty():
 		return {}
 	var tn: String = it.target.name if it.get("target") != null else ""
+	if TUT_MOVES.has(it.type):
+		var m: Dictionary = TUT_MOVES[it.type]
+		var txt: String = m.name + ((" → " + tn) if tn != "" and m.has("pow") else "")
+		return {"icon": m.icon, "text": txt, "col": m.col, "danger": m.get("danger", false)}
 	match it.type:
 		"strike": return {"icon": "劈", "text": "劈砍 → " + tn, "col": Color("#e8dcc4")}
 		"charge": return {"icon": "蓄", "text": "準備蓄力", "col": Color("#ff9a6a")}
@@ -1212,6 +1377,11 @@ func incoming_attack(u: Fighter) -> Dictionary:
 	if b.intent_hidden and not b.revealed:
 		return {}
 	var it: Dictionary = b.intent
+	if TUT_MOVES.has(it.type):
+		var m: Dictionary = TUT_MOVES[it.type]
+		if m.has("pow") and it.get("target") == u:
+			return {"kind": m.kind, "heavy": m.get("heavy", false), "aoe": false, "hidden": false}
+		return {}
 	match it.type:
 		"strike":
 			if it.get("target") == u:
@@ -1427,6 +1597,16 @@ func _draw_over(L: Node2D) -> void:
 			L.draw_set_transform(pos, 0.0, Vector2(sc, sc))
 			_text(L, Vector2.ZERO, f.text, f.size, Color(f.col, al), HORIZONTAL_ALIGNMENT_CENTER, 5)
 			L.draw_set_transform_matrix(Transform2D.IDENTITY)
+		elif f.k == "say":
+			var al2 := (1.0 - k) / 0.15 if k > 0.85 else 1.0
+			var tw := font.get_string_size(f.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17).x
+			var r := Rect2(f.pos.x - tw / 2.0 - 12, f.pos.y - 30, tw + 24, 34)
+			r.position.x = clampf(r.position.x, 8, W - r.size.x - 8)
+			bubble_style.bg_color = Color(0.98, 0.95, 0.88, 0.94 * al2)
+			bubble_style.draw(L.get_canvas_item(), r)
+			bubble_style.bg_color = Color(0.063, 0.051, 0.043, 0.86)
+			L.draw_colored_polygon(PackedVector2Array([Vector2(f.pos.x - 6, r.end.y - 1), Vector2(f.pos.x + 6, r.end.y - 1), Vector2(f.pos.x, r.end.y + 9)]), Color(0.98, 0.95, 0.88, 0.94 * al2))
+			_text(L, Vector2(r.get_center().x, r.get_center().y), f.text, 17, Color(0.15, 0.1, 0.07, al2))
 		elif f.k == "banner":
 			var a := k / 0.15 if k < 0.15 else ((1.0 - k) / 0.25 if k > 0.75 else 1.0)
 			var y := 220.0
@@ -1462,7 +1642,7 @@ func _draw_party() -> void:
 		L.draw_rect(Rect2(x + 11, y + 30, 174, 8), Color(0.16, 0.09, 0.08, dim))
 		_vgrad(L, Rect2(x + 11, y + 30, 174 * float(u.hp) / u.maxhp, 8), Color(0.88, 0.35, 0.28, dim), Color(0.64, 0.2, 0.16, dim))
 		_text(L, Vector2(x + 11, y + 47), "氣血 %d/%d" % [u.hp, u.maxhp], 11, Color(0.72, 0.67, 0.58, dim), HORIZONTAL_ALIGNMENT_LEFT)
-		_text(L, Vector2(x + 110, y + 47), "內力 %d/%d" % [u.mp, u.maxmp], 11, Color(0.72, 0.67, 0.58, dim), HORIZONTAL_ALIGNMENT_LEFT)
+		_text(L, Vector2(x + 110, y + 47), ("內力 %d/%d" % [u.mp, u.maxmp]) if u.maxmp > 0 else "（無內力）", 11, Color(0.72, 0.67, 0.58, dim), HORIZONTAL_ALIGNMENT_LEFT)
 		L.draw_rect(Rect2(x + 11, y + 57, 174, 5), Color(0.08, 0.13, 0.18, dim))
 		L.draw_rect(Rect2(x + 11, y + 57, 174 * float(u.mp) / max(1, u.maxmp), 5), Color(0.33, 0.6, 0.83, dim))
 		_text(L, Vector2(x + 11, y + 76), "氣勢", 11, muted, HORIZONTAL_ALIGNMENT_LEFT)
@@ -1507,6 +1687,9 @@ func valid_targets(actor: Fighter, sk: Dictionary) -> Array:
 func pick_boss_intent(b: Fighter) -> void:
 	if b == null or not b.alive:
 		return
+	if not setup.is_empty():
+		_tut_intent(b)
+		return
 	var cyc: Array = IRON_CYCLE if encounter == "iron" else BOSS_CYCLE
 	var type: String = cyc[boss_step % cyc.size()]
 	boss_step += 1
@@ -1539,7 +1722,89 @@ func pick_boss_intent(b: Fighter) -> void:
 	var hide_chance := 0.75 if b.phase2 else (0.45 if encounter == "iron" else 0.55)
 	b.intent_hidden = type in ["charge", "dive", "stance", "combo", "knife", "aim"] and randf() < hide_chance
 
+func _tut_intent(b: Fighter) -> void:
+	var cyc: Array = setup.cycle
+	var type: String = cyc[boss_step % cyc.size()]
+	boss_step += 1
+	var m: Dictionary = TUT_MOVES[type]
+	b.intent = {"type": type, "target": allies()[0] if m.has("pow") and not allies().is_empty() else null}
+	b.intent_hidden = m.get("hidden", false)
+	var shouts: Dictionary = setup.get("shout", {})
+	if shouts.has(type) and not b.intent_hidden:
+		var opts: Array = shouts[type]
+		fx = fx.filter(func(f): return f.k != "say")
+		fx.append({"k": "say", "pos": Vector2(b.px, b.py - 190.0 * scale_of(b) - 14.0), "text": opts[randi() % opts.size()], "t0": gt, "life": 2.2})
+	if b.intent_hidden:
+		coach("hidden")
+
+## 教學戰敵人出手；回傳 true 表示意圖已由招式本身決定（蓄力），不重抽
+func tut_act(b: Fighter, it: Dictionary, hidden: bool) -> bool:
+	var m: Dictionary = TUT_MOVES[it.type]
+	var t = allies()[0] if not allies().is_empty() else null
+	if t == null:
+		return false
+	if m.has("move"):
+		dist = int(m.move)
+		if m.has("weapon") or it.type == "pole_grab":
+			b.look["weapon"] = "pole"
+		layout()
+		add_log(m.line % b.name)
+		fx_text(hit_pt(b) + Vector2(0, -80), m.name, m.col, 20)
+		await wait(500)
+		coach("far")
+		return false
+	if m.has("charge"):
+		b.charging = true
+		add_log(m.line % b.name)
+		fx_ring(Vector2(b.px, b.py), Color(1, 0.24, 0.16), 90, 0.8)
+		b.intent = {"type": m.charge, "target": t}
+		b.intent_hidden = false
+		await wait(700)
+		return true
+	var rng: int = int(m.get("range", 0))
+	if setup.get("duel", false) and rng == 0 and dist > 0:
+		dist = 0
+		layout()
+		add_log("%s衝了上來。" % b.name)
+		await wait(300)
+	if TUT_MOVES[it.type].has("exhaust"):
+		b.charging = false
+	if m.kind == "ranged":
+		set_anim(b, "throw", 400)
+		await wait(150)
+		fx_proj(hit_pt(b), hit_pt(t), m.col, 0.22)
+		await wait(200)
+	else:
+		set_anim(b, "lunge", 520 if m.get("heavy", false) else 440, {"tx": t.px + 58.0 * scale_of(t), "ty": t.py})
+		await wait(220)
+	add_log(m.line % [b.name, t.name] if m.line.count("%s") == 2 else m.line % b.name)
+	var pw: float = m.pow
+	if setup.get("duel", false) and rng >= 0 and dist != rng:
+		pw *= 0.6
+	var mo_before: int = t.mo
+	var hit = hit_ally(b, t, pw, {"kind": m.kind, "heavy": m.get("heavy", false), "aoe": false, "hidden": hidden})
+	if hidden:
+		stats.hidden_hits += 1
+		coach("hidden_hit")
+	elif mo_before < 1 and hit == t:
+		coach("no_mo_hit")
+	if m.get("drain", 0) > 0 and t.alive and t.mo > 0:
+		t.mo -= int(m.drain)
+		_clamp_mo(t)
+		fx_text(hit_pt(t) + Vector2(0, -90), "迷眼・氣勢 -1", Color("#c9a76a"), 18)
+	await wait(420)
+	if m.get("exhaust", false) and b.alive and b.broken <= 0:
+		_break(b)
+		fx_text(hit_pt(b) + Vector2(0, -110), "力竭・破綻", Color("#ff6a50"), 24, 1.4)
+		add_log("%s撲完收不住，趴在地上爬不起來。" % b.name)
+		coach("exhaust")
+	if setup.has("spar_attacks"):
+		spar_count += 1
+	return false
+
 func all_broken() -> bool:
+	if setup.get("no_window", false):
+		return false
 	return not enemies().is_empty() and enemies().all(func(e): return e.broken > 0)
 
 ## 依投入的氣勢取招式型態；沒有特殊型態回傳空字典
@@ -1564,6 +1829,7 @@ func hit_enemy(a: Fighter, sk: Dictionary, t: Fighter, ch, scale := 1.0) -> Dict
 	var el: String = sk.get("el", "none")
 	var heavy: bool = float(sk.get("pow", 1.0)) >= 1.6
 	var mult := scale * a.next_mult
+	var off_range: bool = setup.get("duel", false) and a.side == "ally" and dist != int(sk.get("range", 0))
 	mult *= 1.0 + passive(a, el + "_pct")
 	var stag := 12.0 + float(sk.get("stagger", 0.0))
 	var parry := false
@@ -1590,6 +1856,8 @@ func hit_enemy(a: Fighter, sk: Dictionary, t: Fighter, ch, scale := 1.0) -> Dict
 		t.intent = {"type": "reel"}
 		t.intent_hidden = false
 		notes.append(["打斷！", Color("#ffb347")])
+		stats.interrupts += 1
+		coach("interrupt")
 		add_log("%s截住了%s的刀勢，蓄力散了。" % [a.name, t.name])
 	if t.stance:
 		if sk.get("guard_break", false):
@@ -1603,6 +1871,9 @@ func hit_enemy(a: Fighter, sk: Dictionary, t: Fighter, ch, scale := 1.0) -> Dict
 			mult *= 0.3
 			r.counter = true
 			notes.append(["被架住", Color("#9fd8b0")])
+	if off_range:
+		mult *= 0.5
+		notes.append(["身位不利", Color("#a89b85")])
 	var def_mul := 1.0
 	if t.broken > 0:
 		mult *= 1.3 + 0.2 * t.break_stacks
@@ -1655,6 +1926,7 @@ func hit_enemy(a: Fighter, sk: Dictionary, t: Fighter, ch, scale := 1.0) -> Dict
 			fx_text(hp + Vector2(0, -120), "破綻！", Color("#ff6a50"), 30, 1.3)
 			add_log("%s露出破綻。" % t.name)
 			hit_stop(120)
+			coach("broke")
 	if heavy:
 		hit_stop(90)
 	if ch != null:
@@ -1695,6 +1967,7 @@ func hit_ally(e: Fighter, t: Fighter, pw: float, atk: Dictionary) -> Fighter:
 			"block":
 				mult *= 0.4
 		fx_text(hp + Vector2(0, -60), PARRY[method].name + "！", Color("#9fd8b0"), 22, 1.2)
+		coach("parry")
 		if protector == null:
 			add_log("%s%s，接下%s這一招。" % [target.name, PARRY[method].name, e.name])
 	mult *= 1.0 - passive(target, "dr")
@@ -1784,11 +2057,17 @@ func start_battle() -> void:
 func battle_loop() -> void:
 	render_all()
 	await wait(400)
-	if encounter == "iron":
+	if not setup.is_empty():
+		fx_banner(setup.get("title", "過招"), Color("#f0d79a"), setup.get("subtitle", ""))
+		await wait(1200)
+		coach("start")
+		await wait(600)
+	elif encounter == "iron":
 		fx_banner("斷橋", Color("#f0d79a"), "鐵面刀客橫刀攔路")
+		await wait(1300)
 	else:
 		fx_banner("黑風坡", Color("#f0d79a"), "偷襲得手，我方先手")
-	await wait(1300)
+		await wait(1300)
 	while not over:
 		var u := advance_timeline()
 		current = u
@@ -1805,6 +2084,21 @@ func battle_loop() -> void:
 func check_end() -> bool:
 	if over:
 		return true
+	if not setup.is_empty():
+		var res := ""
+		if allies().is_empty():
+			res = "lose"
+		elif enemies().is_empty():
+			res = "win"
+		elif setup.has("spar_attacks") and spar_count >= int(setup.spar_attacks):
+			res = "draw"
+		elif setup.has("max_turns") and stats.hero_actions >= int(setup.max_turns):
+			res = "draw"
+		if res != "":
+			over = true
+			_finish(res)
+			return true
+		return false
 	if allies().is_empty():
 		over = true
 		show_end("敗", "你們被一個一個按倒在地，綁回了寨裡。\n正式遊戲裡戰敗會轉進劇情（重傷、被俘、被救或奇遇），不會逼玩家讀檔。")
@@ -1814,6 +2108,17 @@ func check_end() -> bool:
 		show_end(("斷橋・勝" if encounter == "iron" else "黑風坡・勝"), ("鐵面刀客倒在橋頭，斷刀落進了河裡。" if encounter == "iron" else "盡數擊倒。"))
 		return true
 	return false
+
+func _finish(res: String) -> void:
+	result = res
+	waiting_for = "end"
+	_clear_menu(4)
+	_set_menu_head("過招結束", "")
+	var ends: Dictionary = setup.get("end", {})
+	fx_banner(ends.get(res, {"win": "勝", "lose": "敗", "draw": "不分勝負"}[res]), Color("#f0d79a"))
+	coach(res)
+	await wait(2200)
+	battle_finished.emit(res)
 
 func ally_turn(u: Fighter) -> void:
 	u.shield = 0
@@ -1850,6 +2155,7 @@ func ally_turn(u: Fighter) -> void:
 		ch.len += 1
 		stats.chain_max = maxi(stats.chain_max, ch.len)
 		fx_banner("乘勢", Color("#ffc46a"), "氣勢增傷 +%d%%　選擇接招的人" % (ch.len * 15))
+		coach("chain")
 		add_log("乘勢！氣勢增傷 +%d%%。" % (ch.len * 15))
 		render_all()
 		var nx := await choose_chain(ch, actor)
@@ -2017,6 +2323,14 @@ func execute(actor: Fighter, c: Dictionary, ch: Dictionary) -> bool:
 			fx_text(hit_pt(t) + Vector2(0, -30), "+%d" % heal, Color("#8ff0a0"), 24)
 			add_log("%s給%s服下一顆金創丸。" % [actor.name, t.name])
 			await wait(600)
+		"move":
+			dist = clampi(dist + int(c.d), 0, 2)
+			set_anim(actor, "dodge" if c.d > 0 else "lunge", 360, {"tx": actor.px + 40.0, "ty": actor.py})
+			layout()
+			add_log("%s%s。" % [actor.name, "退開一步" if c.d > 0 else "搶上一步"])
+			if dist == 0:
+				coach("close")
+			await wait(450)
 		"swap":
 			var t: Fighter = c.target
 			var r := actor.row
@@ -2154,6 +2468,12 @@ func boss_act(b: Fighter) -> void:
 	var it: Dictionary = b.intent if not b.intent.is_empty() else {"type": "strike", "target": null}
 	var hidden: bool = b.intent_hidden and not b.revealed
 	b.intent_hidden = false
+	if TUT_MOVES.has(it.type):
+		var keep: bool = await tut_act(b, it, hidden)
+		if not keep:
+			pick_boss_intent(b)
+		layout()
+		return
 	match it.type:
 		"reel":
 			add_log("%s踉蹌退了兩步，喘著粗氣。" % b.name)
@@ -2294,6 +2614,21 @@ func get_choice(actor: Fighter, ch: Dictionary) -> Dictionary:
 	waiting_for = "action"
 	pending_actor = actor
 	pour_on = false
+	if not setup.is_empty():
+		var b = get_unit("boss")
+		coach("menu")
+		if b != null and b.alive:
+			var inc := incoming_attack(actor)
+			if b.charging:
+				coach("charging")
+			if not inc.is_empty() and actor.mo < 1:
+				coach("no_mo")
+			elif not inc.is_empty():
+				coach("can_parry")
+			if b.broken > 0:
+				coach("broken")
+		if dist == 2:
+			coach("far_menu")
 	_show_action_menu(actor, ch)
 	var c: Dictionary = await choice_made
 	waiting_for = ""
@@ -2319,7 +2654,7 @@ func _show_action_menu(actor: Fighter, ch: Dictionary) -> void:
 	var in_chain: bool = ch.len > 0
 	_clear_menu(4)
 	var free := all_broken()
-	var head_sub: String = ("氣勢增傷 +%d%%" % (ch.len * 15)) if in_chain else (("前排" if actor.row == "front" else "後排") + "　金創丸 ×%d" % items)
+	var head_sub: String = ("氣勢增傷 +%d%%" % (ch.len * 15)) if in_chain else (("前排" if actor.row == "front" else "後排") + ("　金創丸 ×%d" % items if setup.is_empty() or items > 0 else ""))
 	if free:
 		head_sub = "全場破綻：出招不耗氣勢　" + head_sub
 	_set_menu_head(actor.name + ("・乘勢接招" if in_chain else " 的行動"), head_sub)
@@ -2346,11 +2681,16 @@ func _show_action_menu(actor: Fighter, ch: Dictionary) -> void:
 			"把身上的氣勢全部灌進下一招，每點傷害 +%d%%。地品以上的武學投入夠多，招式會變形。用完氣勢就無法招架。" % roundi(POUR_STEP * 100), pouring)
 		if not in_chain:
 			_menu_button("全隊圍攻", "三人齊上", "", true, func(): submit({"kind": "siege"}), "全場敵人都在破綻中：三人一齊出手，每人打每個敵人一下。", true)
-	if not in_chain:
+	if setup.get("duel", false):
+		_menu_button("上步", "身位：" + ["貼身", "中距", "遠距"][dist], "", dist > 0, func(): submit({"kind": "move", "d": -1}), "往前搶一步。拳要貼身才有全力。")
+		_menu_button("退步", "", "", dist < 2, func(): submit({"kind": "move", "d": 1}), "往後退一步。")
+	if not in_chain and setup.is_empty() or (not in_chain and not _triggerable_arts(actor).is_empty()):
 		_menu_button("運功", "挑一部心法發動", "", not _triggerable_arts(actor).is_empty(), _show_focus_menu.bind(actor, ch), "從學過的心法挑一部，發動它的特殊效果。常駐效果不必運功，一直都在。")
+	if not in_chain and (setup.is_empty() or items > 0):
 		_menu_button("用藥", "金創丸 ×%d" % items, "", items > 0,
 			func(): _pick_target(actor, allies(), func(t): submit({"kind": "item", "target": t}), "選擇服藥的人", "", _show_action_menu.bind(actor, ch)),
 			"回復一名隊友四成氣血與少許內力。")
+	if not in_chain and allies().size() > 1:
 		var others: Array = allies().filter(func(a): return a.row != actor.row)
 		_menu_button("換位", "前後排互換", "", not others.is_empty(),
 			func(): _pick_target(actor, others, func(t): submit({"kind": "swap", "target": t}), "選擇換位的對象", "", _show_action_menu.bind(actor, ch)),
@@ -2358,6 +2698,8 @@ func _show_action_menu(actor: Fighter, ch: Dictionary) -> void:
 	desc_label.text = "這是額外的一手：打出新的破綻或擊倒敵人，可以繼續乘勢。" if in_chain else "招架是自動的：看得見的招、身上留著氣勢、自己的武學接得住，就會接。"
 	if free:
 		desc_label.text = "全場破綻！出招不耗氣勢；開「傾勢」把氣勢全部灌進這一招。"
+	if tut_hint != "":
+		desc_label.text = "【教學】" + tut_hint
 
 func _toggle_pour(actor: Fighter, ch: Dictionary) -> void:
 	pour_on = not pour_on

@@ -1,0 +1,21 @@
+# 示範：柴房第四夜
+
+~ start
+
+if flag_hid_stranger:
+	narrator: 第四天夜裡，那人燒得厲害，一把抓住{{player_given}}的手腕不放。
+	npc_wounded: 打鐵的……你找了沒有？
+	if flag_told_han:
+		narrator: {{player_given}}說找了。打鐵的說不認得。
+		npc_wounded: ……不認得。也好。也好。
+	else:
+		- 「明天就去。」
+			npc_wounded: 明天……
+		- 「你到底是誰？」
+			npc_wounded: 替人殺過人的人。
+	npc_wounded: 柴堆……最底下。油布包。給韓……沙河堡……不是馬賊……
+	set mem_stranger_told_cache = true
+else:
+	narrator: 父親每天夜裡端一碗粥去柴房，回來一句話也不說。
+	narrator: 第四天，父親說，那人睡著了嘴裡也一直念著「沙河」兩個字。
+=> END

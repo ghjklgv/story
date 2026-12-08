@@ -1,0 +1,40 @@
+# 示範：柴房第八天
+
+~ start
+
+if flag_called_constable:
+	narrator: 雪化了又下。柴房裡的柴捆重新碼好，好像什麼事也沒發生過。
+	=> END
+narrator: 第八天早上，柴房裡沒有動靜了。
+if flag_hid_stranger:
+	narrator: 他靠著柴堆坐著，眼睛半睜，手裡還攥著那塊沒吃完的餅。
+else:
+	narrator: 父親天沒亮就進了柴房，出來時叫{{player_given}}別過去。
+zheng-shouzhuo: [expr=憂心]為父找人把他埋到後山去。這件事，到此為止。
+if mem_stranger_told_cache:
+	- 等爹走了，去翻柴堆最底下。
+		=> found
+	- 照爹說的，不去碰。
+		set trait_order -= 3
+		=> END
+else:
+	- 幫爹收拾柴房。
+		narrator: 搬到最底下一捆柴時，手碰到一個硬東西。
+		=> found
+	- 不去柴房。
+		=> END
+=> END
+
+~ found
+
+narrator: 一個油布包，裹了好幾層，壓在柴堆最底下。旁邊還有一塊銅牌，鑄著一隻狼頭。
+narrator: 油布包裡是半張紙。上頭的字{{player_given}}認不全，只看見最後蓋著一方紅印。
+set flag_found_oilcloth = true
+do Game.record("note_oilcloth")
+- 藏到自己的枕頭底下。
+	set trait_guile += 3
+- 拿去給爹看。
+	zheng-shouzhuo: [expr=憂心]……這不是咱們家該碰的東西。
+	zheng-shouzhuo: 先收著。誰也別說。
+	set aff_zheng_shouzhuo += 2
+=> END

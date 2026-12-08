@@ -1,0 +1,46 @@
+# 示範：石頭第二次（bt_shitou_02，教拆招、動搖、破綻）
+
+~ start
+
+narrator: 六月，熱得知了都懶得叫。{{player_given}}挑水回來，石頭蹲在井邊等著。
+shi-tou: [expr=挑釁]鄭家的。
+if flag_shitou_01_fought:
+	shi-tou: 上回不算。這回我有新招。
+else:
+	shi-tou: 上回讓你躲了。這回看你往哪躲。
+- 把扁擔放下。
+	do Game.start_battle("bt_shitou_02")
+	if Game.battle_result() == "win":
+		=> win
+	else:
+		=> lose
+- 挑著水繞過去。
+	=> refuse
+
+~ win
+
+shi-tou: [expr=哭]你、你偷看我練功！
+narrator: 石頭爬起來拍了拍土，這回沒說「下回」，只狠狠瞪了一眼。
+set res_shi_tou += 5
+set stat_minjie += 2
+set trait_temper += 3
+=> after
+
+~ lose
+
+narrator: 那一撲結結實實，{{player_given}}連人帶桶倒在井邊，水潑了一地。
+shi-tou: [expr=齜牙]看見沒？練了三天！
+set aff_shi_tou += 3
+set stat_yizhi += 2
+=> after
+
+~ refuse
+
+narrator: 石頭沒追，只在後頭扯著嗓子喊：「躲得了初一，躲不了十五！」
+set res_shi_tou -= 3
+=> after
+
+~ after
+
+set flag_shitou_02_done = true
+=> END

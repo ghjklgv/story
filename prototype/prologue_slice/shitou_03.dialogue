@@ -1,0 +1,68 @@
+# 示範：石頭第三次（bt_shitou_03，教虛招與決鬥身位）
+
+~ start
+
+narrator: 八月，曬穀場上鋪滿了稻子。石頭從草垛後頭繞出來，兩隻手背在身後。
+shi-tou: [expr=挑釁]鄭家的，這回換個地方。地方大，看你往哪跑。
+zheng-he: [expr=擔心]{{p_sibling}}，石頭手裡藏著東西！
+- 「藏什麼都一樣。」
+	set trait_temper += 2
+	=> fight
+- 「手拿出來再打。」
+	shi-tou: 憑什麼聽你的？
+	=> fight
+- 拉著阿禾走開。
+	=> refuse
+
+~ fight
+
+do Game.start_battle("bt_shitou_03")
+if Game.battle_result() == "win":
+	=> win
+elif Game.battle_result() == "lose":
+	=> lose
+else:
+	=> draw
+
+~ win
+
+narrator: 竹竿斷成兩截，石頭坐在稻子堆裡，滿頭滿臉都是穀殼。
+shi-tou: [expr=哭]撒土也不行，竹竿也不行……
+shi-tou: 明年。明年一定贏你。
+set res_shi_tou += 8
+set stat_minjie += 2
+=> after
+
+~ lose
+
+narrator: 竹竿頭點在{{player_given}}胸口，石頭笑得直不起腰。
+shi-tou: [expr=齜牙]服了吧？服了就叫一聲好聽的！
+- 「不服。」
+	set trait_temper += 2
+	shi-tou: 不服就再來！
+- 不吭聲，拍拍土走人。
+	set trait_temper -= 2
+set aff_shi_tou += 3
+set stat_yizhi += 2
+=> after
+
+~ draw
+
+narrator: 打到後來，兩個人都沒了力氣，並排躺在稻子上喘氣。
+shi-tou: ……你家的棗子，今年熟了沒？
+narrator: 天上的雲走得很慢。阿禾跑回家拿了兩個餅來。
+set aff_shi_tou += 6
+set res_shi_tou += 4
+set trait_heart -= 3
+=> after
+
+~ refuse
+
+narrator: 石頭沒追上來。那根竹竿在場邊立了一下午。
+set res_shi_tou -= 3
+=> after
+
+~ after
+
+set flag_shitou_03_done = true
+=> END
