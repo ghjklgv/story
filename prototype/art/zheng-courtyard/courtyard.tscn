@@ -1,0 +1,2237 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://art/zheng-courtyard/a-he-idle.png" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="R0"]
+albedo_color = Color(0.30212549635885283,0.18698850875884424,0.09868919754109445,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R1"]
+material = SubResource("R0")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R2"]
+albedo_color = Color(0.5479935021969718,0.3837746464879752,0.19751643144034023,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R3"]
+material = SubResource("R2")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R4"]
+albedo_color = Color(0.39929329990267437,0.33445780792388924,0.23489525921588023,1)
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="R5"]
+material = SubResource("R4")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1
+radial_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="R6"]
+albedo_color = Color(0.42590528570714575,0.348864834082879,0.24680041960155044,1)
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="R7"]
+material = SubResource("R6")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1
+radial_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="R8"]
+albedo_color = Color(0.5113978188848795,0.42050792616758714,0.29321614913237454,1)
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="R9"]
+material = SubResource("R8")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1
+radial_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="R10"]
+albedo_color = Color(0.6320426176206414,0.4819522370506978,0.2715774154383751,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R11"]
+material = SubResource("R10")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R12"]
+albedo_color = Color(0.09387586652557776,0.04455262731642138,0.025371276904734584,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R13"]
+material = SubResource("R12")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R14"]
+albedo_color = Color(0.13609854973720245,0.06003160713631323,0.03287591694838383,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R15"]
+material = SubResource("R14")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R16"]
+albedo_color = Color(0.05637409755197975,0.0370285141619602,0.023103556157921437,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R17"]
+material = SubResource("R16")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R18"]
+albedo_color = Color(0.17677432164090326,0.08464151072542946,0.04777575355617064,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R19"]
+material = SubResource("R18")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R20"]
+albedo_color = Color(0.1904628788224093,0.09151835299891949,0.04777575355617064,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R21"]
+material = SubResource("R20")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R22"]
+albedo_color = Color(0.24279635325400195,0.11926401300504741,0.06190747560545576,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R23"]
+material = SubResource("R22")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R24"]
+albedo_color = Color(0.0370285141619602,0.03287591694838383,0.028991186547107816,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R25"]
+material = SubResource("R24")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R26"]
+albedo_color = Color(0.06772458968542432,0.04777575355617064,0.03155139140022645,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R27"]
+material = SubResource("R26")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R28"]
+albedo_color = Color(0.4423229488192018,0.2631747163984916,0.11657577617857154,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R29"]
+material = SubResource("R28")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R30"]
+albedo_color = Color(0.07805658995810189,0.1061560678127439,0.10363409665513738,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R31"]
+material = SubResource("R30")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R32"]
+albedo_color = Color(0.08690125178766034,0.11392093340633272,0.11926401300504741,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R33"]
+material = SubResource("R32")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R34"]
+albedo_color = Color(0.11657577617857154,0.14198029068573553,0.1332085131842997,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R35"]
+material = SubResource("R34")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R36"]
+albedo_color = Color(0.09626612306333969,0.12752977781342206,0.11926401300504741,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R37"]
+material = SubResource("R36")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R38"]
+albedo_color = Color(0.06190747560545576,0.08241420588845923,0.08464151072542946,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R39"]
+material = SubResource("R38")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R40"]
+albedo_color = Color(0.3157627437363971,0.1332085131842997,0.04943345755590796,1)
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="R41"]
+material = SubResource("R40")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1
+radial_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="R42"]
+albedo_color = Color(0.1332085131842997,0.08021925873621505,0.03847274632019464,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R43"]
+material = SubResource("R42")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R44"]
+albedo_color = Color(0.28445206156002445,0.16364067148528988,0.08464151072542946,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R45"]
+material = SubResource("R44")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R46"]
+albedo_color = Color(0.3203815487918104,0.19397216704809314,0.10114516420959989,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R47"]
+material = SubResource("R46")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R48"]
+albedo_color = Color(0.11657577617857154,0.18014428915439032,0.051122050056493396,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R49"]
+material = SubResource("R48")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="StandardMaterial3D" id="R50"]
+albedo_color = Color(0.37361502464620194,0.38891025653905886,0.11657577617857154,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R51"]
+material = SubResource("R50")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="StandardMaterial3D" id="R52"]
+albedo_color = Color(0.23489525921588023,0.30212549635885283,0.07592611945626479,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R53"]
+material = SubResource("R52")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="StandardMaterial3D" id="R54"]
+albedo_color = Color(0.33445780792388924,0.20835965596076741,0.08690125178766034,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R55"]
+material = SubResource("R54")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R56"]
+albedo_color = Color(0.19397216704809314,0.12752977781342206,0.06003160713631323,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R57"]
+material = SubResource("R56")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R58"]
+albedo_color = Color(0.1332085131842997,0.08021925873621505,0.04145189161146246,1)
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="R59"]
+material = SubResource("R58")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1
+radial_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="R60"]
+albedo_color = Color(0.16364067148528988,0.1061560678127439,0.051122050056493396,1)
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="R61"]
+material = SubResource("R60")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1
+radial_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="R62"]
+albedo_color = Color(0.2976526404492112,0.3157627437363971,0.09868919754109445,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R63"]
+material = SubResource("R62")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="StandardMaterial3D" id="R64"]
+albedo_color = Color(0.2271365255051489,0.28445206156002445,0.10114516420959989,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R65"]
+material = SubResource("R64")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="StandardMaterial3D" id="R66"]
+albedo_color = Color(0.11657577617857154,0.1904628788224093,0.08241420588845923,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R67"]
+material = SubResource("R66")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="StandardMaterial3D" id="R68"]
+albedo_color = Color(0.14198029068573553,0.20471011883667684,0.08021925873621505,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R69"]
+material = SubResource("R68")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="StandardMaterial3D" id="R70"]
+albedo_color = Color(0.1701383732233124,0.09151835299891949,0.04455262731642138,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R71"]
+material = SubResource("R70")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R72"]
+albedo_color = Color(0.39408312608282897,0.23489525921588023,0.1061560678127439,1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="R73"]
+material = SubResource("R72")
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="R74"]
+albedo_color = Color(0.505432468828216,0.31118049905798434,0.11129941482466024,1)
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="R75"]
+material = SubResource("R74")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1
+radial_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="R76"]
+albedo_color = Color(0.173439036332135,0.24279635325400195,0.0697270844425988,1)
+roughness = 0.92
+
+[sub_resource type="SphereMesh" id="R77"]
+material = SubResource("R76")
+radius = 0.5
+height = 1
+radial_segments = 7
+rings = 3
+
+[sub_resource type="Environment" id="R78"]
+background_mode = 1
+background_color = Color(0.6661169687758508,0.5924380303208466,0.4368127538003594,1)
+ambient_light_source = 2
+ambient_light_color = Color(0.86,0.91,1,1)
+ambient_light_energy = 0.86
+
+[node name="ZhengCourtyard" type="Node3D"]
+
+
+[node name="Courtyard" type="Node3D" parent="."]
+
+
+[node name="Earth2" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(0.00000, -0.32000, 0.00000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(10.00000, 0.60000, 7.00000)
+mesh = SubResource("R1")
+
+[node name="PackedClay3" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(0.00000, -0.02000, 0.00000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(9.96000, 0.10000, 6.96000)
+mesh = SubResource("R3")
+
+[node name="SteppingStone4" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(1.65000, 0.06500, 2.90000)
+rotation_degrees = Vector3(0.00000, 10.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R5")
+
+[node name="SteppingStone5" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(1.33000, 0.06500, 2.41500)
+rotation_degrees = Vector3(0.00000, 23.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R7")
+
+[node name="SteppingStone6" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(1.01000, 0.06500, 1.93000)
+rotation_degrees = Vector3(0.00000, 27.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R9")
+
+[node name="SteppingStone7" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(0.69000, 0.06500, 1.44500)
+rotation_degrees = Vector3(0.00000, 9.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R7")
+
+[node name="SteppingStone8" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(0.37000, 0.06500, 0.96000)
+rotation_degrees = Vector3(0.00000, 8.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R9")
+
+[node name="SteppingStone9" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(0.05000, 0.06500, 0.47500)
+rotation_degrees = Vector3(0.00000, 1.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R5")
+
+[node name="SteppingStone10" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(-0.27000, 0.06500, -0.01000)
+rotation_degrees = Vector3(0.00000, 16.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R5")
+
+[node name="SteppingStone11" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(-0.59000, 0.06500, -0.49500)
+rotation_degrees = Vector3(0.00000, 20.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R9")
+
+[node name="SteppingStone12" type="MeshInstance3D" parent="Courtyard"]
+position = Vector3(-0.91000, 0.06500, -0.98000)
+rotation_degrees = Vector3(0.00000, 25.00000, 0.00000)
+scale = Vector3(0.92000, 0.10000, 0.52000)
+mesh = SubResource("R9")
+
+[node name="Woodshed" type="Node3D" parent="."]
+
+
+[node name="Plaster14" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.55000, 1.08000, -2.23000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(5.25000, 2.12000, 1.96000)
+mesh = SubResource("R11")
+
+[node name="Timber15" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.14000, 1.12000, -1.20000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.13000, 2.24000, 0.15000)
+mesh = SubResource("R13")
+
+[node name="Timber16" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.85000, 1.12000, -1.20000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.13000, 2.24000, 0.15000)
+mesh = SubResource("R13")
+
+[node name="Timber17" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.55000, 1.12000, -1.20000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.13000, 2.24000, 0.15000)
+mesh = SubResource("R13")
+
+[node name="Timber18" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.25000, 1.12000, -1.20000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.13000, 2.24000, 0.15000)
+mesh = SubResource("R13")
+
+[node name="Timber19" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(1.04000, 1.12000, -1.20000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.13000, 2.24000, 0.15000)
+mesh = SubResource("R13")
+
+[node name="Lintel20" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.55000, 2.04000, -1.18000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(5.34000, 0.14000, 0.14000)
+mesh = SubResource("R15")
+
+[node name="Door21" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.89000, 0.91000, -1.17000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.19000, 1.74000, 0.12000)
+mesh = SubResource("R17")
+
+[node name="DoorBoard22" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.40000, 0.92000, -1.09000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.68000, 0.05000)
+mesh = SubResource("R19")
+
+[node name="DoorBoard23" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.23000, 0.92000, -1.09000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.68000, 0.05000)
+mesh = SubResource("R19")
+
+[node name="DoorBoard24" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.06000, 0.92000, -1.09000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.68000, 0.05000)
+mesh = SubResource("R21")
+
+[node name="DoorBoard25" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.89000, 0.92000, -1.09000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.68000, 0.05000)
+mesh = SubResource("R23")
+
+[node name="DoorBoard26" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.72000, 0.92000, -1.09000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.68000, 0.05000)
+mesh = SubResource("R21")
+
+[node name="DoorBoard27" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.55000, 0.92000, -1.09000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.68000, 0.05000)
+mesh = SubResource("R19")
+
+[node name="DoorBoard28" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.38000, 0.92000, -1.09000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.68000, 0.05000)
+mesh = SubResource("R21")
+
+[node name="Latch29" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.54000, 0.98000, -1.03000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.38000, 0.06500, 0.07000)
+mesh = SubResource("R25")
+
+[node name="Window30" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.58000, 1.30000, -1.10000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.06000, 0.85000, 0.08000)
+mesh = SubResource("R27")
+
+[node name="Lattice31" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.05000, 1.30000, -1.02000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.04200, 0.84000, 0.05000)
+mesh = SubResource("R29")
+
+[node name="Lattice32" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.86500, 1.30000, -1.02000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.04200, 0.84000, 0.05000)
+mesh = SubResource("R29")
+
+[node name="Lattice33" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.68000, 1.30000, -1.02000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.04200, 0.84000, 0.05000)
+mesh = SubResource("R29")
+
+[node name="Lattice34" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.49500, 1.30000, -1.02000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.04200, 0.84000, 0.05000)
+mesh = SubResource("R29")
+
+[node name="Lattice35" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.31000, 1.30000, -1.02000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.04200, 0.84000, 0.05000)
+mesh = SubResource("R29")
+
+[node name="Lattice36" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.12500, 1.30000, -1.02000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.04200, 0.84000, 0.05000)
+mesh = SubResource("R29")
+
+[node name="Lattice37" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.58000, 1.10000, -1.01000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.05000, 0.04600, 0.05000)
+mesh = SubResource("R29")
+
+[node name="Lattice38" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.58000, 1.50000, -1.01000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.05000, 0.04600, 0.05000)
+mesh = SubResource("R29")
+
+[node name="PanTile39" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.46000, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile40" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.30700, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile41" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.15400, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile42" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.00100, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile43" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.84800, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile44" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.69500, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile45" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.54200, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile46" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.38900, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile47" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.23600, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile48" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.08300, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile49" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.93000, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile50" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.77700, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile51" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.62400, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile52" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.47100, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile53" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.31800, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile54" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.16500, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile55" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.01200, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile56" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.85900, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile57" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.70600, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile58" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.55300, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile59" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.40000, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile60" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.24700, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile61" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.09400, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile62" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.94100, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile63" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.78800, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile64" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.63500, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile65" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.48200, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile66" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.32900, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile67" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.17600, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile68" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.02300, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile69" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.13000, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile70" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.28300, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile71" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.43600, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile72" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.58900, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile73" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.74200, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile74" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.89500, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile75" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(1.04800, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile76" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(1.20100, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile77" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(1.35400, 2.46000, -2.93000)
+rotation_degrees = Vector3(-23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile78" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.46000, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile79" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.30700, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile80" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.15400, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile81" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-4.00100, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile82" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.84800, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile83" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.69500, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile84" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.54200, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile85" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.38900, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile86" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.23600, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile87" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.08300, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile88" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.93000, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile89" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.77700, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile90" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.62400, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile91" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.47100, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile92" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.31800, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile93" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.16500, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile94" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.01200, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile95" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.85900, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile96" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.70600, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile97" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.55300, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile98" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.40000, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile99" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.24700, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile100" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.09400, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile101" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.94100, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile102" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.78800, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R37")
+
+[node name="PanTile103" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.63500, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile104" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.48200, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile105" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.32900, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile106" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.17600, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile107" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-0.02300, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile108" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.13000, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile109" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.28300, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile110" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.43600, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R35")
+
+[node name="PanTile111" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.58900, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile112" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.74200, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile113" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(0.89500, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="PanTile114" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(1.04800, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile115" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(1.20100, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R33")
+
+[node name="PanTile116" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(1.35400, 2.46000, -1.51000)
+rotation_degrees = Vector3(23.00000, 0.00000, 0.00000)
+scale = Vector3(0.16100, 0.10500, 1.64000)
+mesh = SubResource("R31")
+
+[node name="Ridge117" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-1.55000, 2.81000, -2.22000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(6.10000, 0.18000, 0.20000)
+mesh = SubResource("R39")
+
+[node name="SplitWood118" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.65000, 0.16000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood119" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.43000, 0.16000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood120" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.21000, 0.16000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood121" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.99000, 0.16000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood122" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.65000, 0.35000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood123" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.43000, 0.35000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood124" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.21000, 0.35000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood125" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-2.99000, 0.35000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood126" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.65000, 0.54000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="SplitWood127" type="MeshInstance3D" parent="Woodshed"]
+position = Vector3(-3.43000, 0.54000, -0.92000)
+rotation_degrees = Vector3(84.00000, 0.00000, 0.00000)
+scale = Vector3(0.21000, 0.65000, 0.21000)
+mesh = SubResource("R41")
+
+[node name="HerbGarden" type="Node3D" parent="."]
+
+
+[node name="Soil129" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.35000, 0.09000, 1.73000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.46000, 0.12000, 1.53000)
+mesh = SubResource("R43")
+
+[node name="Border130" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-3.10000, 0.15000, 1.73000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.24000, 1.68000)
+mesh = SubResource("R45")
+
+[node name="Border131" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.35000, 0.15000, 0.93000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.55000, 0.24000, 0.09000)
+mesh = SubResource("R47")
+
+[node name="Border132" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.60000, 0.15000, 1.73000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.24000, 1.68000)
+mesh = SubResource("R45")
+
+[node name="Border133" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.35000, 0.15000, 2.53000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.55000, 0.24000, 0.09000)
+mesh = SubResource("R47")
+
+[node name="HerbLeaf134" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.75000, 0.32000, 1.33500)
+rotation_degrees = Vector3(36.00000, 0.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf135" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.68000, 0.32000, 1.26500)
+rotation_degrees = Vector3(36.00000, 90.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf136" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.75000, 0.32000, 1.19500)
+rotation_degrees = Vector3(36.00000, 180.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf137" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.82000, 0.32000, 1.26500)
+rotation_degrees = Vector3(36.00000, 270.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf138" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.29110, 0.32000, 1.30282)
+rotation_degrees = Vector3(36.00000, 57.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf139" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.31218, 0.32000, 1.20610)
+rotation_degrees = Vector3(36.00000, 147.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf140" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.40890, 0.32000, 1.22718)
+rotation_degrees = Vector3(36.00000, 237.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf141" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.38782, 0.32000, 1.32390)
+rotation_degrees = Vector3(36.00000, 327.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf142" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.88635, 0.32000, 1.23587)
+rotation_degrees = Vector3(36.00000, 114.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf143" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.97913, 0.32000, 1.20135)
+rotation_degrees = Vector3(36.00000, 204.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf144" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.01365, 0.32000, 1.29413)
+rotation_degrees = Vector3(36.00000, 294.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf145" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.92087, 0.32000, 1.32865)
+rotation_degrees = Vector3(36.00000, 384.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf146" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.74012, 0.32000, 1.50570)
+rotation_degrees = Vector3(36.00000, 171.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf147" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.81930, 0.32000, 1.56512)
+rotation_degrees = Vector3(36.00000, 261.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf148" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.75988, 0.32000, 1.64430)
+rotation_degrees = Vector3(36.00000, 351.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf149" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.68070, 0.32000, 1.58488)
+rotation_degrees = Vector3(36.00000, 441.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf150" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.40298, 0.32000, 1.52924)
+rotation_degrees = Vector3(36.00000, 229.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf151" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.39576, 0.32000, 1.62798)
+rotation_degrees = Vector3(36.00000, 319.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf152" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.29702, 0.32000, 1.62076)
+rotation_degrees = Vector3(36.00000, 409.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf153" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.30424, 0.32000, 1.52202)
+rotation_degrees = Vector3(36.00000, 499.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf154" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.01712, 0.32000, 1.59486)
+rotation_degrees = Vector3(36.00000, 286.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf155" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.93014, 0.32000, 1.64212)
+rotation_degrees = Vector3(36.00000, 376.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf156" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.88288, 0.32000, 1.55514)
+rotation_degrees = Vector3(36.00000, 466.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf157" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.96986, 0.32000, 1.50788)
+rotation_degrees = Vector3(36.00000, 556.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf158" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.76956, 0.32000, 1.95221)
+rotation_degrees = Vector3(36.00000, 343.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf159" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.68279, 0.32000, 1.90456)
+rotation_degrees = Vector3(36.00000, 433.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf160" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.73044, 0.32000, 1.81779)
+rotation_degrees = Vector3(36.00000, 523.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf161" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.81721, 0.32000, 1.86544)
+rotation_degrees = Vector3(36.00000, 613.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf162" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.30401, 0.32000, 1.93777)
+rotation_degrees = Vector3(36.00000, 401.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf163" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.29723, 0.32000, 1.83901)
+rotation_degrees = Vector3(36.00000, 491.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf164" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.39599, 0.32000, 1.83223)
+rotation_degrees = Vector3(36.00000, 581.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf165" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.40277, 0.32000, 1.93099)
+rotation_degrees = Vector3(36.00000, 671.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf166" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.88074, 0.32000, 1.87481)
+rotation_degrees = Vector3(36.00000, 458.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf167" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.96019, 0.32000, 1.81574)
+rotation_degrees = Vector3(36.00000, 548.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf168" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.01926, 0.32000, 1.89519)
+rotation_degrees = Vector3(36.00000, 638.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf169" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.93981, 0.32000, 1.95426)
+rotation_degrees = Vector3(36.00000, 728.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf170" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.72115, 0.32000, 2.13122)
+rotation_degrees = Vector3(36.00000, 515.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf171" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.81378, 0.32000, 2.16615)
+rotation_degrees = Vector3(36.00000, 605.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf172" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.77885, 0.32000, 2.25878)
+rotation_degrees = Vector3(36.00000, 695.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf173" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.68622, 0.32000, 2.22385)
+rotation_degrees = Vector3(36.00000, 785.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf174" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.38808, 0.32000, 2.13626)
+rotation_degrees = Vector3(36.00000, 572.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf175" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.40874, 0.32000, 2.23308)
+rotation_degrees = Vector3(36.00000, 662.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf176" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.31192, 0.32000, 2.25374)
+rotation_degrees = Vector3(36.00000, 752.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf177" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.29126, 0.32000, 2.15692)
+rotation_degrees = Vector3(36.00000, 842.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf178" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-2.02000, 0.32000, 2.19531)
+rotation_degrees = Vector3(36.00000, 630.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf179" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.94969, 0.32000, 2.26500)
+rotation_degrees = Vector3(36.00000, 720.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf180" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.88000, 0.32000, 2.19469)
+rotation_degrees = Vector3(36.00000, 810.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf181" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.95031, 0.32000, 2.12500)
+rotation_degrees = Vector3(36.00000, 900.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="Soil182" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.57000, 0.09000, 1.70000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.46000, 0.12000, 1.53000)
+mesh = SubResource("R43")
+
+[node name="Border183" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.32000, 0.15000, 1.70000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.24000, 1.68000)
+mesh = SubResource("R45")
+
+[node name="Border184" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.57000, 0.15000, 0.90000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.55000, 0.24000, 0.09000)
+mesh = SubResource("R47")
+
+[node name="Border185" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(0.18000, 0.15000, 1.70000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.24000, 1.68000)
+mesh = SubResource("R45")
+
+[node name="Border186" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.57000, 0.15000, 2.50000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.55000, 0.24000, 0.09000)
+mesh = SubResource("R47")
+
+[node name="HerbLeaf187" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.97000, 0.32000, 1.30500)
+rotation_degrees = Vector3(36.00000, 0.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf188" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.90000, 0.32000, 1.23500)
+rotation_degrees = Vector3(36.00000, 90.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf189" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.97000, 0.32000, 1.16500)
+rotation_degrees = Vector3(36.00000, 180.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf190" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.04000, 0.32000, 1.23500)
+rotation_degrees = Vector3(36.00000, 270.00000, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf191" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.51110, 0.32000, 1.27282)
+rotation_degrees = Vector3(36.00000, 57.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf192" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.53218, 0.32000, 1.17610)
+rotation_degrees = Vector3(36.00000, 147.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf193" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.62890, 0.32000, 1.19718)
+rotation_degrees = Vector3(36.00000, 237.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf194" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.60782, 0.32000, 1.29390)
+rotation_degrees = Vector3(36.00000, 327.29578, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf195" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.10635, 0.32000, 1.20587)
+rotation_degrees = Vector3(36.00000, 114.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf196" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.19913, 0.32000, 1.17135)
+rotation_degrees = Vector3(36.00000, 204.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf197" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.23365, 0.32000, 1.26413)
+rotation_degrees = Vector3(36.00000, 294.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf198" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.14087, 0.32000, 1.29865)
+rotation_degrees = Vector3(36.00000, 384.59156, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf199" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.96012, 0.32000, 1.47570)
+rotation_degrees = Vector3(36.00000, 171.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf200" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.03930, 0.32000, 1.53512)
+rotation_degrees = Vector3(36.00000, 261.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf201" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.97988, 0.32000, 1.61430)
+rotation_degrees = Vector3(36.00000, 351.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf202" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.90070, 0.32000, 1.55488)
+rotation_degrees = Vector3(36.00000, 441.88734, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf203" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.62298, 0.32000, 1.49924)
+rotation_degrees = Vector3(36.00000, 229.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf204" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.61576, 0.32000, 1.59798)
+rotation_degrees = Vector3(36.00000, 319.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf205" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.51702, 0.32000, 1.59076)
+rotation_degrees = Vector3(36.00000, 409.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf206" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.52424, 0.32000, 1.49202)
+rotation_degrees = Vector3(36.00000, 499.18312, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf207" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.23712, 0.32000, 1.56486)
+rotation_degrees = Vector3(36.00000, 286.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf208" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.15014, 0.32000, 1.61212)
+rotation_degrees = Vector3(36.00000, 376.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf209" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.10288, 0.32000, 1.52514)
+rotation_degrees = Vector3(36.00000, 466.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf210" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.18986, 0.32000, 1.47788)
+rotation_degrees = Vector3(36.00000, 556.47890, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf211" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.98956, 0.32000, 1.92221)
+rotation_degrees = Vector3(36.00000, 343.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf212" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.90279, 0.32000, 1.87456)
+rotation_degrees = Vector3(36.00000, 433.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf213" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.95044, 0.32000, 1.78779)
+rotation_degrees = Vector3(36.00000, 523.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf214" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.03721, 0.32000, 1.83544)
+rotation_degrees = Vector3(36.00000, 613.77468, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf215" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.52401, 0.32000, 1.90777)
+rotation_degrees = Vector3(36.00000, 401.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf216" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.51723, 0.32000, 1.80901)
+rotation_degrees = Vector3(36.00000, 491.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf217" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.61599, 0.32000, 1.80223)
+rotation_degrees = Vector3(36.00000, 581.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf218" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.62277, 0.32000, 1.90099)
+rotation_degrees = Vector3(36.00000, 671.07046, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf219" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.10074, 0.32000, 1.84481)
+rotation_degrees = Vector3(36.00000, 458.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf220" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.18019, 0.32000, 1.78574)
+rotation_degrees = Vector3(36.00000, 548.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf221" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.23926, 0.32000, 1.86519)
+rotation_degrees = Vector3(36.00000, 638.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf222" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.15981, 0.32000, 1.92426)
+rotation_degrees = Vector3(36.00000, 728.36624, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf223" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.94115, 0.32000, 2.10122)
+rotation_degrees = Vector3(36.00000, 515.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf224" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-1.03378, 0.32000, 2.13615)
+rotation_degrees = Vector3(36.00000, 605.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf225" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.99885, 0.32000, 2.22878)
+rotation_degrees = Vector3(36.00000, 695.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf226" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.90622, 0.32000, 2.19385)
+rotation_degrees = Vector3(36.00000, 785.66202, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf227" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.60808, 0.32000, 2.10626)
+rotation_degrees = Vector3(36.00000, 572.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf228" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.62874, 0.32000, 2.20308)
+rotation_degrees = Vector3(36.00000, 662.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf229" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.53192, 0.32000, 2.22374)
+rotation_degrees = Vector3(36.00000, 752.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf230" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.51126, 0.32000, 2.12692)
+rotation_degrees = Vector3(36.00000, 842.95780, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R53")
+
+[node name="HerbLeaf231" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.24000, 0.32000, 2.16531)
+rotation_degrees = Vector3(36.00000, 630.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf232" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.16969, 0.32000, 2.23500)
+rotation_degrees = Vector3(36.00000, 720.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="HerbLeaf233" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.10000, 0.32000, 2.16469)
+rotation_degrees = Vector3(36.00000, 810.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R51")
+
+[node name="HerbLeaf234" type="MeshInstance3D" parent="HerbGarden"]
+position = Vector3(-0.17031, 0.32000, 2.09500)
+rotation_degrees = Vector3(36.00000, 900.25357, 0.00000)
+scale = Vector3(0.14000, 0.31000, 0.09000)
+mesh = SubResource("R49")
+
+[node name="GardenFence" type="Node3D" parent="."]
+
+
+[node name="Picket236" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -3.00000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.34179, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket237" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -2.77000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.30834, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket238" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -2.54000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.27907, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket239" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -2.31000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.28272, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket240" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -2.08000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.29376, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket241" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -1.85000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.23464, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket242" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -1.62000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.31985, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket243" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -1.39000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.25420, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket244" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -1.16000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.31219, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket245" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -0.93000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.31942, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket246" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -0.70000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.37261, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket247" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -0.47000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.23631, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket248" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -0.24000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.36686, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket249" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, -0.01000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.37311, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket250" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 0.22000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.34357, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket251" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 0.45000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.33122, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket252" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 0.68000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.29203, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket253" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 0.91000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.29785, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket254" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 1.14000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.23978, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket255" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 1.37000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.31328, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket256" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 1.60000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.32099, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket257" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 1.83000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.24065, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket258" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 2.06000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.34315, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket259" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 2.29000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.37846, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket260" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 2.52000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.26699, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Picket261" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.55000, 0.62000, 2.75000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09500, 1.36455, 0.09000)
+mesh = SubResource("R55")
+
+[node name="Rail262" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.52000, 0.40000, -0.10000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.12000, 0.08000, 6.15000)
+mesh = SubResource("R57")
+
+[node name="Rail263" type="MeshInstance3D" parent="GardenFence"]
+position = Vector3(4.52000, 0.95000, -0.10000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.12000, 0.08000, 6.15000)
+mesh = SubResource("R57")
+
+[node name="LocustTree" type="Node3D" parent="."]
+
+
+[node name="Trunk265" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.42000, 1.33000, -2.04000)
+rotation_degrees = Vector3(0.00000, 0.00000, -8.00000)
+scale = Vector3(0.46000, 2.75000, 0.49000)
+mesh = SubResource("R59")
+
+[node name="Bough266" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.51000, 2.54000, -1.70636)
+rotation_degrees = Vector3(28.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown267" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.52000, 3.46042, -1.38272)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R63")
+
+[node name="Bough268" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.81885, 2.54000, -2.36716)
+rotation_degrees = Vector3(28.00000, 137.50987, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown269" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(4.13769, 3.52292, -2.70433)
+rotation_degrees = Vector3(0.00000, 27.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R63")
+
+[node name="Bough270" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(2.86886, 2.54000, -1.97368)
+rotation_degrees = Vector3(28.00000, 275.01974, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown271" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(2.23771, 3.13517, -1.91737)
+rotation_degrees = Vector3(0.00000, 54.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R65")
+
+[node name="Bough272" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.82408, 2.54000, -1.78926)
+rotation_degrees = Vector3(28.00000, 412.52961, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown273" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(4.14815, 3.21525, -1.54852)
+rotation_degrees = Vector3(0.00000, 81.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R67")
+
+[node name="Bough274" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.41306, 2.54000, -2.57759)
+rotation_degrees = Vector3(28.00000, 550.03948, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown275" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.32611, 3.47851, -3.12518)
+rotation_degrees = Vector3(0.00000, 108.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R65")
+
+[node name="Bough276" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.31933, 2.54000, -1.73013)
+rotation_degrees = Vector3(28.00000, 687.54935, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown277" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.13865, 3.25625, -1.43027)
+rotation_degrees = Vector3(0.00000, 135.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R65")
+
+[node name="Bough278" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.98780, 2.54000, -2.15856)
+rotation_degrees = Vector3(28.00000, 825.05922, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown279" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(4.47561, 3.08909, -2.28711)
+rotation_degrees = Vector3(0.00000, 162.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R69")
+
+[node name="Bough280" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.26275, 2.54000, -2.15833)
+rotation_degrees = Vector3(28.00000, 962.56910, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown281" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.02550, 3.12736, -2.28666)
+rotation_degrees = Vector3(0.00000, 189.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R65")
+
+[node name="Bough282" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.57024, 2.54000, -1.86520)
+rotation_degrees = Vector3(28.00000, 1100.07897, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown283" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.64048, 3.05728, -1.70040)
+rotation_degrees = Vector3(0.00000, 216.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R63")
+
+[node name="Bough284" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.66460, 2.54000, -2.40488)
+rotation_degrees = Vector3(28.00000, 1237.58884, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown285" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.82920, 3.49134, -2.77976)
+rotation_degrees = Vector3(0.00000, 243.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R63")
+
+[node name="Bough286" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(3.00036, 2.54000, -1.79128)
+rotation_degrees = Vector3(28.00000, 1375.09871, 0.00000)
+scale = Vector3(0.15000, 1.35000, 0.16000)
+mesh = SubResource("R61")
+
+[node name="Crown287" type="MeshInstance3D" parent="LocustTree"]
+position = Vector3(2.50073, 3.17170, -1.55257)
+rotation_degrees = Vector3(0.00000, 270.00000, 0.00000)
+scale = Vector3(1.70000, 1.14000, 1.64000)
+mesh = SubResource("R67")
+
+[node name="DryingBench" type="Node3D" parent="."]
+
+
+[node name="Leg289" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-4.04000, 0.33000, 0.35000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.63000, 0.09000)
+mesh = SubResource("R71")
+
+[node name="Leg290" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-4.04000, 0.33000, 0.89000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.63000, 0.09000)
+mesh = SubResource("R71")
+
+[node name="Leg291" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.00000, 0.33000, 0.35000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.63000, 0.09000)
+mesh = SubResource("R71")
+
+[node name="Leg292" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.00000, 0.33000, 0.89000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.09000, 0.63000, 0.09000)
+mesh = SubResource("R71")
+
+[node name="Table293" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.52000, 0.67000, 0.62000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.24000, 0.11000, 0.74000)
+mesh = SubResource("R73")
+
+[node name="Tray294" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.84000, 0.76000, 0.62000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.51000, 0.07000, 0.49000)
+mesh = SubResource("R75")
+
+[node name="DryingLeaves295" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.76908, 0.80300, 0.59844)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves296" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.89254, 0.80300, 0.56119)
+rotation_degrees = Vector3(0.00000, 23.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves297" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.84002, 0.80300, 0.64285)
+rotation_degrees = Vector3(0.00000, 46.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves298" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.90537, 0.80300, 0.63533)
+rotation_degrees = Vector3(0.00000, 69.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves299" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.92908, 0.80300, 0.73539)
+rotation_degrees = Vector3(0.00000, 92.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves300" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.94073, 0.80300, 0.59342)
+rotation_degrees = Vector3(0.00000, 115.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves301" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.72912, 0.80300, 0.68500)
+rotation_degrees = Vector3(0.00000, 138.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="Tray302" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.25000, 0.76000, 0.62000)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.51000, 0.07000, 0.49000)
+mesh = SubResource("R75")
+
+[node name="DryingLeaves303" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.21704, 0.80300, 0.52675)
+rotation_degrees = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves304" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.28925, 0.80300, 0.54257)
+rotation_degrees = Vector3(0.00000, 23.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves305" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.35042, 0.80300, 0.61837)
+rotation_degrees = Vector3(0.00000, 46.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves306" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.15180, 0.80300, 0.58243)
+rotation_degrees = Vector3(0.00000, 69.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves307" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.22555, 0.80300, 0.50276)
+rotation_degrees = Vector3(0.00000, 92.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves308" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.11262, 0.80300, 0.66545)
+rotation_degrees = Vector3(0.00000, 115.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="DryingLeaves309" type="MeshInstance3D" parent="DryingBench"]
+position = Vector3(-3.27401, 0.80300, 0.68345)
+rotation_degrees = Vector3(0.00000, 138.00000, 0.00000)
+scale = Vector3(0.06000, 0.03200, 0.10000)
+mesh = SubResource("R77")
+
+[node name="AHe" type="Node3D" parent="."]
+
+
+[node name="IdleSprite" type="Sprite3D" parent="AHe"]
+position = Vector3(-0.37,0.69,0.46)
+pixel_size = 0.0275
+texture_filter = 0
+shaded = true
+alpha_cut = 1
+billboard = 1
+texture = ExtResource("1")
+
+[node name="Lighting" type="Node3D" parent="."]
+
+
+[node name="Sky" type="WorldEnvironment" parent="Lighting"]
+environment = SubResource("R78")
+
+[node name="Sun" type="DirectionalLight3D" parent="Lighting"]
+rotation_degrees = Vector3(-52,-32,0)
+light_color = Color(1,0.88,0.72,1)
+light_energy = 1.25
+shadow_enabled = true
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(6.1,7.6,12.9)
+rotation_degrees = Vector3(-25,24,0)
+projection = 1
+size = 9.6
+current = true
