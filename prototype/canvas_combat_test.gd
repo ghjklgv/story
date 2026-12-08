@@ -65,6 +65,12 @@ func decide(game) -> Dictionary:
 		return {"kind": "item", "target": a}
 	if not in_chain and a.mp < 15:
 		return {"kind": "focus", "art": game._triggerable_arts(a)[0]}
+	if game.all_broken():
+		# 全場破綻：不耗氣勢，傾勢收尾
+		var fin: String = {"hero": "split", "shen": "snow", "qi": "plum"}[a.id]
+		if game.can_use(a, fin):
+			var tgt = null if fin == "plum" else weakest(game.valid_targets(a, game.SK[fin]))
+			return {"kind": "skill", "sk": fin, "target": tgt, "pour": a.mo > 0}
 	if a.id == "qi":
 		if not boss.revealed and game.can_use(a, "read") and not in_chain:
 			return skill("read", null)
@@ -99,8 +105,12 @@ func decide(game) -> Dictionary:
 
 func decide_chain(game) -> Dictionary:
 	var all_broken: bool = game.enemies().all(func(e): return e.broken > 0)
-	if all_broken and game.enemies().size() >= 2:
-		return {"kind": "siege"}
+	if all_broken:
+		for a in game.allies():
+			if a.id != "qi" and a.mo >= 3:
+				return {"kind": "ally", "unit": a}
+		if game.enemies().size() >= 2:
+			return {"kind": "siege"}
 	var last = game.chain.last
 	var lt = game.get_unit(last.tid) if last != null else null
 	for a in game.allies():
@@ -134,6 +144,8 @@ func play_one(seed_value: int) -> Dictionary:
 			"action":
 				if not shots.has("01-menu"):
 					await capture("01-menu")
+				if game.all_broken():
+					await capture("12-free-menu")
 				var c := decide(game)
 				if c.kind == "skill" and c.target != null and not shots.has("02-targeting") and screenshots:
 					var actor = game.pending_actor
@@ -152,6 +164,8 @@ func play_one(seed_value: int) -> Dictionary:
 			await capture("08-parry")
 		if game.stats.protect > 0:
 			await capture("10-protect")
+		if game.stats.surge > 0:
+			await capture("11-surge")
 	check(game.over, "Battle did not finish (seed %d)" % seed_value)
 	for i in range(200):
 		if game.waiting_for == "end" and game.modal.visible:
@@ -183,7 +197,7 @@ func run() -> void:
 	var wins := 0
 	var loss_sum := 0.0
 	var hero_sum := 0
-	var totals := {"parry": 0, "parry_break": 0, "protect": 0}
+	var totals := {"parry": 0, "parry_break": 0, "protect": 0, "pour": 0, "surge": 0, "free": 0}
 	for i in range(n):
 		var r := await play_one(1000 + i)
 		print(r)

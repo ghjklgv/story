@@ -5,6 +5,8 @@ extends Control
 ##   招式不分級，學到就能用，只看消耗；運功分常駐與觸發；
 ##   招架改為條件觸發（看得見、留有餘勢、招式接得住），分硬接、卸力、閃身、擋格；
 ##   護身改為全隊依關係與性格機率觸發，用護身者自己的招架方式擋。
+##   全場破綻時：可全隊圍攻；或輪到的人出招不耗氣勢，並可傾勢（把身上氣勢全部灌進這一招，疊加傷害）；
+##   地品以上武學依投入的氣勢變化招式型態與特效。（2026-12-08 試作，尚未拍板）
 ## 人物、場景、特效全部以程式繪製，不讀 art/ 任何素材。人物與地點為示範用佔位，不是正式設定。
 
 signal choice_made(choice: Dictionary)
@@ -20,20 +22,32 @@ const EL := {
 }
 ## 招式：不分級，消耗決定能否使用
 const SK := {
-	"slash": {"name": "斜劈", "el": "yang", "pow": 1.0, "reach": "melee", "gain": 1, "desc": "陽剛刀勁。不耗內力，累積一點氣勢。"},
-	"cut": {"name": "斷水", "el": "yang", "pow": 0.75, "reach": "melee", "mp": 8, "interrupt": true, "desc": "快刀截勢：打中蓄力中的敵人即打斷，算拆招成功。"},
-	"huima": {"name": "回馬刀", "el": "yang", "pow": 0.9, "reach": "melee", "mp": 10, "delay": 25.0, "desc": "一刀逼退，目標在行動軸上延後。"},
-	"kaishan": {"name": "開山", "el": "yang", "pow": 1.6, "reach": "melee", "mp": 15, "cost": 1, "stagger": 20.0, "desc": "大開大闔，動搖累積多。"},
-	"split": {"name": "裂山", "el": "yang", "pow": 2.3, "reach": "melee", "mp": 25, "cost": 3, "desc": "重刀。打在破綻上，倍率越疊越狠。"},
-	"stab": {"name": "點梅", "el": "yin", "pow": 0.95, "reach": "melee", "gain": 1, "desc": "陰柔劍勁。不耗內力，累積一點氣勢。"},
-	"pierce": {"name": "穿雲", "el": "yin", "pow": 0.9, "reach": "melee", "mp": 10, "guard_break": true, "desc": "破防一刺：對架招中的敵人照常命中，算拆招成功。"},
-	"triple": {"name": "連環三劍", "el": "yin", "pow": 0.45, "hits": 3, "reach": "melee", "mp": 15, "cost": 1, "desc": "三劍連出。打在破綻上，每一劍都疊一次倍率。"},
-	"fengxue": {"name": "封穴", "el": "yin", "pow": 0.5, "reach": "melee", "mp": 12, "cost": 1, "delay": 40.0, "stagger": 10.0, "desc": "點中穴道，目標行動大幅延後。"},
-	"snow": {"name": "寒江雪", "el": "yin", "pow": 2.1, "reach": "melee", "mp": 25, "cost": 3, "desc": "重劍。專收破綻。"},
-	"stone": {"name": "飛蝗石", "el": "none", "pow": 0.8, "reach": "ranged", "gain": 1, "desc": "暗器，打得到後排。不耗內力，累積一點氣勢。"},
-	"read": {"name": "識破", "kind": "reveal", "mp": 8, "cost": 1, "desc": "看穿敵方首領的弱點與虛招。虛招看穿了，才招架得住。"},
-	"xiujian": {"name": "袖箭", "el": "none", "pow": 1.1, "reach": "ranged", "mp": 6, "cost": 1, "interrupt": true, "desc": "機括袖箭，遠處也能打斷蓄力。"},
-	"plum": {"name": "梅花鏢", "el": "none", "pow": 0.65, "reach": "ranged", "aoe": true, "mp": 20, "cost": 2, "desc": "一手五鏢，全體敵人各中一記。"},
+	"slash": {"grade": "黃中", "name": "斜劈", "el": "yang", "pow": 1.0, "reach": "melee", "gain": 1, "desc": "陽剛刀勁。不耗內力，累積一點氣勢。"},
+	"cut": {"grade": "黃上", "name": "斷水", "el": "yang", "pow": 0.75, "reach": "melee", "mp": 8, "interrupt": true, "desc": "快刀截勢：打中蓄力中的敵人即打斷，算拆招成功。"},
+	"huima": {"grade": "玄下", "name": "回馬刀", "el": "yang", "pow": 0.9, "reach": "melee", "mp": 10, "delay": 25.0, "desc": "一刀逼退，目標在行動軸上延後。"},
+	"kaishan": {"grade": "玄中", "name": "開山", "el": "yang", "pow": 1.6, "reach": "melee", "mp": 15, "cost": 1, "stagger": 20.0, "desc": "大開大闔，動搖累積多。"},
+	"split": {"grade": "地上", "name": "裂山", "el": "yang", "pow": 2.3, "reach": "melee", "mp": 25, "cost": 3, "desc": "重刀。打在破綻上，倍率越疊越狠。",
+		"surge": [
+			{"min": 3, "name": "裂山・地裂", "fx": "wave", "over": {"aoe": true, "splash": 0.6}, "desc": "刀氣貼地翻滾，主目標之外的敵人各吃六成",
+				"line": "%s一刀劈進土裡，刀氣貼著地面翻滾出去。"},
+			{"min": 5, "name": "裂山・開天", "fx": "pillar", "over": {"aoe": true, "splash": 1.0, "pow": 2.8, "quake": 40.0}, "desc": "全場敵人全額受刀，行動延後",
+				"line": "%s把刀舉過頭頂，一刀從天上劈下來，整片坡地都震了一震。"},
+		]},
+	"stab": {"grade": "黃中", "name": "點梅", "el": "yin", "pow": 0.95, "reach": "melee", "gain": 1, "desc": "陰柔劍勁。不耗內力，累積一點氣勢。"},
+	"pierce": {"grade": "玄下", "name": "穿雲", "el": "yin", "pow": 0.9, "reach": "melee", "mp": 10, "guard_break": true, "desc": "破防一刺：對架招中的敵人照常命中，算拆招成功。"},
+	"triple": {"grade": "玄中", "name": "連環三劍", "el": "yin", "pow": 0.45, "hits": 3, "reach": "melee", "mp": 15, "cost": 1, "desc": "三劍連出。打在破綻上，每一劍都疊一次倍率。"},
+	"fengxue": {"grade": "玄上", "name": "封穴", "el": "yin", "pow": 0.5, "reach": "melee", "mp": 12, "cost": 1, "delay": 40.0, "stagger": 10.0, "desc": "點中穴道，目標行動大幅延後。"},
+	"snow": {"grade": "地上", "name": "寒江雪", "el": "yin", "pow": 2.1, "reach": "melee", "mp": 25, "cost": 3, "desc": "重劍。專收破綻。",
+		"surge": [
+			{"min": 3, "name": "寒江雪・千山", "fx": "snow", "over": {"hits": 3, "pow": 0.9}, "desc": "一劍化三劍，每劍都疊破綻倍率",
+				"line": "%s劍尖一抖，三點寒光接連落下，像雪落在江面。"},
+			{"min": 5, "name": "寒江雪・獨釣", "fx": "blizzard", "over": {"hits": 5, "pow": 0.75, "freeze": 60.0}, "desc": "五劍連落，全場敵人凍住，行動大幅延後",
+				"line": "%s收劍立定，四下忽然下起雪來，雪停時她的劍已經回鞘。"},
+		]},
+	"stone": {"grade": "黃下", "name": "飛蝗石", "el": "none", "pow": 0.8, "reach": "ranged", "gain": 1, "desc": "暗器，打得到後排。不耗內力，累積一點氣勢。"},
+	"read": {"grade": "黃上", "name": "識破", "kind": "reveal", "mp": 8, "cost": 1, "desc": "看穿敵方首領的弱點與虛招。虛招看穿了，才招架得住。"},
+	"xiujian": {"grade": "黃上", "name": "袖箭", "el": "none", "pow": 1.1, "reach": "ranged", "mp": 6, "cost": 1, "interrupt": true, "desc": "機括袖箭，遠處也能打斷蓄力。"},
+	"plum": {"grade": "玄上", "name": "梅花鏢", "el": "none", "pow": 0.65, "reach": "ranged", "aoe": true, "mp": 20, "cost": 2, "desc": "一手五鏢，全體敵人各中一記。"},
 }
 ## 內功與輕功：常駐效果可疊加；心法可在運功時單獨觸發
 const ART := {
@@ -58,6 +72,8 @@ const PARRY := {
 	"dodge": {"name": "閃身", "desc": "單體攻擊（含暗器、箭）。完全閃開；範圍攻擊閃不掉"},
 	"block": {"name": "擋格", "desc": "暗器、箭。打落來襲之物，傷害 ×0.4"},
 }
+## 傾勢：全場破綻時把身上氣勢全部灌進一招，每點氣勢增傷
+const POUR_STEP := 0.4
 const WEAPON_PARRY := {"darts": "block"}
 const BOSS_CYCLE := ["strike", "charge", "stance", "dive", "strike", "dive", "charge", "stance"]
 const IRON_CYCLE := ["combo", "knife", "charge", "stance", "aim", "combo", "knife", "stance", "charge", "aim"]
@@ -123,6 +139,7 @@ var units: Array = []
 var items := 3
 var over := false
 var auto_fate := ""
+var pour_on := false
 var stats := {}
 var log_lines: Array = []
 var current = null
@@ -433,7 +450,7 @@ func _new_state() -> void:
 	items = 3
 	over = false
 	auto_fate = ""
-	stats = {"parry": 0, "parry_break": 0, "protect": 0, "reson": 0, "kills": 0, "spares": 0, "actions": 0, "hero_actions": 0, "chain_max": 0, "breaks": 0, "taken": 0, "raw": 0, "healed": 0, "enemy_attacks": 0}
+	stats = {"parry": 0, "parry_break": 0, "protect": 0, "reson": 0, "kills": 0, "spares": 0, "actions": 0, "hero_actions": 0, "chain_max": 0, "breaks": 0, "taken": 0, "raw": 0, "healed": 0, "enemy_attacks": 0, "pour": 0, "surge": 0, "free": 0}
 	log_lines = []
 	current = null
 	chain = null
@@ -1299,12 +1316,56 @@ func fx_taiji(pos: Vector2) -> void:
 func fx_proj(a: Vector2, b: Vector2, col: Color, dur := 0.22) -> void:
 	fx.append({"k": "proj", "a": a, "b": b, "col": col, "t0": gt, "life": dur})
 
+func fx_gather(pos: Vector2, col: Color, n: int) -> void:
+	for i in range(n + 1):
+		fx.append({"k": "gather", "pos": pos, "col": col, "r": 120.0 + i * 30.0, "t0": gt + i * 0.06, "life": 0.5})
+
+func fx_wave(a: Vector2, b: Vector2, col: Color) -> void:
+	fx.append({"k": "wave", "a": a, "b": b, "col": col, "t0": gt, "life": 0.45})
+
+func fx_pillar(pos: Vector2, col: Color) -> void:
+	fx.append({"k": "pillar", "pos": pos, "col": col, "t0": gt, "life": 0.8})
+	fx_ring(pos, col, 160, 0.7)
+
+func fx_flash(col: Color, life := 0.4) -> void:
+	fx.append({"k": "flash", "col": col, "t0": gt, "life": life})
+
+func fx_snow(n: int) -> void:
+	for i in range(n):
+		fx.append({"k": "flake", "pos": Vector2(randf_range(560, W), randf_range(-40, 300)), "vy": randf_range(70, 140), "sw": randf() * TAU,
+			"t0": gt + randf() * 0.5, "life": 1.4 + randf() * 0.8, "r": 1.5 + randf() * 2.0})
+
 func _draw_fx_add(L: Node2D) -> void:
 	for f in fx:
 		var k: float = (gt - f.t0) / f.life
-		if k >= 1.0:
+		if k >= 1.0 or k < 0.0:
 			continue
 		match f.k:
+			"gather":
+				var gr: float = f.r * (1.0 - _ease(k))
+				var gp := _ellipse(f.pos, gr, gr * 0.6, 32)
+				gp.append(gp[0])
+				L.draw_polyline(gp, Color(f.col, k), 2.0 + k * 4.0, true)
+			"wave":
+				var wp: Vector2 = (f.a as Vector2).lerp(f.b, _ease(k))
+				var dir: float = signf((f.b as Vector2).x - (f.a as Vector2).x + 0.01)
+				L.draw_set_transform(wp, 0.0, Vector2(dir, 1.0))
+				for j in range(3):
+					L.draw_arc(Vector2(-j * 18.0, 0), 46.0 - j * 6.0, -1.2, 1.2, 20, Color(f.col if j > 0 else Color.WHITE, (1.0 - k) * (0.9 - j * 0.25)), 10.0 - j * 3.0, true)
+				L.draw_set_transform_matrix(Transform2D.IDENTITY)
+			"pillar":
+				var pw := 90.0 * (1.0 - k * 0.6)
+				var pa := (k / 0.15) if k < 0.15 else (1.0 - k)
+				for j in range(4):
+					var ww := pw * (1.0 - j * 0.22)
+					L.draw_rect(Rect2(f.pos.x - ww / 2.0, 0, ww, f.pos.y), Color(Color.WHITE if j == 3 else f.col, pa * (0.18 + j * 0.12)))
+			"flash":
+				L.draw_rect(Rect2(0, 0, W, H), Color(f.col, (1.0 - k) * 0.45))
+			"flake":
+				var tt: float = gt - f.t0
+				var fp: Vector2 = f.pos + Vector2(sin(f.sw + tt * 2.0) * 18.0, f.vy * tt)
+				var fa := minf(1.0, k * 4.0) * (1.0 - k)
+				L.draw_circle(fp, f.r, Color(0.9, 0.96, 1.0, fa))
 			"slash":
 				L.draw_set_transform(f.pos, 0.0, Vector2(f.dir * f.big, f.big))
 				var a0 := -2.2 + k * 0.4
@@ -1357,7 +1418,7 @@ func _draw_over(L: Node2D) -> void:
 		_draw_overhead(L, u)
 	for f in fx:
 		var k: float = (gt - f.t0) / f.life
-		if k >= 1.0:
+		if k >= 1.0 or k < 0.0:
 			continue
 		if f.k == "txt":
 			var pos: Vector2 = f.pos - Vector2(0, _ease(minf(1.0, k * 1.5)) * 46.0)
@@ -1477,6 +1538,20 @@ func pick_boss_intent(b: Fighter) -> void:
 	b.intent = {"type": type, "target": target}
 	var hide_chance := 0.75 if b.phase2 else (0.45 if encounter == "iron" else 0.55)
 	b.intent_hidden = type in ["charge", "dive", "stance", "combo", "knife", "aim"] and randf() < hide_chance
+
+func all_broken() -> bool:
+	return not enemies().is_empty() and enemies().all(func(e): return e.broken > 0)
+
+## 依投入的氣勢取招式型態；沒有特殊型態回傳空字典
+func surge_form(sk: Dictionary, n: int) -> Dictionary:
+	var best := {}
+	for f in sk.get("surge", []):
+		if n >= int(f.min):
+			best = f
+	return best
+
+func pour_mult(n: int) -> float:
+	return 1.0 + POUR_STEP * n
 
 func _break(t: Fighter) -> void:
 	t.broken = t.break_turns
@@ -1755,6 +1830,10 @@ func ally_turn(u: Fighter) -> void:
 		current = actor
 		render_all()
 		var c := await get_choice(actor, ch)
+		if c.kind == "siege":
+			stats.actions += 1
+			await siege()
+			break
 		if c.kind == "yield":
 			await yield_scene()
 			chain = null
@@ -1792,11 +1871,29 @@ func execute(actor: Fighter, c: Dictionary, ch: Dictionary) -> bool:
 	match c.kind:
 		"skill":
 			var sk: Dictionary = SK[c.sk]
-			var heavy: bool = float(sk.get("pow", 0.0)) >= 1.6
+			var free := all_broken()
 			actor.mp -= sk.get("mp", 0)
-			actor.mo -= sk.get("cost", 0)
+			if free:
+				if sk.get("cost", 0) > 0:
+					stats.free += 1
+			else:
+				actor.mo -= sk.get("cost", 0)
 			_clamp_mo(actor)
-			if sk.get("mp", 0) > 0 or sk.get("cost", 0) > 0:
+			var pour_n := 0
+			var form := {}
+			if free and c.get("pour", false) and actor.mo > 0 and sk.has("pow"):
+				pour_n = actor.mo
+				actor.mo = 0
+				stats.pour += 1
+				form = surge_form(sk, pour_n)
+				if not form.is_empty():
+					stats.surge += 1
+					sk = sk.duplicate()
+					sk.merge(form.over, true)
+					sk.name = form.name
+				await pour_intro(actor, sk, pour_n, form)
+			var heavy: bool = float(sk.get("pow", 0.0)) >= 1.6
+			if pour_n == 0 and (sk.get("mp", 0) > 0 or sk.get("cost", 0) > 0):
 				fx_text(hit_pt(actor) + Vector2(0, -80), sk.name, EL[sk.get("el", "none")].c, 20, 1.1)
 			if sk.get("kind", "") == "reveal":
 				set_anim(actor, "cast", 500)
@@ -1814,8 +1911,14 @@ func execute(actor: Fighter, c: Dictionary, ch: Dictionary) -> bool:
 				fx_ring(hit_pt(actor), Color(0.78, 0.67, 1.0), 160, 0.8)
 				await wait(650)
 				return false
-			var targets: Array = enemies() if sk.get("aoe", false) else [c.target]
+			var targets: Array = [c.target] if c.target != null else []
+			if sk.get("aoe", false):
+				for e in enemies():
+					if not targets.has(e):
+						targets.append(e)
 			var main: Fighter = targets[0]
+			var scale := pour_mult(pour_n)
+			var splash: float = sk.get("splash", 1.0)
 			var hits: int = sk.get("hits", 1)
 			var momentum := false
 			var counter_list: Array = []
@@ -1831,10 +1934,21 @@ func execute(actor: Fighter, c: Dictionary, ch: Dictionary) -> bool:
 					for t in targets:
 						fx_proj(hit_pt(actor), hit_pt(t), EL[sk.el].c)
 					await wait(200)
+				if form.get("fx", "") == "wave" and h == 0:
+					for t in targets:
+						if t != main:
+							fx_wave(hit_pt(main) + Vector2(0, 40), hit_pt(t) + Vector2(0, 40), EL[sk.el].c)
+				elif form.get("fx", "") == "pillar" and h == 0:
+					for t in targets:
+						fx_pillar(Vector2(t.px, t.py), EL[sk.el].c)
+					fx_flash(Color(1, 0.8, 0.5), 0.5)
+					shake = maxf(shake, 26.0)
+				elif form.get("fx", "") in ["snow", "blizzard"]:
+					fx_slash(hit_pt(main) + Vector2(randf_range(-20, 20), randf_range(-30, 10)), Color("#dff0ff"), 1.0, 1.1)
 				for t in targets:
 					if t.hp <= 0:
 						continue
-					var r := hit_enemy(actor, sk, t, ch)
+					var r := hit_enemy(actor, sk, t, ch, scale * (1.0 if t == main else splash))
 					if (r.broke or r.ko) and not ch.granted.has(t.id):
 						ch.granted.append(t.id)
 						momentum = true
@@ -1842,9 +1956,19 @@ func execute(actor: Fighter, c: Dictionary, ch: Dictionary) -> bool:
 						counter_list.append(t)
 				render_all()
 				await wait(260 if hits > 1 and h < hits - 1 else (560 if heavy else 420))
+			var push: float = sk.get("quake", 0.0) + sk.get("freeze", 0.0)
+			if push > 0.0:
+				for e in enemies():
+					if e.hp > 0:
+						e.ct -= push
+						fx_text(hit_pt(e) + Vector2(0, -60), "凍住" if sk.has("freeze") else "震退", Color("#cfe6ff") if sk.has("freeze") else Color("#ffcf8a"), 20, 1.2)
+				if sk.has("freeze"):
+					fx_flash(Color(0.75, 0.88, 1.0), 0.6)
+				await wait(400)
 			actor.next_mult = 1.0
 			actor.next_delay = 0.0
-			actor.mo += sk.get("gain", 0)
+			if pour_n == 0:
+				actor.mo += sk.get("gain", 0)
 			_clamp_mo(actor)
 			render_all()
 			for t in counter_list:
@@ -1905,6 +2029,22 @@ func execute(actor: Fighter, c: Dictionary, ch: Dictionary) -> bool:
 			add_log("%s與%s換了位置。" % [actor.name, t.name])
 			await wait(500)
 	return false
+
+## 傾勢起手：聚氣、喊出招式型態
+func pour_intro(actor: Fighter, sk: Dictionary, n: int, form: Dictionary) -> void:
+	var col: Color = EL[sk.get("el", "none")].c
+	set_anim(actor, "cast", 520)
+	fx_gather(hit_pt(actor), col, n)
+	fx_text(hit_pt(actor) + Vector2(0, -90), "傾勢 %d・傷害 ×%.1f" % [n, pour_mult(n)], Color("#ffd36a"), 22, 1.3)
+	if form.is_empty():
+		fx_banner(sk.name, col, "%s傾盡 %d 點氣勢" % [actor.name, n])
+		add_log("%s把一身氣勢全壓進這一招%s。" % [actor.name, sk.name])
+	else:
+		fx_banner(form.name, col, form.desc)
+		add_log(form.line % actor.name)
+		if form.fx == "snow" or form.fx == "blizzard":
+			fx_snow(70 if form.fx == "blizzard" else 30)
+	await wait(560)
 
 ## 敵方架招反擊（我方出手被架住）；這一下同樣可以招架與護身
 func counter_attack(e: Fighter, a: Fighter) -> void:
@@ -2153,6 +2293,7 @@ func submit(c: Dictionary) -> void:
 func get_choice(actor: Fighter, ch: Dictionary) -> Dictionary:
 	waiting_for = "action"
 	pending_actor = actor
+	pour_on = false
 	_show_action_menu(actor, ch)
 	var c: Dictionary = await choice_made
 	waiting_for = ""
@@ -2163,7 +2304,7 @@ func get_choice(actor: Fighter, ch: Dictionary) -> Dictionary:
 
 func can_use(actor: Fighter, id: String) -> bool:
 	var sk: Dictionary = SK[id]
-	return actor.mo >= sk.get("cost", 0) and actor.mp >= sk.get("mp", 0) and (sk.get("kind", "") == "reveal" or not valid_targets(actor, sk).is_empty())
+	return (all_broken() or actor.mo >= sk.get("cost", 0)) and actor.mp >= sk.get("mp", 0) and (sk.get("kind", "") == "reveal" or not valid_targets(actor, sk).is_empty())
 
 func _cost_text(sk: Dictionary) -> String:
 	var parts: Array = []
@@ -2177,13 +2318,34 @@ func _show_action_menu(actor: Fighter, ch: Dictionary) -> void:
 	targeting = null
 	var in_chain: bool = ch.len > 0
 	_clear_menu(4)
-	_set_menu_head(actor.name + ("・乘勢接招" if in_chain else " 的行動"), ("氣勢增傷 +%d%%" % (ch.len * 15)) if in_chain else (("前排" if actor.row == "front" else "後排") + "　金創丸 ×%d" % items))
+	var free := all_broken()
+	var head_sub: String = ("氣勢增傷 +%d%%" % (ch.len * 15)) if in_chain else (("前排" if actor.row == "front" else "後排") + "　金創丸 ×%d" % items)
+	if free:
+		head_sub = "全場破綻：出招不耗氣勢　" + head_sub
+	_set_menu_head(actor.name + ("・乘勢接招" if in_chain else " 的行動"), head_sub)
+	var pouring := free and pour_on and actor.mo > 0
 	for id in actor.skills:
 		var sk: Dictionary = SK[id]
-		var desc: String = sk.desc
-		if sk.get("cost", 0) > 0:
+		var desc: String = "【%s】" % sk.get("grade", "") + sk.desc
+		var sub := _cost_text(sk)
+		if free and sk.get("cost", 0) > 0:
+			sub = sub.replace("氣勢 %d" % sk.cost, "氣勢免")
+		if sk.has("surge"):
+			var forms: Array = []
+			for f in sk.surge:
+				forms.append("傾勢 %d 點以上化為「%s」：%s" % [f.min, f.name.split("・")[1], f.desc])
+			desc += "\n地品武學，" + "；".join(forms) + "。"
+		if pouring and sk.has("pow"):
+			var form := surge_form(sk, actor.mo)
+			sub = ("→" + form.name.split("・")[1]) if not form.is_empty() else ("傾勢 ×%.1f" % pour_mult(actor.mo))
+		elif not free and sk.get("cost", 0) > 0:
 			desc += "　（花掉氣勢後，剩不到 1 點就無法招架）"
-		_menu_button(sk.name, _cost_text(sk), sk.get("el", "none"), can_use(actor, id), _use_skill.bind(actor, id, ch), desc)
+		_menu_button(sk.name, sub, sk.get("el", "none"), can_use(actor, id), _use_skill.bind(actor, id, ch), desc, pouring and sk.has("surge"))
+	if free:
+		_menu_button("傾勢：" + ("開" if pouring else "關"), "投入全部 %d 點氣勢" % actor.mo, "", actor.mo > 0, _toggle_pour.bind(actor, ch),
+			"把身上的氣勢全部灌進下一招，每點傷害 +%d%%。地品以上的武學投入夠多，招式會變形。用完氣勢就無法招架。" % roundi(POUR_STEP * 100), pouring)
+		if not in_chain:
+			_menu_button("全隊圍攻", "三人齊上", "", true, func(): submit({"kind": "siege"}), "全場敵人都在破綻中：三人一齊出手，每人打每個敵人一下。", true)
 	if not in_chain:
 		_menu_button("運功", "挑一部心法發動", "", not _triggerable_arts(actor).is_empty(), _show_focus_menu.bind(actor, ch), "從學過的心法挑一部，發動它的特殊效果。常駐效果不必運功，一直都在。")
 		_menu_button("用藥", "金創丸 ×%d" % items, "", items > 0,
@@ -2194,6 +2356,12 @@ func _show_action_menu(actor: Fighter, ch: Dictionary) -> void:
 			func(): _pick_target(actor, others, func(t): submit({"kind": "swap", "target": t}), "選擇換位的對象", "", _show_action_menu.bind(actor, ch)),
 			"與另一排的隊友互換位置。被「切後排」盯上的人換到前排，對方就會撲空。")
 	desc_label.text = "這是額外的一手：打出新的破綻或擊倒敵人，可以繼續乘勢。" if in_chain else "招架是自動的：看得見的招、身上留著氣勢、自己的武學接得住，就會接。"
+	if free:
+		desc_label.text = "全場破綻！出招不耗氣勢；開「傾勢」把氣勢全部灌進這一招。"
+
+func _toggle_pour(actor: Fighter, ch: Dictionary) -> void:
+	pour_on = not pour_on
+	_show_action_menu(actor, ch)
 
 func _triggerable_arts(actor: Fighter) -> Array:
 	return actor.arts.filter(func(a): return ART[a].has("trigger"))
@@ -2214,9 +2382,9 @@ func _show_focus_menu(actor: Fighter, ch: Dictionary) -> void:
 func _use_skill(actor: Fighter, id: String, ch: Dictionary) -> void:
 	var sk: Dictionary = SK[id]
 	if sk.get("kind", "") == "reveal" or sk.get("aoe", false):
-		submit({"kind": "skill", "sk": id, "target": null})
+		submit({"kind": "skill", "sk": id, "target": null, "pour": pour_on})
 		return
-	_pick_target(actor, valid_targets(actor, sk), func(t): submit({"kind": "skill", "sk": id, "target": t}), sk.name + "：選擇目標", id, _show_action_menu.bind(actor, ch))
+	_pick_target(actor, valid_targets(actor, sk), func(t): submit({"kind": "skill", "sk": id, "target": t, "pour": pour_on}), sk.name + "：選擇目標", id, _show_action_menu.bind(actor, ch))
 
 func _pick_target(actor: Fighter, valid: Array, cb: Callable, title: String, sk_id: String, back: Callable) -> void:
 	targeting = {"valid": valid, "cb": cb, "sk": sk_id, "actor": actor, "back": back}
@@ -2248,6 +2416,8 @@ func predict(a: Fighter, sk_id: String, t: Fighter) -> Array:
 			out.append("破綻 ×%.1f" % m)
 	if chain != null and chain.last != null and chain.last.tid == t.id and t.broken > 0 and _opp(chain.last.el, sk.el):
 		out.append("陰陽震盪")
+	if pour_on and pending_actor != null and pending_actor.mo > 0 and all_broken():
+		out.append("傾勢 ×%.1f" % pour_mult(pending_actor.mo))
 	return out
 
 func choose_chain(ch: Dictionary, actor: Fighter) -> Dictionary:
@@ -2445,7 +2615,8 @@ func show_help(first: bool) -> void:
 		"　寨主的下一手打到誰，那人頭上會標出接不接得住。招架打出破綻，就乘勢搶到下一手。\n" + \
 		"・護身：隊友挨打時，別的隊友可能撲上來替擋，看彼此的交情與性格；替擋的人用自己的招架方式接。\n" + \
 		"・弱點、破綻、乘勢、陰陽震盪：擊中弱點與拆招累積動搖，滿了露出破綻；打出破綻或擊倒敵人就多一手；一陽一陰接連打同一個破綻目標觸發陰陽震盪。\n" + \
-		"・全場敵人都在破綻中，可以全隊圍攻或逼降。"
+		"・全場敵人都在破綻中：可以全隊圍攻或逼降；或照常出招，此時出招不耗氣勢，還能「傾勢」把身上氣勢全灌進一招（每點 +40%）。\n" + \
+		"　地品武學傾勢夠多會變招：裂山 3 點化地裂（刀氣掃全場）、5 點化開天；寒江雪 3 點化千山（三劍）、5 點化獨釣（五劍並凍住全場）。"
 	if encounter == "iron":
 		body += "\n\n首領戰：鐵面刀客。連斬三刀每刀都要一點氣勢才接得住；飛刀打後排；橫掃是範圍攻擊，閃身閃不掉；「斷橋一刀」先盯人再砍，專挑殘血的人。血量過半後出手變快、虛招變多。"
 	var v := _open_modal(("斷橋・首領戰 Demo" if encounter == "iron" else "黑風坡・戰鬥 Demo"), body, "數字鍵選按鈕，Esc／右鍵返回。畫面全部以程式繪製，人物與地點為示範用，不是正式設定。")
