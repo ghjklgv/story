@@ -188,6 +188,11 @@ var auto_start := true
 var font: SystemFont
 var bubble_style: StyleBoxFlat
 var card_style: StyleBoxFlat
+var title_font: SystemFont
+## 淡彩立繪（prototype/art/prologue-cast）：示範用選角，不代表正式設定
+const CAST := {"hero": "player-m16", "shen": "qilian-sister", "qi": "sect-peer", "m1": "bandit", "m2": "guard", "arc": "straggler"}
+const ART_H := 178.0
+var art_cache := {}
 
 # ---------- 節點 ----------
 var backdrop: Node2D
@@ -215,6 +220,8 @@ func _ready() -> void:
 	th.default_font = font
 	th.default_font_size = 15
 	theme = th
+	title_font = SystemFont.new()
+	title_font.font_names = PackedStringArray(["Kaiti TC", "STKaiti", "BiauKai", "Songti TC", "PingFang TC"])
 	bubble_style = _style(Color(0.063, 0.051, 0.043, 0.86), Color(0.78, 0.67, 0.47, 0.35), 13, 1)
 	card_style = _style(Color(0.125, 0.11, 0.09, 0.92), Color(0.75, 0.63, 0.43, 0.22), 8, 1)
 	for i in range(70):
@@ -259,6 +266,8 @@ func _build_layers() -> void:
 	atmos_back = _layer(_draw_atmos_back, true)
 	world = _layer(_draw_world)
 	fx_add = _layer(_draw_fx_add, true)
+	world.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+	fx_add.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	over_layer = _layer(_draw_over)
 	front = _layer(_draw_front)
 	var vig := TextureRect.new()
@@ -478,6 +487,12 @@ func _new_state() -> void:
 			"stagger_max": 70.0, "break_turns": 1,
 			"look": {"robe": Color("#3f4a3a"), "robe2": Color("#1f261d"), "pants": Color("#24271f"), "sash": Color("#6b5a2a"), "weapon": "bow", "hair": "band", "skin": Color("#cfa27a"), "small": 0.95}}),
 		])
+	for u in units:
+		var cid: String = CAST.get(u.id, "")
+		if u.id == "boss":
+			cid = "old-soldier" if encounter == "iron" else "bandit-chief"
+		if cid != "":
+			u.look["art"] = cid
 	items = 3
 	over = false
 	auto_fate = ""
@@ -536,7 +551,7 @@ func coach(key: String) -> void:
 		for u in units:
 			if u.name == c[0]:
 				who = u
-	var pos := Vector2(W / 2.0, 300.0) if who == null else Vector2(who.px, who.py - 190.0 * scale_of(who) - 14.0)
+	var pos := Vector2(W / 2.0, 300.0) if who == null else Vector2(who.px, who.py - fig_top(who) - 56.0)
 	if c[1] != "":
 		fx = fx.filter(func(f): return f.k != "say")
 		fx.append({"k": "say", "pos": pos, "text": c[1], "t0": gt, "life": 3.4})
@@ -647,7 +662,7 @@ func layout(snap := false) -> void:
 			var ys: Array = [490.0] if m.size() == 1 else ([432.0, 548.0] if m.size() == 2 else [405.0, 490.0, 575.0])
 			for i in range(m.size()):
 				var u: Fighter = m[i]
-				u.hx = ROWX[side][row] + (ys[i] - 490.0) * 0.8 * (-1.0 if side == "ally" else 1.0)
+				u.hx = ROWX[side][row] + (ys[i] - 490.0) * (1.05 if setup.is_empty() and side == "enemy" else 0.8) * (-1.0 if side == "ally" else 1.0)
 				if not setup.is_empty():
 					u.hx += (-60.0 + dist * 120.0) if side == "enemy" else (60.0 - dist * 40.0)
 				u.hy = ys[i]
@@ -659,7 +674,59 @@ func scale_of(u: Fighter) -> float:
 	return (0.8 + (u.py - 390.0) / 190.0 * 0.3) * float(u.look.get("big", 1.0)) * float(u.look.get("small", 1.0))
 
 func hit_pt(u: Fighter) -> Vector2:
-	return Vector2(u.px, u.py - 52.0 * scale_of(u))
+	return Vector2(u.px, u.py - fig_top(u) * 0.46)
+
+## 腳底到頭頂的高度
+func fig_top(u: Fighter) -> float:
+	return (ART_H if not art_of(u).is_empty() else 112.0) * scale_of(u)
+
+func art_of(u: Fighter) -> Dictionary:
+	var id: String = u.look.get("art", "")
+	if id == "":
+		return {}
+	return art_tex(id)
+
+## 讀立繪：裁掉透明邊、縮到戰場用的大小，另裁一張圓形頭像給行動軸
+func art_tex(id: String) -> Dictionary:
+	if art_cache.has(id):
+		return art_cache[id]
+	var out := {}
+	var path := ProjectSettings.globalize_path("res://art/prologue-cast/%s/portrait.png" % id)
+	if FileAccess.file_exists(path):
+		var img := Image.load_from_file(path)
+		if img != null and not img.is_empty():
+			img.convert(Image.FORMAT_RGBA8)
+			img = img.get_region(img.get_used_rect())
+			var head := _head_crop(img)
+			var th := 460
+			var tw := int(round(img.get_width() * float(th) / img.get_height()))
+			img.resize(tw, th, Image.INTERPOLATE_LANCZOS)
+			img.generate_mipmaps()
+			out = {"tex": ImageTexture.create_from_image(img), "aspect": float(tw) / th, "w": tw, "h": th, "head": ImageTexture.create_from_image(head)}
+	art_cache[id] = out
+	return out
+
+func _head_crop(img: Image) -> Image:
+	var iw := img.get_width()
+	var ih := img.get_height()
+	var minx := iw
+	var maxx := 0
+	for y in range(0, int(ih * 0.09), 3):
+		for x in range(0, iw, 3):
+			if img.get_pixel(x, y).a > 0.5:
+				minx = mini(minx, x)
+				maxx = maxi(maxx, x)
+	var cx := (minx + maxx) / 2 if maxx > minx else iw / 2
+	var sz := mini(int(ih * 0.25), iw)
+	var head := img.get_region(Rect2i(clampi(cx - sz / 2, 0, iw - sz), int(ih * 0.01), sz, sz))
+	head.resize(72, 72, Image.INTERPOLATE_LANCZOS)
+	for y in range(72):
+		for x in range(72):
+			var d := Vector2(x - 35.5, y - 35.5).length()
+			var c := head.get_pixel(x, y)
+			c.a *= clampf(35.0 - d, 0.0, 1.0)
+			head.set_pixel(x, y, c)
+	return head
 
 # ---------- 行動軸 ----------
 func advance_timeline() -> Fighter:
@@ -712,12 +779,30 @@ func _chip(u: Fighter, now: bool, sub: String) -> void:
 	var h := HBoxContainer.new()
 	h.add_theme_constant_override("separation", 6)
 	p.add_child(h)
-	var ic := _label(u.short, 15, Color("#111") if u.side == "ally" else Color.WHITE)
-	ic.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	ic.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	ic.custom_minimum_size = Vector2(30, 30)
-	ic.add_theme_stylebox_override("normal", _style(Color("#b9cde0") if u.side == "ally" else Color("#a8463a"), Color(0, 0, 0, 0), 15, 0))
-	h.add_child(ic)
+	var art := art_of(u)
+	var ring := Color("#b9cde0") if u.side == "ally" else Color("#a8463a")
+	if not art.is_empty():
+		var ip := Panel.new()
+		ip.custom_minimum_size = Vector2(34, 34)
+		ip.add_theme_stylebox_override("panel", _style(Color(0.93, 0.89, 0.8) if u.side == "ally" else Color(0.82, 0.7, 0.62), ring, 17, 2))
+		ip.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		var tr := TextureRect.new()
+		tr.texture = art.head
+		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		tr.stretch_mode = TextureRect.STRETCH_SCALE
+		tr.flip_h = u.side == "enemy"
+		tr.position = Vector2(1, 1)
+		tr.size = Vector2(32, 32)
+		tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		ip.add_child(tr)
+		h.add_child(ip)
+	else:
+		var ic := _label(u.short, 15, Color("#111") if u.side == "ally" else Color.WHITE)
+		ic.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		ic.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		ic.custom_minimum_size = Vector2(30, 30)
+		ic.add_theme_stylebox_override("normal", _style(ring, Color(0, 0, 0, 0), 15, 0))
+		h.add_child(ic)
 	h.add_child(_label(u.name, 13, Color("#efe6d4")))
 	if sub != "":
 		h.add_child(_label(sub, 11, Color("#ffb347")))
@@ -853,6 +938,12 @@ func _text(L: CanvasItem, pos: Vector2, t: String, size_px: int, col: Color, ali
 	if outline > 0:
 		L.draw_string_outline(font, p, t, align, w, size_px, outline, Color(0, 0, 0, 0.85 * col.a))
 	L.draw_string(font, p, t, align, w, size_px, col)
+
+func _ttext(L: CanvasItem, pos: Vector2, t: String, size_px: int, col: Color, outline := 0) -> void:
+	var p := Vector2(pos.x - 350.0, pos.y + size_px * 0.36)
+	if outline > 0:
+		L.draw_string_outline(title_font, p, t, HORIZONTAL_ALIGNMENT_CENTER, 700.0, size_px, outline, Color(0, 0, 0, 0.85 * col.a))
+	L.draw_string(title_font, p, t, HORIZONTAL_ALIGNMENT_CENTER, 700.0, size_px, col)
 
 func _poly_line(L: CanvasItem, pts: PackedVector2Array, col: Color, w: float) -> void:
 	L.draw_polyline(pts, col, w, true)
@@ -1153,7 +1244,50 @@ func _fighter_xf(u: Fighter, p: Dictionary) -> Transform2D:
 		xf = xf * Transform2D(0.0, Vector2(0, -4)) * Transform2D(-1.45 * p.down, Vector2.ZERO) * Transform2D(0.0, Vector2(-8.0 * p.down, 0))
 	return xf * Transform2D(p.lean, Vector2.ZERO)
 
+func _sprite_xf(u: Fighter, p: Dictionary) -> Transform2D:
+	var dir := 1.0 if u.side == "ally" else -1.0
+	var base := Vector2(u.px + p.dx, u.py + p.dy * (1.0 if p.dy < 0.0 else 0.5))
+	var rot: float = p.lean * 0.45 * dir - 1.4 * p.down * dir
+	var breath := 1.0 + sin(gt * 2.2 + u.phase) * 0.012
+	if u.charging:
+		base.x += sin(gt * 40.0) * 1.5
+	return Transform2D(rot, base) * Transform2D.IDENTITY.scaled(Vector2(dir, breath))
+
+func _sprite_rect(u: Fighter, art: Dictionary) -> Rect2:
+	var h := ART_H * scale_of(u)
+	var w: float = h * art.aspect
+	return Rect2(-w / 2.0, -h, w, h)
+
+func _draw_sprite(L: Node2D, u: Fighter, art: Dictionary, p: Dictionary) -> void:
+	var s := scale_of(u)
+	var al: float = u.fade if p.down > 0.0 else 1.0
+	var base := Vector2(u.px + p.dx, u.py + p.dy * (1.0 if p.dy < 0.0 else 0.5))
+	var lift := clampf(-p.dy / 30.0, 0.0, 1.0)
+	L.draw_set_transform(base - Vector2(0, p.dy) if p.dy < 0.0 else base, 0.0, Vector2(1.0, 0.26))
+	for i in range(4):
+		L.draw_circle(Vector2.ZERO, 46.0 * s * (1.0 - i * 0.2) * (1.0 - lift * 0.3), Color(0, 0, 0, 0.14 * al))
+	L.draw_set_transform_matrix(_sprite_xf(u, p))
+	var r := _sprite_rect(u, art)
+	var tex: Texture2D = art.tex
+	# 墨色描邊：讓淡彩人物從背景浮出來
+	var ink := Color(0.06, 0.04, 0.03, 0.42 * al)
+	for o in [Vector2(-2, 0), Vector2(2, 0), Vector2(0, -2), Vector2(0, 2)]:
+		L.draw_texture_rect(tex, Rect2(r.position + o, r.size), false, ink)
+	var mod := Color(1, 1, 1, al)
+	if u.broken > 0 and u.alive:
+		mod = Color(1.0, 0.9 + sin(gt * 8.0) * 0.05, 0.86, al)
+	elif u.charging:
+		mod = Color(1.0, 0.93, 0.9, al)
+	elif not u.alive:
+		mod = Color(0.7, 0.68, 0.66, al)
+	L.draw_texture_rect(tex, r, false, mod)
+	L.draw_set_transform_matrix(Transform2D.IDENTITY)
+
 func _draw_fighter(L: Node2D, u: Fighter) -> void:
+	var art := art_of(u)
+	if not art.is_empty():
+		_draw_sprite(L, u, art, _pose(u))
+		return
 	var lk: Dictionary = u.look
 	var s := scale_of(u)
 	var p := _pose(u)
@@ -1407,7 +1541,7 @@ func _draw_overhead(L: Node2D, u: Fighter) -> void:
 	if not u.alive:
 		return
 	var s := scale_of(u)
-	var top_y := u.py - 112.0 * s
+	var top_y := u.py - fig_top(u) - (6.0 if u.look.has("art") else 0.0)
 	if u.side == "enemy":
 		var info := intent_info(u)
 		if not info.is_empty():
@@ -1425,7 +1559,7 @@ func _draw_overhead(L: Node2D, u: Fighter) -> void:
 			if info.text != "":
 				_text(L, r.position + Vector2(28, 13), info.text, 13, info.col, HORIZONTAL_ALIGNMENT_LEFT)
 		if u.stance:
-			L.draw_arc(Vector2(u.px - 26.0 * s, u.py - 50.0 * s), 30.0 * s, -1.2, 1.2, 16, Color(0.5, 0.83, 0.63, 0.5 + sin(gt * 6.0) * 0.25), 2.0, true)
+			L.draw_arc(Vector2(u.px - 30.0 * s, u.py - fig_top(u) * 0.45), 34.0 * s, -1.2, 1.2, 16, Color(0.5, 0.83, 0.63, 0.5 + sin(gt * 6.0) * 0.25), 2.0, true)
 	else:
 		# 招架預告：寨主下一手打到誰，就在誰頭上標出接不接得住
 		var atk := incoming_attack(u)
@@ -1458,7 +1592,7 @@ func _draw_overhead(L: Node2D, u: Fighter) -> void:
 		if u.shield > 0: tags += " ·護體%d" % u.shield
 		_text(L, Vector2(u.px, by + 18), tags, 12, Color(0.94, 0.9, 0.82, 0.9), HORIZONTAL_ALIGNMENT_CENTER, 3)
 		if u.shield > 0:
-			L.draw_arc(Vector2(u.px, u.py - 50.0 * s), 44.0 * s, 0, TAU, 32, Color(1, 0.75, 0.4, 0.35 + sin(gt * 4.0) * 0.1), 2.0, true)
+			L.draw_arc(Vector2(u.px, u.py - fig_top(u) * 0.45), fig_top(u) * 0.42, 0, TAU, 32, Color(1, 0.75, 0.4, 0.35 + sin(gt * 4.0) * 0.1), 2.0, true)
 
 # ---------- 特效 ----------
 func fx_slash(pos: Vector2, col: Color, dir: float, big := 1.0) -> void:
@@ -1574,6 +1708,16 @@ func _draw_fx_add(L: Node2D) -> void:
 				L.draw_line(tailp, head, Color(f.col, 0.9), 3.0, true)
 				L.draw_circle(head, 2.5, Color.WHITE)
 	for u in units:
+		var art := art_of(u)
+		if not art.is_empty():
+			var ft := fig_top(u)
+			if u.flash > 0.0:
+				L.draw_set_transform_matrix(_sprite_xf(u, _pose(u)))
+				L.draw_texture_rect(art.tex, _sprite_rect(u, art), false, Color(u.flash * 0.9, u.flash * 0.85, u.flash * 0.75, 1.0))
+				L.draw_set_transform_matrix(Transform2D.IDENTITY)
+			if u.charging and u.alive:
+				_glow(L, Vector2(u.px, u.py - ft * 0.5), ft * 0.42, Color(0.63, 0.16, 0.12, 0.22 + sin(gt * 20.0) * 0.1), 6)
+			continue
 		if u.flash > 0.0:
 			var s := scale_of(u)
 			L.draw_colored_polygon(_ellipse(Vector2(u.px, u.py - 48.0 * s), 26.0 * s, 48.0 * s, 20), Color(1, 1, 1, u.flash * 0.45))
@@ -1609,11 +1753,11 @@ func _draw_over(L: Node2D) -> void:
 			_text(L, Vector2(r.get_center().x, r.get_center().y), f.text, 17, Color(0.15, 0.1, 0.07, al2))
 		elif f.k == "banner":
 			var a := k / 0.15 if k < 0.15 else ((1.0 - k) / 0.25 if k > 0.75 else 1.0)
-			var y := 220.0
+			var y := 168.0
 			_vgrad(L, Rect2(0, y - 46, W, 46), Color(0, 0, 0, 0), Color(0, 0, 0, 0.65 * a))
 			_vgrad(L, Rect2(0, y, W, 46), Color(0, 0, 0, 0.65 * a), Color(0, 0, 0, 0))
 			var x := W / 2.0 + (1.0 - _ease(minf(1.0, k * 4.0))) * 80.0
-			_text(L, Vector2(x, y - 6), f.text, 42, Color(f.col, a), HORIZONTAL_ALIGNMENT_CENTER, 8)
+			_ttext(L, Vector2(x, y - 6), f.text, 46, Color(f.col, a), 8)
 			if f.sub != "":
 				_text(L, Vector2(x, y + 26), f.sub, 16, Color(0.91, 0.86, 0.77, a), HORIZONTAL_ALIGNMENT_CENTER, 4)
 
@@ -1621,6 +1765,7 @@ func _draw_over(L: Node2D) -> void:
 func _draw_party() -> void:
 	var L := party_panel
 	var i := 0
+	L.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	for u in units:
 		if u.side != "ally":
 			continue
@@ -1629,6 +1774,19 @@ func _draw_party() -> void:
 		var r := Rect2(x, y, 196, 150)
 		card_style.border_color = Color("#e8c06a") if current == u else Color(0.75, 0.63, 0.43, 0.22)
 		card_style.draw(L.get_canvas_item(), r)
+		var art := art_of(u)
+		if not art.is_empty():
+			# 卡片右側淡淡露出半身立繪，往左漸隱進底色
+			var bw := 92.0
+			var sh: float = art.h * 0.5
+			var sw: float = sh * bw / (r.size.y - 2.0)
+			var src := Rect2(art.w * 0.5 - sw * 0.42, art.h * 0.02, sw, sh)
+			var dst := Rect2(r.end.x - bw - 1, y + 1, bw, r.size.y - 2)
+			L.draw_texture_rect_region(art.tex, dst, src, Color(1, 1, 1, (0.34 if u.alive else 0.14)))
+			var bg: Color = card_style.bg_color
+			_grad_poly(L, PackedVector2Array([dst.position, Vector2(dst.position.x + 56, dst.position.y), Vector2(dst.position.x + 56, dst.end.y), Vector2(dst.position.x, dst.end.y)]),
+				bg, Color(bg, 0.0), dst.position, dst.position + Vector2(56, 0))
+			_vgrad(L, Rect2(dst.position.x, dst.end.y - 50, bw, 50), Color(bg, 0.0), bg)
 		var dim := 1.0 if u.alive else 0.4
 		var ec: Color = EL[u.el].c
 		var muted := Color(0.66, 0.6, 0.52, dim)
@@ -1733,7 +1891,7 @@ func _tut_intent(b: Fighter) -> void:
 	if shouts.has(type) and not b.intent_hidden:
 		var opts: Array = shouts[type]
 		fx = fx.filter(func(f): return f.k != "say")
-		fx.append({"k": "say", "pos": Vector2(b.px, b.py - 190.0 * scale_of(b) - 14.0), "text": opts[randi() % opts.size()], "t0": gt, "life": 2.2})
+		fx.append({"k": "say", "pos": Vector2(b.px, b.py - fig_top(b) - 56.0), "text": opts[randi() % opts.size()], "t0": gt, "life": 2.2})
 	if b.intent_hidden:
 		coach("hidden")
 
@@ -2814,7 +2972,7 @@ func unit_at(pos: Vector2):
 		if not u.alive:
 			continue
 		var s := scale_of(u)
-		if absf(pos.x - u.px) < 32.0 * s and pos.y < u.py + 14.0 and pos.y > u.py - 110.0 * s:
+		if absf(pos.x - u.px) < (40.0 if u.look.has("art") else 32.0) * s and pos.y < u.py + 14.0 and pos.y > u.py - fig_top(u):
 			var d := absf(pos.y - (u.py - 50.0 * s)) + absf(pos.x - u.px)
 			if d < bd:
 				bd = d
@@ -2848,7 +3006,9 @@ func _open_modal(title: String, body: String, note := "") -> VBoxContainer:
 	v.add_theme_constant_override("separation", 8)
 	v.custom_minimum_size = Vector2(560, 0)
 	panel.add_child(v)
-	v.add_child(_label(title, 22, Color("#f0d79a")))
+	var tl := _label(title, 26, Color("#f0d79a"))
+	tl.add_theme_font_override("font", title_font)
+	v.add_child(tl)
 	var b := _label(body, 14, Color("#d8ccb4"))
 	b.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	b.custom_minimum_size = Vector2(560, 0)
@@ -2961,7 +3121,7 @@ func show_help(first: bool) -> void:
 		"　地品武學傾勢夠多會變招：裂山 3 點化地裂（刀氣掃全場）、5 點化開天；寒江雪 3 點化千山（三劍）、5 點化獨釣（五劍並凍住全場）。"
 	if encounter == "iron":
 		body += "\n\n首領戰：鐵面刀客。連斬三刀每刀都要一點氣勢才接得住；飛刀打後排；橫掃是範圍攻擊，閃身閃不掉；「斷橋一刀」先盯人再砍，專挑殘血的人。血量過半後出手變快、虛招變多。"
-	var v := _open_modal(("斷橋・首領戰 Demo" if encounter == "iron" else "黑風坡・戰鬥 Demo"), body, "數字鍵選按鈕，Esc／右鍵返回。畫面全部以程式繪製，人物與地點為示範用，不是正式設定。")
+	var v := _open_modal(("斷橋・首領戰 Demo" if encounter == "iron" else "黑風坡・戰鬥 Demo"), body, "數字鍵選按鈕，Esc／右鍵返回。人物用序章造型設定板的淡彩立繪示範選角，場景以程式繪製；人物、地點與數值都是示範用，不是正式設定。")
 	_modal_button(v, "開打" if first else "繼續", "", _help_closed.bind(first))
 
 func _help_closed(first: bool) -> void:
