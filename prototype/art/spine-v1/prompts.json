@@ -1,0 +1,123 @@
+{
+  "generator": "built-in image_gen",
+  "status": "pending — generate in priority order, save with the exact file names below into art/spine-v1/",
+  "shared_reference_images": [
+    "art/street-v1/investigator-sprites.png (same character, outfit, colors)",
+    "art/ferry-v3/palette-swatch.png (palette)",
+    "for *-parts.png also attach the matching *-neutral.png once generated"
+  ],
+  "style": "Original hand-drawn game character art in a crisp pixel-art look rendered at 4x scale (every art pixel is an exact 4x4 block), clean 1-art-pixel dark brown outline on every part, flat cel shading with 2-3 tones per material, soft neutral light from upper left, no painterly texture, no blur, no gradient noise, no cast shadow, no ground, no text, no watermark, no UI. Palette and outfit strictly follow the attached reference sheet art/street-v1/investigator-sprites.png and the attached palette-swatch.png.",
+  "assets": [
+    {
+      "priority": 1,
+      "file": "front-neutral.png",
+      "size": "portrait, largest available",
+      "use": "reference for proportions and joint positions; also the fallback source if the parts sheet fails",
+      "prompt": "[style] Full-body character, facing the viewer (front view), of the SAME young female wuxia county investigator as the attached reference sheet: identical face, long dark ponytail, dark navy cross-collar robe with silver trim and long split lower coat panels, bronze shoulder guard on her right shoulder, brown belt with hanging tassel, a red book carried in one hand, a sword in a dark scabbard at her left hip, dark trousers, dark leather boots, realistic 6.5-head proportions. Neutral standing pose: arms hanging straight down but held about 10 degrees away from the body so no arm overlaps the torso, legs about shoulder width apart and straight, nothing overlapping that can be avoided. Character about 85% of the image height, centered, fully isolated on a transparent background."
+    },
+    {
+      "priority": 1,
+      "file": "front-parts.png",
+      "size": "square, largest available",
+      "grid": "5 columns x 4 rows of equal cells, transparent background",
+      "cells": [
+        "head",
+        "ponytail",
+        "neck",
+        "torso",
+        "shoulder_guard",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "robe_front_r",
+        "robe_front_l",
+        "robe_back",
+        "sword",
+        "thigh",
+        "shin",
+        "boot",
+        "book",
+        "belt_tassel"
+      ],
+      "use": "each cell becomes one Spine attachment named after the cell; parts are rotated at joints, so joint ends must be rounded and hidden areas completed",
+      "prompt": "[style] Character PARTS sheet (exploded cut-out rig) of the SAME young female wuxia county investigator as the attached reference sheet: identical face, long dark ponytail, dark navy cross-collar robe with silver trim and long split lower coat panels, bronze shoulder guard on her right shoulder, brown belt with hanging tassel, a red book carried in one hand, a sword in a dark scabbard at her left hip, dark trousers, dark leather boots, realistic 6.5-head proportions, facing the viewer (front view). EXACTLY 5 columns x 4 rows of equal square cells on a fully transparent background, ONE isolated part centered in each cell with generous empty margin, every part drawn at the SAME scale as in the attached front-neutral.png (do not enlarge small parts), no part touching another. Parts must be complete: areas that would be hidden behind other parts are fully painted, joint ends are rounded so they can rotate without gaps. Cells in order:\ncell 1 (row 1, column 1): head with face and front hair, NO ponytail, cut cleanly at the neck\ncell 2 (row 1, column 2): the long ponytail alone, as it hangs behind the head\ncell 3 (row 1, column 3): neck alone, short, extended slightly into the collar\ncell 4 (row 1, column 4): upper body from shoulders to hips with collar and belt, arms REMOVED, shoulder joints rounded and fully drawn, area normally hidden by the arms completed\ncell 5 (row 1, column 5): the bronze shoulder guard alone\ncell 6 (row 2, column 1): character's right upper arm in its sleeve, shoulder to elbow, hanging straight down, both ends rounded\ncell 7 (row 2, column 2): character's right forearm in its sleeve, elbow to wrist, hanging straight down, elbow end rounded\ncell 8 (row 2, column 3): character's right hand, relaxed, open\ncell 9 (row 2, column 4): character's left upper arm in its sleeve, shoulder to elbow, hanging straight down\ncell 10 (row 2, column 5): character's left forearm in its sleeve, elbow to wrist\ncell 11 (row 3, column 1): character's left hand, gripping (empty grip, no book)\ncell 12 (row 3, column 2): lower coat front panel of the character's right side, from belt to hem\ncell 13 (row 3, column 3): lower coat front panel of the character's left side, from belt to hem\ncell 14 (row 3, column 4): rear part of the lower coat seen between the legs, from belt to hem, fully drawn\ncell 15 (row 3, column 5): sword in its scabbard with hilt, vertical\ncell 16 (row 4, column 1): one thigh in dark trousers, hip to knee, top end extended upward so it can tuck under the coat, ends rounded\ncell 17 (row 4, column 2): one shin in dark trousers, knee to ankle, ends rounded\ncell 18 (row 4, column 3): one boot, front view\ncell 19 (row 4, column 4): the red book alone\ncell 20 (row 4, column 5): the hanging belt tassel alone"
+    },
+    {
+      "priority": 2,
+      "file": "side-neutral.png",
+      "size": "portrait, largest available",
+      "use": "reference for proportions and joint positions; also the fallback source if the parts sheet fails",
+      "prompt": "[style] Full-body character, facing right (strict side profile), of the SAME young female wuxia county investigator as the attached reference sheet: identical face, long dark ponytail, dark navy cross-collar robe with silver trim and long split lower coat panels, bronze shoulder guard on her right shoulder, brown belt with hanging tassel, a red book carried in one hand, a sword in a dark scabbard at her left hip, dark trousers, dark leather boots, realistic 6.5-head proportions. Neutral standing pose: arms hanging straight down but held about 10 degrees away from the body so no arm overlaps the torso, legs about shoulder width apart and straight, nothing overlapping that can be avoided. Character about 85% of the image height, centered, fully isolated on a transparent background."
+    },
+    {
+      "priority": 2,
+      "file": "side-parts.png",
+      "size": "square, largest available",
+      "grid": "5 columns x 4 rows of equal cells, transparent background",
+      "cells": [
+        "head",
+        "ponytail",
+        "neck",
+        "torso",
+        "shoulder_guard",
+        "upper_arm_near",
+        "forearm_near",
+        "hand_near",
+        "upper_arm_far",
+        "forearm_far",
+        "hand_far",
+        "robe_front",
+        "robe_rear",
+        "robe_inner",
+        "sword",
+        "thigh",
+        "shin",
+        "boot",
+        "book",
+        "belt_tassel"
+      ],
+      "use": "each cell becomes one Spine attachment named after the cell; parts are rotated at joints, so joint ends must be rounded and hidden areas completed",
+      "prompt": "[style] Character PARTS sheet (exploded cut-out rig) of the SAME young female wuxia county investigator as the attached reference sheet: identical face, long dark ponytail, dark navy cross-collar robe with silver trim and long split lower coat panels, bronze shoulder guard on her right shoulder, brown belt with hanging tassel, a red book carried in one hand, a sword in a dark scabbard at her left hip, dark trousers, dark leather boots, realistic 6.5-head proportions, facing right (strict side profile). EXACTLY 5 columns x 4 rows of equal square cells on a fully transparent background, ONE isolated part centered in each cell with generous empty margin, every part drawn at the SAME scale as in the attached side-neutral.png (do not enlarge small parts), no part touching another. Parts must be complete: areas that would be hidden behind other parts are fully painted, joint ends are rounded so they can rotate without gaps. Cells in order:\ncell 1 (row 1, column 1): head in profile with face and front hair, NO ponytail, cut cleanly at the neck\ncell 2 (row 1, column 2): the long ponytail alone, as it hangs behind the head in profile\ncell 3 (row 1, column 3): neck alone in profile\ncell 4 (row 1, column 4): upper body in profile from shoulders to hips with collar and belt, arms REMOVED, area hidden by the near arm completed\ncell 5 (row 1, column 5): the bronze shoulder guard alone, in profile\ncell 6 (row 2, column 1): near (character's right) upper arm in its sleeve, hanging straight down\ncell 7 (row 2, column 2): near forearm in its sleeve, hanging straight down\ncell 8 (row 2, column 3): near hand, relaxed\ncell 9 (row 2, column 4): far upper arm in its sleeve, hanging straight down, slightly darker\ncell 10 (row 2, column 5): far forearm in its sleeve, slightly darker\ncell 11 (row 3, column 1): far hand gripping (empty grip, no book), slightly darker\ncell 12 (row 3, column 2): front panel of the lower coat in profile, belt to hem\ncell 13 (row 3, column 3): rear panel of the lower coat in profile, belt to hem, fully drawn\ncell 14 (row 3, column 4): inner layer of the coat visible between the panels\ncell 15 (row 3, column 5): sword in its scabbard with hilt, horizontal-ish as worn at the hip in profile\ncell 16 (row 4, column 1): one thigh in dark trousers in profile, hip to knee, top extended to tuck under the coat\ncell 17 (row 4, column 2): one shin in dark trousers in profile, knee to ankle\ncell 18 (row 4, column 3): one boot in profile, toe pointing right\ncell 19 (row 4, column 4): the red book alone, seen from the side\ncell 20 (row 4, column 5): the hanging belt tassel alone"
+    },
+    {
+      "priority": 2,
+      "file": "back-neutral.png",
+      "size": "portrait, largest available",
+      "use": "reference for proportions and joint positions; also the fallback source if the parts sheet fails",
+      "prompt": "[style] Full-body character, facing away from the viewer (back view), of the SAME young female wuxia county investigator as the attached reference sheet: identical face, long dark ponytail, dark navy cross-collar robe with silver trim and long split lower coat panels, bronze shoulder guard on her right shoulder, brown belt with hanging tassel, a red book carried in one hand, a sword in a dark scabbard at her left hip, dark trousers, dark leather boots, realistic 6.5-head proportions. Neutral standing pose: arms hanging straight down but held about 10 degrees away from the body so no arm overlaps the torso, legs about shoulder width apart and straight, nothing overlapping that can be avoided. Character about 85% of the image height, centered, fully isolated on a transparent background."
+    },
+    {
+      "priority": 2,
+      "file": "back-parts.png",
+      "size": "square, largest available",
+      "grid": "5 columns x 4 rows of equal cells, transparent background",
+      "cells": [
+        "head",
+        "ponytail",
+        "neck",
+        "torso",
+        "shoulder_guard",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "robe_back_r",
+        "robe_back_l",
+        "robe_inner",
+        "sword",
+        "thigh",
+        "shin",
+        "boot",
+        "book",
+        "belt_tassel"
+      ],
+      "use": "each cell becomes one Spine attachment named after the cell; parts are rotated at joints, so joint ends must be rounded and hidden areas completed",
+      "prompt": "[style] Character PARTS sheet (exploded cut-out rig) of the SAME young female wuxia county investigator as the attached reference sheet: identical face, long dark ponytail, dark navy cross-collar robe with silver trim and long split lower coat panels, bronze shoulder guard on her right shoulder, brown belt with hanging tassel, a red book carried in one hand, a sword in a dark scabbard at her left hip, dark trousers, dark leather boots, realistic 6.5-head proportions, facing away from the viewer (back view). EXACTLY 5 columns x 4 rows of equal square cells on a fully transparent background, ONE isolated part centered in each cell with generous empty margin, every part drawn at the SAME scale as in the attached back-neutral.png (do not enlarge small parts), no part touching another. Parts must be complete: areas that would be hidden behind other parts are fully painted, joint ends are rounded so they can rotate without gaps. Cells in order:\ncell 1 (row 1, column 1): back of the head with hair, NO ponytail, cut cleanly at the neck\ncell 2 (row 1, column 2): the long ponytail alone, seen from behind\ncell 3 (row 1, column 3): neck alone from behind\ncell 4 (row 1, column 4): upper body from behind, shoulders to hips with belt, arms REMOVED, area hidden by the arms completed\ncell 5 (row 1, column 5): the bronze shoulder guard alone, from behind\ncell 6 (row 2, column 1): character's right upper arm (on the viewer's right) in its sleeve, hanging down\ncell 7 (row 2, column 2): character's right forearm in its sleeve\ncell 8 (row 2, column 3): character's right hand from behind\ncell 9 (row 2, column 4): character's left upper arm in its sleeve, hanging down\ncell 10 (row 2, column 5): character's left forearm in its sleeve\ncell 11 (row 3, column 1): character's left hand from behind, gripping (empty grip)\ncell 12 (row 3, column 2): rear coat panel, right half, belt to hem\ncell 13 (row 3, column 3): rear coat panel, left half, belt to hem\ncell 14 (row 3, column 4): inner layer seen between the rear panels\ncell 15 (row 3, column 5): sword in its scabbard with hilt, from behind\ncell 16 (row 4, column 1): one thigh in dark trousers from behind\ncell 17 (row 4, column 2): one shin in dark trousers from behind\ncell 18 (row 4, column 3): one boot from behind\ncell 19 (row 4, column 4): the red book alone\ncell 20 (row 4, column 5): the hanging belt tassel alone"
+    }
+  ]
+}

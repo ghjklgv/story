@@ -1,0 +1,103 @@
+{
+  "generator": "built-in image_gen",
+  "status": "pending — generate in priority order, save with the exact file names below into art/ferry-v3/",
+  "shared_reference_images": [
+    "art/ferry-v1/ferry-landing.png (color, mood, architecture style target)",
+    "art/ferry-v3/palette-swatch.png (64-color palette, keep colors inside it)"
+  ],
+  "shared_style_block": "Original premium pixel-art game asset for a 3D diorama-style wuxia RPG (pixel sprites and pixel-textured 3D sets, tilt-shift miniature look). Crisp hand-placed pixel clusters, clean 1-pixel dark warm-brown outlines only on outer silhouette, NO anti-aliased blur, NO painterly brush strokes, NO photographic texture, NO gradient noise. Limited palette strictly matching the attached palette swatch and the warm late-afternoon Jiangnan riverside mood of the attached reference painting: warm beige stone, aged umber wood, slate grey-blue roof tiles, white lime plaster, amber paper lanterns, muted jade greens, blossom pinks. Even soft neutral light from upper left, NO cast shadows on the background, NO baked sunset color cast (the game engine adds lighting). Absolutely no text, no letters, no watermark, no signature, no UI, no frame.",
+  "assets": [
+    {
+      "priority": 1,
+      "file": "hero-walk.png",
+      "size": "square, largest available",
+      "grid": "4 columns x 4 rows, equal cells, transparent background",
+      "layout": "row 1 = facing viewer (front) walk cycle; row 2 = facing right; row 3 = facing away (back); row 4 = facing left. Columns = contact(left foot forward), passing, contact(right foot forward), passing.",
+      "reference": "art/street-v1/investigator-sprites.png — SAME character, same outfit, colors, hairstyle and proportions",
+      "runtime": "each cell trimmed, feet aligned, scaled with nearest-neighbor to 96 px tall; replaces the 4 static frames in ferry_hd2d.gd build_hero()",
+      "prompt": "[shared_style_block] Character walk-cycle sprite sheet of EXACTLY the same young female wuxia county investigator shown in the attached reference sheet: identical face, long dark ponytail, dark navy cross-collar robe with silver trim, bronze shoulder guard, brown belt with scroll case, sword at left hip, dark boots. Full body, head-to-feet, consistent height in every cell, chibi-free realistic 6.5-head proportions. EXACT 4x4 grid of equal square cells on fully transparent background, every figure centered in its cell with feet on the same baseline and generous margin. Row 1 front-facing walking, row 2 right-facing walking (side profile), row 3 back-facing walking, row 4 left-facing walking (mirror-consistent with row 2). Columns: 1 left foot forward contact pose, 2 passing pose legs together, 3 right foot forward contact pose, 4 passing pose. Arms swing opposite to legs, robe hem and ponytail sway slightly. No ground, no shadow, no background, no extra characters."
+    },
+    {
+      "priority": 1,
+      "file": "hero-idle.png",
+      "size": "square, largest available",
+      "grid": "4 columns x 4 rows, transparent",
+      "layout": "same row order as hero-walk.png; columns = 4-frame breathing idle (neutral, inhale, hold, exhale)",
+      "reference": "art/street-v1/investigator-sprites.png",
+      "runtime": "idle loop at ~4 fps when standing",
+      "prompt": "[shared_style_block] Idle breathing sprite sheet of EXACTLY the same character as the attached reference sheet (same face, ponytail, navy robe, shoulder guard, belt, sword, boots). EXACT 4x4 grid on fully transparent background, same scale and foot baseline in every cell. Row 1 facing front, row 2 facing right, row 3 facing away, row 4 facing left. Columns are a subtle 4-frame standing idle: shoulders rise slightly, robe hem and hair ends move 1-2 pixels, hand rests near sword. Feet stay planted. No ground, no shadow, no background."
+    },
+    {
+      "priority": 2,
+      "file": "ground-atlas.png",
+      "size": "square, largest available",
+      "grid": "2 x 2 quadrants meeting exactly at center, no gutters",
+      "layout": "TL warm beige cobblestone square; TR worn polished path cobbles with dust; BL grey-blue quay stone blocks with moss joints; BR packed earth with fine gravel and sparse grass",
+      "runtime": "each quadrant = 2 m x 2 m; downsampled to 64 px (32 px per metre), palette-snapped, seams repaired in code; replaces hd2d_ground.gdshader texture",
+      "prompt": "[shared_style_block] Top-down orthographic seamless PIXEL-ART ground tile atlas, flat, NO perspective. EXACTLY four equal square quadrants meeting at the image center, no borders. TOP LEFT: warm light beige and sand-colored irregular cobblestones of mixed sizes, rounded edges, thin darker warm-grey mortar joints, a few tiny pebbles, bright and clean like a sunny riverside town square. TOP RIGHT: the same cobblestones but smoother and slightly polished by footsteps, light dust in the joints, lighter overall. BOTTOM LEFT: larger rectangular grey-blue granite quay blocks with moss in the joints and small chipped corners. BOTTOM RIGHT: packed warm earth with fine gravel and a few small grass tufts. Each quadrant tiles seamlessly on all four edges. Pixel clusters readable when reduced to 64x64 pixels per quadrant."
+    },
+    {
+      "priority": 2,
+      "file": "architecture-atlas.png",
+      "size": "square, largest available",
+      "grid": "2 x 2 quadrants, no gutters",
+      "layout": "TL slate grey-blue curved roof tiles (rows); TR white lime plaster wall with dark timber frame lines; BL aged umber wooden planks (pier deck); BR dark lacquered wooden lattice window panel with warm paper",
+      "runtime": "each quadrant = 2 m x 2 m, downsampled to 64 px; replaces materials-atlas.png on roofs, walls, pier, crates",
+      "prompt": "[shared_style_block] Flat orthographic seamless PIXEL-ART architecture material atlas for traditional Jiangnan Chinese buildings, NO perspective. EXACTLY four equal square quadrants meeting at the image center. TOP LEFT: slate grey-blue curved clay roof tiles in neat overlapping vertical rows with rounded tile ends, a little moss. TOP RIGHT: warm white lime plaster wall with subtle stains and a few hairline cracks. BOTTOM LEFT: aged warm umber wooden deck planks running horizontally, visible grain and nail dots, narrow dark gaps. BOTTOM RIGHT: dark brown lacquered wooden window lattice in a simple geometric pattern with warm cream paper behind it. Each quadrant tiles seamlessly. Readable at 64x64 pixels per quadrant."
+    },
+    {
+      "priority": 3,
+      "file": "teahouse-front.png",
+      "size": "landscape 3:2, largest available",
+      "grid": "single object, transparent background",
+      "layout": "orthographic FRONT ELEVATION of a two-storey riverside teahouse; ground line at bottom edge",
+      "runtime": "mapped onto the front face of a real 3D box with alpha cut-outs; roof gets real 3D geometry with architecture-atlas tiles; replaces the current single-storey box house",
+      "prompt": "[shared_style_block] Strict orthographic FRONT ELEVATION (zero perspective, zero vanishing points, like an architect's drawing) of an original two-storey traditional Jiangnan riverside teahouse, fully isolated on a transparent background, ground line at the bottom edge. Ground floor: open front with dark timber columns, a hanging cream cloth door curtain, two lattice windows with warm glowing paper, a short stone plinth with three steps at center. Upper floor: wooden balcony railing with carved balusters, lattice windows, two amber paper lanterns hanging under the eaves. Grey-blue tiled roofs with gently upturned eave corners on both floors. A blank dark wooden signboard above the door (NO characters on it). Potted plants by the steps. Symmetrical, readable, warm and inviting."
+    },
+    {
+      "priority": 3,
+      "file": "teahouse-side.png",
+      "size": "portrait or square",
+      "grid": "single object, transparent background",
+      "layout": "orthographic SIDE ELEVATION of the same teahouse (gable end)",
+      "runtime": "mapped onto the visible side face of the teahouse box",
+      "prompt": "[shared_style_block] Strict orthographic SIDE ELEVATION (gable end, zero perspective) of the SAME two-storey teahouse as the attached front elevation: same materials, same colors, same roof tiles and timber. White plaster gable wall with dark timber frame, one small lattice window per floor, roof profile with upturned eave corners, stone plinth. Fully isolated on transparent background, ground line at the bottom edge."
+    },
+    {
+      "priority": 3,
+      "file": "pavilion-front.png",
+      "size": "square",
+      "grid": "single object, transparent background",
+      "layout": "orthographic front elevation of a small hexagonal riverside pavilion on a stone base",
+      "runtime": "placed behind the teahouse like the reference painting; cross-card + real roof",
+      "prompt": "[shared_style_block] Strict orthographic FRONT ELEVATION (zero perspective) of an original small hexagonal Chinese garden pavilion on a raised stone base with a short flight of steps, slender dark red timber columns, low wooden railing, double-layer grey-blue tiled roof with sharply upturned eave tips and a small finial. Fully isolated on transparent background, ground line at the bottom edge."
+    },
+    {
+      "priority": 4,
+      "file": "props-sheet.png",
+      "size": "square, largest available",
+      "grid": "4 x 4 equal cells, transparent background",
+      "layout": "row 1: wooden crate stack, two barrels, rice sacks pile, herb basket; row 2: tea table with stools and teapot, wooden bench, stone lantern, red paper lantern on a pole; row 3: rope coil, large water jar, potted pine bonsai, flower pot with pink blossoms; row 4: firewood bundle, fishing net on a rack, bamboo pole rack, small wooden handcart",
+      "runtime": "each cell becomes a fixed-Y billboard Sprite3D with shadow; replaces box/cylinder props",
+      "prompt": "[shared_style_block] Prop sprite sheet viewed from a 3/4 elevated angle (about 30 degrees from above), EXACT 4x4 grid of equal square cells on a fully transparent background, one isolated object centered per cell with its base on the cell's lower third, consistent scale (a crate is about knee-high to an adult). Row 1: stacked wooden cargo crates with rope, two wooden barrels with iron hoops, a pile of burlap rice sacks, a woven basket full of fresh herbs. Row 2: low square tea table with two stools and a clay teapot and cups, a long plain wooden bench, a stone garden lantern, a red paper lantern hanging from a wooden pole. Row 3: a coil of thick hemp rope, a large glazed brown water jar, a potted pine bonsai, a ceramic pot with pink blossom branches. Row 4: a bundle of firewood tied with straw, a fishing net drying on a wooden rack, a rack of bamboo poles, a small two-wheeled wooden handcart. No ground, no cast shadow."
+    },
+    {
+      "priority": 4,
+      "file": "foliage-pixel.png",
+      "size": "square, largest available",
+      "grid": "2 x 2 quadrants, transparent background",
+      "layout": "TL full weeping willow tree with trunk; TR full small flowering peach tree with trunk; BL low flower bed (pink, white, yellow) with leafy edging; BR riverside reeds and grass clump",
+      "runtime": "whole-tree cross cards (two cards at 90 degrees) with wind sway shader; replaces the current leaf-card willow and blossom tree",
+      "prompt": "[shared_style_block] Pixel-art foliage sprite atlas, EXACTLY four equal quadrants on a fully transparent background, each plant complete and isolated, viewed from a slightly elevated front angle. TOP LEFT: a whole graceful weeping willow tree, gnarled dark trunk, long cascading fronds of yellow-green leaves reaching close to the ground. TOP RIGHT: a whole small peach blossom tree, dark twisting trunk, clouds of soft pink and white blossoms with a few fresh green leaves. BOTTOM LEFT: a low garden flower bed of pink, white and pale yellow flowers with leafy edging. BOTTOM RIGHT: a clump of riverside reeds and long grass with a few seed heads. Clear silhouettes with holes between leaves, no ground, no pot, no shadow."
+    },
+    {
+      "priority": 5,
+      "file": "backdrop-panorama.png",
+      "size": "widest landscape available (at least 2:1)",
+      "grid": "single seamless horizontal strip, opaque",
+      "layout": "bottom 15%: calm far river water; then misty far bank with willows and a small village with lit windows and a pagoda; then layered blue-violet mountain ridges; top 45%: warm sunset sky with soft clouds and a low sun on the right third",
+      "runtime": "replaces the procedural hd2d_backdrop.gdshader painting on the curved backdrop; left/right edges cross-faded in code",
+      "prompt": "[shared_style_block — for this asset baked warm sunset light IS required] Wide panoramic pixel-art background strip, eye-level, for the far distance behind a riverside town. Bottom 15%: calm far river surface with glittering reflections. Above it a misty far riverbank with weeping willows, a small Jiangnan village of white walls and grey roofs with a few warm lit windows, and a slender pagoda. Behind: three layers of soft blue-violet mountain ridges fading into atmospheric haze. Top 45%: warm peach-to-lavender sunset sky with long soft horizontal clouds and a low golden sun in the right third. Gentle, calm, readable when blurred. Left and right edges should match in color for wrapping."
+    }
+  ]
+}

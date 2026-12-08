@@ -6,6 +6,24 @@ updated: 2026-12-03
 
 本文件把散在各檔案的資料結構與框架彙整成一份，供設計、寫作與程式開發共同參照。規則細節以 `design/design-bible.md` 為準；本文件與總綱衝突時，以總綱為準，並應更新本文件。
 
+### 初探篇實作邊界（2026-12-05）
+
+`prototype/` 已有獨立單機初探篇，以下為原型技術資料，不代表本文的正式 RPG 系統均已落地，也不改變世界設定。
+
+| 技術層 | 目前實作 |
+|---|---|
+| 本機玩家與設定 | `game_session.gd`；名號長度 1～12，`player_profile.json` 保存上次名號、音量、全螢幕偏好，無密碼／網路登入 |
+| 入口與場景生命週期 | `title.tscn`／`title.gd` 管理登入、新遊戲、繼續及覆蓋確認；`launch_request` 交給 `street.gd` 載入後消耗 |
+| 玩家存檔 | `journey_<名號 SHA-256 前 24 字元>.json`，v4 包含 `player_name`、`state`、`position`、`location`、`locations`；`state.completed` 為 0／1，完成須同時滿足送信、單挑勝利、合練領賞 |
+| 跨區探索 | `world_maps.gd` 集中 `inn`／`ferry` 的地板、障礙與互動點；`location` 記目前區域，`locations` 記兩區落腳位置；`state.ferry_herb`／`state.ferry_cargo` 為 0／1 防重複領取旗標 |
+| HD-2D 表現 | `ferry_hd2d.gd` 以獨立 3D 世界顯示渡口，邏輯座標與原導航共用；攝影機投影／射線轉換處理點擊。V 切換原背景，顯示選擇不更動 v4 存檔；`hd2d_demo.gd` 展示不寫旅程 |
+| 渡口重製素材 | `ferry_art.gd` 載入並分割 `art/ferry-v2/` 材質／植被圖集，`ferry_details.gd` 建立場景細節；Forward+ 啟用 SSAO、泛光與原生景深；F2 展示介面切換不寫入遊戲資料 |
+| 探索步行動畫 | `walk_cycle.gd` 在記憶體生成四向各八格分件步行與站姿；`street_sprite.gd` 按角色快取，渡口依實際位移選格，停下與暫停回到站姿，不新增存檔欄位 |
+| 舊檔相容 | v1～v3 預設回驛站、探索旗標補零；v1／v2 另補未完成狀態；舊 `huaixia_scene_v1.json` 可匯入副本，原序章 `huaili_save.json` 獨立保留 |
+| 隊伍戰資料 | 十二個上場槽與四名候補，角色字典的 `id` 為槽位、候補為 -1；`hero` 識別本人，`hero_state()` 跨場上／候補取得結算狀態，`herbs` 為本戰共用藥包 |
+
+完整欄位驗證與遷移以 `prototype/street.gd` 為準，操作、限制與測試見 `prototype/PLAY.md`、`prototype/README.md` 及 `prototype/BATTLEFIELD.md`。
+
 ## 1. 框架總覽
 
 | 層 | 內容 | 主要檔案 |
