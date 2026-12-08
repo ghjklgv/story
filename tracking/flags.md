@@ -136,6 +136,13 @@
 |---|---|---|---|
 | `bt_shitou_final` | 戰鬥 | ev_character_001 | 序章簡易徒手戰：與石頭了結一架 |
 | `bt_huaili_gate` | 戰鬥 | ev_world_004 | 與韓燼守槐里鎮口 |
+| `bt_shitou_01` | 戰鬥 | 小任務「和石頭打架」 | 序章教學：意圖、出招、氣勢（`bible/prologue.md` 5.3） |
+| `bt_shitou_02` | 戰鬥 | 小任務「和石頭打架」 | 序章教學：拆招、動搖、破綻 |
+| `bt_shitou_03` | 戰鬥 | 小任務「和石頭打架」 | 序章教學：虛招、決鬥身位 |
+| `bt_father_spar` | 戰鬥 | 練武活動（待建事件） | 序章教學：招架三條件 |
+| `bt_jujube` | 戰鬥 | 偷棗（待建事件） | 序章教學：隊伍戰、乘勢交棒、護身 |
+| `bt_granary` | 戰鬥 | 小任務「夜守糧倉」 | 序章教學：擊敗或擊殺、逼降 |
+| `bt_han_spar` | 戰鬥 | ev_character_003 之後 | 序章教學：招架後反擊、運功 |
 | `ltr_home_001` | 書信 | ev_sect_002 | 入門後第一封家書 |
 | `ltr_player_warn_001` | 書信 | rum_003 | 主角寫信勸家人預作準備 |
 | `ma_biancheng_dao` | 武學 | ev_character_003 | 邊城刀法：韓燼傳授的祁連宗刀法 |
