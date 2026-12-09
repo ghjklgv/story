@@ -18,7 +18,7 @@ func run() -> void:
 	game.gender_input.selected = 1
 	var look: Dictionary = load("res://appearance.gd").defaults()
 	look.body = 0
-	look.bust = 4
+	look.bust = 3
 	look.outfit = 1
 	look.hair = 4
 	look.cloth_color = 1
@@ -48,7 +48,7 @@ func run() -> void:
 	for key in ["body", "bust", "armor", "cloak", "weapon", "gloves", "boots"]:
 		var previous := PackedByteArray()
 		var variants: int = appearance.LIMITS[appearance.KEYS.find(key)]
-		for value in range(variants):
+		for value in (appearance.GENERAL_BUST_IDS if key == "bust" else range(variants)):
 			var sample: Dictionary = appearance.defaults()
 			sample[key] = value
 			game.set_draft(sample)

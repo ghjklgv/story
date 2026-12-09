@@ -510,6 +510,8 @@ func load_game() -> void:
 		return
 	state = data.state
 	state.appearance = Appearance.canonical(state.appearance)
+	if state.appearance.bust == Appearance.SPECIAL_BUST_INDEX:
+		state.appearance.bust = Appearance.GENERAL_BUST_IDS.back()
 	player = Vector2(float(data.position[0]), float(data.position[1]))
 	close_modal()
 	toast.text = "已讀檔 · 元年第 %d 天。" % state.day
