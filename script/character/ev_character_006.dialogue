@@ -1,0 +1,89 @@
+# event: ev_character_006
+# location: loc_huaili
+# characters: player, npc_ma_liu, npc_county_wei
+# purpose: 飛燕幫引子麻六；教學：看人與江湖閱歷
+# status: L2
+
+~ start
+
+narrator: [bgm=market_day]逢集日。市集東頭來了個走街的貨郎，挑子上掛滿了鈴鐺、絹花、銅簪。
+npc_ma_liu: [expr=smile]瞧一瞧看一瞧！揚州來的好貨，賣得比縣城還便宜！
+narrator: 他的手很快，找錢、包貨、遞東西，一個動作都沒多餘。
+if stat_jianghu >= 60:
+	=> notice
+else:
+	=> plain
+
+~ plain
+
+narrator: 母親給小妹挑了一朵絹花，十文錢。
+narrator: 三天後，縣裡來人挨家問：有沒有見過一個賣絹花的貨郎，鏢隊丟了一箱貨。
+narrator: 小妹頭上的絹花，被母親悄悄收進了箱底。
+set ws_maliu = "missed"
+do Game.learn("player", "info_maliu_stolen", "rumor")
+set flag_ev_character_006_done = true
+=> END
+
+~ notice
+
+narrator: 挑子底下壓著一塊油布，一角露出來，是鏢局的封條，紅底黑字。
+narrator: 這麼好的銅簪賣二十文，連銅錢都不夠。
+- 湊上去，小聲說：「封條沒藏好。」
+	=> confront
+- 去縣裡報官。
+	=> report
+- 當沒看見。
+	set ws_maliu = "ignored"
+	set flag_ev_character_006_done = true
+	=> END
+
+~ confront
+
+npc_ma_liu: [expr=neutral]……小孩兒，眼睛挺尖。
+narrator: 他沒跑，反倒蹲下來，從袖子裡摸出一枚銅錢，在指縫間翻了三翻，不見了。
+npc_ma_liu: [expr=smile]這樣，咱們打個賭。縣衙的冷捕頭腰上掛著一塊腰牌，你要是能摸來給我看一眼，我教你這手。摸不來，你就當今天沒看見我。
+- 「好，我賭。」
+	do Game.make_promise("prm_maliu_bet", "7day")
+	=> bet
+- 「贓物要還人家。」
+	set trait_guile -= 5
+	npc_ma_liu: [expr=neutral]還？鏢局丟了貨，扣的是趟子手的工錢，又不是鏢頭的。你讓我還給誰？
+	narrator: 他挑起擔子走了。走前把一朵絹花插在{{player_given}}的衣襟上。
+	set ws_maliu = "lectured"
+	set flag_ev_character_006_done = true
+	=> END
+- 「你走吧，我不說。」
+	set trait_heart -= 3
+	set ws_maliu = "let_go"
+	npc_ma_liu: [expr=smile]講義氣。往後在哪裡丟了東西，報我麻六的名字，說不定找得回來。
+	set flag_ev_character_006_done = true
+	=> END
+
+~ bet
+
+narrator: [sfx=crowd]縣衙前排著領賑糧的人。冷捕頭站在台階上，腰牌掛在左邊。
+if stat_minjie >= 40 and trait_guile >= 10:
+	narrator: 擠過人群的時候，{{player_given}}的手輕輕一勾。腰牌到手，又在下一次擠過去時掛了回去。
+	set skill_miaoshou += 20
+	set ws_maliu = "apprentice"
+	do Game.keep_promise("prm_maliu_bet")
+	npc_ma_liu: [expr=smile]有兩下子。往後逢集日，到東頭老地方找我。
+else:
+	narrator: 手才伸出去，就被一隻冰涼的手扣住了。冷捕頭低頭看了一眼，什麼也沒說，把手甩開了。
+	narrator: 那天晚上，麻六的擔子不見了。只在鄭家門檻上留了一朵絹花。
+	set ws_maliu = "failed"
+	do Game.break_promise("prm_maliu_bet")
+set stat_jianghu += 20
+set flag_ev_character_006_done = true
+=> END
+
+~ report
+
+narrator: 縣尉聽了，拍了拍{{player_given}}的頭，叫了兩個差役去市集。
+narrator: 貨郎早不見了。挑子扔在東頭，裡面只剩一堆鈴鐺。
+npc_county_wei: [expr=smile]好孩子。這事，本官記下了。
+set ws_maliu = "reported"
+set trait_order -= 5
+set stat_jianghu += 10
+set flag_ev_character_006_done = true
+=> END

@@ -1,7 +1,7 @@
 extends Control
 ## 序章第一章可玩切片（元年，八歲）：開蒙 → 槐里走動與小任務 → 石頭三次打架、父親試手 → 柴房裡的人。
 ## 畫面全部以程式繪製，不讀 art/。正式劇本讀自 ../script/，示範劇本在 prologue_slice/。
-## 人物、事件、數值僅供試玩，不成為正式設定。戰鬥教學依 bible/prologue.md 第 5 節（暫定）。
+## 人物、事件、數值僅供試玩，不成為正式設定。戰鬥教學依 bible/prologue.md 第 7 節（暫定）。
 
 signal input_done(v)
 

@@ -1,0 +1,23 @@
+# letter: ltr_player_warn_001
+# from: player
+# to: zheng-shouzhuo
+# purpose: 主角寫信勸家人預作準備；父親回信
+# status: L2
+
+~ start
+
+narrator: [bgm=letter]{{player_given}}鋪開紙，想了很久才落筆。
+- 照實寫：北邊要亂了，請家裡把糧食和細軟先送一半去南邊舅家。
+	set trait_guile -= 3
+- 寫得輕一點：聽人說北邊不太平，家裡多存些糧，以防萬一。
+	set trait_heart -= 3
+- 只寫一句：爹，牆加高些。
+	set trait_temper -= 3
+set mem_zhou_shi_first_letter = true
+narrator: 二十天後，父親回了信。
+zheng-shouzhuo: [expr=家書]信收到了。為父與你娘商量過，已將半倉糧食與你娘的首飾，送去南邊你舅家寄放。
+zheng-shouzhuo: 院牆也請人加高了三尺。鄉里笑我們膽小，笑就笑吧。
+zheng-shouzhuo: 你在外頭，比爹看得遠。這是好事。
+set aff_zheng_shouzhuo += 5
+set flag_ltr_player_warn_001_read = true
+=> END

@@ -1,0 +1,103 @@
+# event: ev_character_008
+# location: loc_huaili
+# characters: player, npc_yan_xiansheng, npc_pei_xianggong, han-jin
+# purpose: 柴房線：讀懂半張軍令；三條路各有代價
+# status: L2
+
+~ start
+
+if flag_oilcloth_at_home and flag_home_visit and not flag_proof_half:
+	=> mother_gives
+if not flag_proof_half:
+	=> END
+=> read
+
+~ mother_gives
+
+narrator: [bgm=home_night]回鄉的那天夜裡，母親把{{player_given}}叫進內室，從箱底翻出一個油布包和一塊銅牌。
+zhou-shi: [expr=精明]那年冬天柴房死了人，你爹收拾的時候，在柴堆底下找到的。
+zhou-shi: 我一直沒敢扔，也沒敢給人看。你如今在山上，見的人多，拿去問問。
+do Game.give_item("item_misc_langtou_pai", 1)
+do Game.give_item("item_misc_half_order_a", 1)
+set flag_proof_half = true
+set flag_oilcloth_at_home = false
+=> read
+
+~ read
+
+narrator: [bgm=night_lamp]第五年。國喪的白布還掛在縣衙門口。
+narrator: 油布包裡那半張紙，{{player_given}}已經藏了四年。字認得一些了，連起來卻讀不通；那方紅印，更是一個字也認不出。
+- 拿去給顏先生看。 [if ws_yan_petition != "sold" and flag_ev_character_013_done]
+	=> yan
+- 拿去縣城茶館，給那個下棋的裴相公看。 [if flag_met_pei]
+	=> pei
+- 拿去給老韓看。 [if ws_han_fate == "none" or ws_han_fate == "defended"]
+	=> han
+- 帶回山上，請師長看。 [if player_sect != "none"]
+	=> sect
+- 自己對著字書慢慢查。 [if skill_wenmo >= 120]
+	=> self
+- 再藏一陣子。
+	=> END
+
+~ yan
+
+narrator: 顏先生把紙放在燈下，看了很久，臉色一點一點白了。
+npc_yan_xiansheng: [expr=嚴]「扮作馬賊，取沙河堡。」底下這方印……是河北天雄軍節度使的帥印。
+npc_yan_xiansheng: 這東西從哪來的，先生不問。你把它收好，不要再給第二個人看。
+npc_yan_xiansheng: 這半張紙，夠讓一個節度使身敗名裂，也夠讓拿著它的人死十次。
+set ws_order_reader = "yan"
+set skill_wenmo += 10
+=> learned
+
+~ pei
+
+narrator: 縣城茶館，裴相公接過紙，只瞥了一眼，就把它覆在棋盤底下。
+npc_pei_xianggong: [expr=smile]鄭{{p_young}}，這是好東西，也是壞東西。
+npc_pei_xianggong: 上面寫的是「扮作馬賊，取沙河堡」，印是河北拓跋將軍的帥印。
+npc_pei_xianggong: 這樣吧，紙你收回去。我替你保密，你也記得，是誰替你讀懂的。
+narrator: 他把紙推回來的時候，手指在紙面上多停了一下，像在數上面有幾個字。
+set ws_order_reader = "pei"
+set flag_pei_copied = true
+do Game.learn("npc_pei_xianggong", "info_shahe_massacre", "truth")
+=> learned
+
+~ han
+
+narrator: 鐵匠鋪的爐火已經熄了。老韓接過那半張紙，只看了一眼紅印，手就停住了。
+han-jin: [expr=沉默]……
+narrator: 很久，他才開口，聲音很低。
+han-jin: 天雄軍的帥印。十五年前，我在沙河堡城頭，見過這方印蓋的公文。
+han-jin: 那夥馬賊……是他的人。
+narrator: 他把紙還給{{player_given}}，轉身把熄了的爐子重新點上，一夜沒有停錘。
+set ws_order_reader = "han"
+set flag_han_knows_shahe = true
+set res_han_jin += 10
+do Game.learn("han-jin", "info_shahe_massacre", "truth")
+=> learned
+
+~ sect
+
+narrator: 回到山上，{{player_given}}找了一個夜裡，把紙交給了最信得過的那位師長。
+narrator: 師長看完，把紙在燈上停了很久，終究沒有燒。
+narrator: 「扮作馬賊，取沙河堡。天雄軍的帥印。」他說，「這件事，宗門不能出面。你也不要再對第二個人說。」
+set ws_order_reader = "sect"
+do Game.learn("player", "info_shahe_massacre", "truth")
+set flag_sect_knows_shahe = true
+=> learned
+
+~ self
+
+narrator: 一個冬天的夜裡，{{player_given}}終於把八個字拼了出來：扮作馬賊，取沙河堡。
+narrator: 那方印，還是認不得。
+set ws_order_reader = "self"
+set skill_wenmo += 15
+=> learned
+
+~ learned
+
+do Game.learn("player", "info_shahe_massacre", "truth")
+narrator: 賀蘭朔死前說過：要找打鐵的韓。如今，這句話好像有了別的意思。
+narrator: 銅牌背面，有幾道很淺的刻痕，像是一座山，山腳下有一間屋子。
+set flag_ev_character_008_done = true
+=> END

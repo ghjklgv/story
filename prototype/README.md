@@ -36,7 +36,7 @@ v0.2 新增河畔渡口：可從驛站東側出口前往，沿渡口西側小路
 
 ## 序章第一章可玩切片（程式繪製）
 
-`prologue_slice.tscn`：元年春到冬，主角八歲。建角 → 開蒙（讀正式劇本 `script/home/ev_home_001.dialogue`）→ 在槐里地圖上選地點、花天數做小任務 → 石頭三次找上門、父親試手（序章戰鬥教學，依 `bible/prologue.md` 第 5 節暫定版）→ 十一月柴房裡的人 → 章末結算。畫面全部程式繪製，不讀 `art/`；示範劇本在 `prologue_slice/`，不是正式劇本或設定。
+`prologue_slice.tscn`：元年春到冬，主角八歲。建角 → 開蒙（讀正式劇本 `script/home/ev_home_001.dialogue`）→ 在槐里地圖上選地點、花天數做小任務 → 石頭三次找上門、父親試手（序章戰鬥教學，依 `bible/prologue.md` 第 7 節暫定版）→ 十一月柴房裡的人 → 章末結算。畫面全部程式繪製，不讀 `art/`；示範劇本在 `prologue_slice/`，不是正式劇本或設定。
 
 - 開啟：Godot 編輯器開本專案，開 `prologue_slice.tscn` 按 F6；或 `Godot --path . prologue_slice.tscn`。
 - 操作：點地圖上的地點，右側選要做的事；對話點擊或 Enter 繼續，選項可按數字鍵。戰鬥操作同 `canvas_combat_demo`。

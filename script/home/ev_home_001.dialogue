@@ -1,7 +1,7 @@
 # event: ev_home_001
 # location: loc_huaili
-# characters: player, zheng-shouzhuo, zhou-shi, zheng-he, shi-tou
-# purpose: 開場；父親教第一套拳，以三道問答決定主角的初始性格
+# characters: player, zheng-shouzhuo, zhou-shi, zheng-he, shi-tou, npc_gaibang_liu, npc_helan_shuo
+# purpose: 開場；父親教第一套拳，以三道情境題決定主角的初始性格；傍晚埋下開場鉤子
 # status: L2
 
 ~ start
@@ -11,31 +11,33 @@ narrator: 鄭家院子裡，天才濛濛亮，地上已經畫好了一個圈。
 zheng-shouzhuo: [expr=溫和]{{player_given}}，站進來。
 zheng-shouzhuo: 爹年輕時跟族裡學過幾手拳腳，沒學成什麼，倒也沒忘乾淨。今天起，教給你。
 zhou-shi: [enter=right][expr=嗔怪]教歸教，別把孩子摔壞了。
-zheng-shouzhuo: [expr=溫和]知道，知道。
-zheng-shouzhuo: 動手之前，爹先問你一句。
+narrator: 架子才擺了一半，院門外有人敲著破碗唱起蓮花落。
 => question_1
 
 ~ question_1
 
-zheng-shouzhuo: 你學武，是想做什麼？
-- 保護爹娘和妹妹。
+npc_gaibang_liu: [enter=left][expr=smile]善心的人家，賞口剩飯，老天爺記你一筆。
+narrator: 是個老乞丐，一隻碗缺了半邊，倒是笑得比誰都自在。
+- 把灶上的饅頭拿一個給他。
 	set trait_heart -= 10
 	set stat_yizhi += 3
-	zheng-shouzhuo: [expr=欣慰]……好。這話，爹記下了。
-- 行俠仗義，像說書人講的那樣。
-	set trait_mercy -= 10
-	set trait_order -= 5
+	npc_gaibang_liu: [expr=smile]好孩子。這饅頭，老叫化記著。
+	zheng-shouzhuo: [expr=欣慰]……嗯。
+- 「我們家練武呢，到別處去。」
+	set trait_mercy += 10
+	set stat_liliang += 3
+	npc_gaibang_liu: [expr=neutral]練武的人家，脾氣都大。走嘍。
+	zheng-shouzhuo: [expr=憂心]{{player_given}}，人家只是討口飯。
+- 「老爺爺，你從哪裡來？」
+	set trait_guile += 5
+	set stat_jianghu += 10
+	npc_gaibang_liu: [expr=smile]從北邊來，往南邊去。北邊今年雨少，你記著這句話。
+	narrator: 他接了母親遞來的饅頭，晃著破碗走了。
+- 回頭看爹怎麼做。
+	set trait_order -= 10
 	set stat_yizhi += 3
-	zheng-shouzhuo: [expr=溫和]說書人講的俠客，十個裡有九個是編的。剩下那一個，你去做做看。
-- 不讓人欺負。
-	set trait_temper += 10
-	set stat_liliang += 3
-	zheng-shouzhuo: [expr=憂心]不讓人欺負，也別去欺負人。
-- 做天下第一。
-	set trait_order += 10
-	set stat_liliang += 3
-	zhou-shi: [expr=嗔怪]口氣倒不小。
-	zheng-shouzhuo: [expr=溫和]天下第一，也得先學會站穩。
+	narrator: 父親放下架子，親自去灶上拿了兩個饅頭。
+	zheng-shouzhuo: [expr=溫和]給人東西，要雙手。
 => lesson
 
 ~ lesson
@@ -74,6 +76,11 @@ narrator: 石頭一身泥，鼻涕掛到嘴邊，袖子一捲，抱住樹幹就�
 	narrator: 石頭還在跟樹幹較勁，風箏已經到了{{player_given}}手裡。
 	shi-tou: [expr=齜牙]你使詐！鄭家的，你給我等著！
 zheng-he: [expr=笑]{{p_sibling}}最厲害了！
+- 答應小妹：明天再幫她把風箏補好。
+	do Game.make_promise("prm_sister_kite", "3day")
+	set mem_zheng_he_kite_promise = true
+	zheng-he: [expr=笑]說好了喔！
+- 什麼也沒說。
 => question_3
 
 ~ question_3
@@ -85,6 +92,7 @@ zheng-shouzhuo: [expr=溫和]還練不練？
 	zheng-shouzhuo: [expr=欣慰]這股勁，比爹當年強。
 - 問：「爹，為什麼要這樣站？」
 	set skill_wenmo += 5
+	set stat_wuxing += 1
 	zheng-shouzhuo: [expr=溫和]下盤不穩，拳就是空的。讀書也一樣，根基不牢，字寫得再好看也沒用。
 - 趁父親轉身，溜到廊下歇著。
 	set trait_order += 5
@@ -103,11 +111,31 @@ zheng-shouzhuo: [expr=溫和]還練不練？
 
 ~ ending
 
-narrator: 天黑前，父親收了架子。
 zheng-shouzhuo: [expr=溫和]讀書明理，練武強身，兩樣都不能偏廢。明天卯時，還在這裡。
 zhou-shi: [expr=精明]先吃飯。練武的人，不吃飽哪來的力氣。
 set aff_zheng_shouzhuo += 5
 do Game.learn_martial("ma_sang_zi_quan", 1)
-set flag_ev_home_001_done = true
+=> hook
+
+~ hook
+
+narrator: [bgm=dusk_unease]傍晚，母親讓{{player_given}}去鎮口打一壺醋。
+narrator: 老槐樹下圍著幾個人。中間一匹瘦馬，馬上伏著一個穿皮襖的漢子，臉膛黑紅，眉骨很高，不像本地人。
+npc_helan_shuo: [expr=喘]……打鐵的……鎮上，有沒有一個打鐵的，姓韓？
+narrator: 他的左手一直按著腰，指縫裡滲出黑紅的東西。
+- 「鎮口那間鐵匠鋪就是。」
+	set flag_told_helan_han = true
+	npc_helan_shuo: [expr=喘]……好。好。
+- 「你流血了。」
+	set trait_heart -= 3
+	npc_helan_shuo: [expr=警覺]不礙事。
+- 躲到人後面，不出聲。
+	set trait_temper -= 3
+narrator: [sfx=hoofbeats]北邊的路上揚起一陣塵土，三四騎正往鎮口來。
+narrator: 漢子回頭看了一眼，一夾馬肚，往東邊的田埂衝了出去。
+narrator: 那幾騎沒有進鎮，順著田埂追了下去。老槐樹下，地上留著一串血點，一直滴到田埂盡頭。
+npc_teahouse_guest: [expr=neutral]……北邊來的胡子。少管閒事，回家去。
+do Game.learn("player", "info_helan_chased", "rumor")
 narrator: 這一年，{{player_given}}八歲。
+set flag_ev_home_001_done = true
 => END

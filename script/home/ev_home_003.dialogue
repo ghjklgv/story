@@ -1,7 +1,7 @@
 # event: ev_home_003
 # location: loc_huaili
 # characters: player, zheng-shouzhuo, zhou-shi, zheng-he, han-jin
-# purpose: 序章終章：依家人遭遇開場，主角十六歲，決定成年後的去向
+# purpose: 序章終章：依家人遭遇開場；回顧「你成了什麼樣的人」，天賦定型；主角十六歲，決定成年後的去向
 # status: L2
 
 ~ start
@@ -63,6 +63,14 @@ if ws_han_fate == "survived":
 elif ws_han_fate == "died":
 	narrator: 包袱裡多了一樣東西：一把漆都掉光了的刀。刀鞘上刻著兩個字：韓燼。
 	do Game.give_item("item_han_jin_blade", 1)
+=> review
+
+~ review
+
+narrator: [bgm=reflection]夜裡，{{player_given}}一個人坐在老槐樹下。八年，像是一眨眼。
+do Game.prologue_review()
+narrator: 那些答應過的事，做到的，沒做到的；那些欠下的，被欠的；那些記得你的人。
+narrator: 都在這裡了。
 => choose
 
 ~ choose
@@ -72,6 +80,10 @@ narrator: [bgm=crossroad]這一年，{{player_given}}十六歲。往哪裡去？
 	set player_route = "sect"
 	set player_route_target = player_sect
 	narrator: 宗門還在山上。江湖亂了，山上也不會清靜。
+- 往南過淮河，去天柱山。 [if player_sect == "none" and flag_dajiao_tianzhu]
+	set player_route = "sect"
+	set player_route_target = "fac_tianzhu"
+	narrator: 大腳說過，那座山上的人，只看你搬不搬得動石頭。
 - 上山拜師。 [if player_sect == "none"]
 	set player_route = "sect"
 	do Game.choose_sect_for_route()
@@ -88,12 +100,17 @@ narrator: [bgm=crossroad]這一年，{{player_given}}十六歲。往哪裡去？
 	set player_route = "retainer"
 	- 狴犴鎮（天平軍，崔秉公），就在河南道。
 		set player_route_target = "fac_zhen_bian"
+		if flag_wei_held:
+			narrator: 那一夜守北路口的縣尉，事後被調去了天平軍。他說，軍中缺能打的人。
 	- 囚牛鎮（清商軍，蕭韶），過了淮河就是。
 		set player_route_target = "fac_zhen_qiuniu"
-- 去縣城應鎮岳司的招募。
+- 去宿州應鎮岳司的招募。
 	set player_route = "office"
 	set player_route_target = "fac_zhenyue"
-	narrator: 縣城牆上貼著告示：鎮岳司招募差役，亂世缺人。
+	if flag_met_zhong:
+		narrator: 那個賣布的鍾先生說過：到宿州分司，報他的名字。
+	else:
+		narrator: 縣城牆上貼著告示：鎮岳司招募差役，亂世缺人。
 - 回滎陽，投奔桑梓莊。
 	set player_route = "clan_return"
 	set player_route_target = "fac_sangzi"

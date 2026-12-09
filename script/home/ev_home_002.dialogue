@@ -44,6 +44,21 @@ narrator: 屋裡的人，都看向{{player_given}}。
 	npc_clan_steward: [expr=angry]好，好！鄭守拙，你教出來的好孩子！
 	zheng-shouzhuo: [expr=憂心]{{player_given}}！放下！
 	set home_clan_land = "lost_hostile"
+- 去橋頭請大腳來，讓他在門口站一站。 [if flag_dajiao_bridge]
+	narrator: 大腳赤著腳往門口一站，什麼也沒說。三管事的家丁往後退了兩步。
+	if ws_bridge == "forced":
+		npc_clan_steward: [expr=驚]……又是你。
+	npc_clan_steward: [expr=neutral]罷了。族田的事，改日再議。
+	set home_clan_land = "kept"
+	set rep_fac_sangzi -= 15
+	set flag_steward_grudge = true
+- 「三管事，莊上要的是糧，不是地吧？」把倉裡一半的存糧送上車。 [if home_granary >= 20]
+	set trait_guile += 5
+	set home_granary -= 20
+	npc_clan_steward: [expr=smile]……守拙兄，你家這孩子，懂事。
+	narrator: 騾車拉走了半倉糧食。地契原封不動，留在了鄭家。
+	set home_clan_land = "kept"
+	set rep_fac_sangzi += 5
 - 不說話。
 	narrator: 父親在地契上按了手印。母親轉身進了內室，一整天沒出來。
 	set home_clan_land = "lost"

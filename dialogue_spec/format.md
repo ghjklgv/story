@@ -180,11 +180,13 @@ else:
 | 呼叫 | 用途 |
 |---|---|
 | `do Game.start_battle("戰鬥ID")` | 進入戰鬥 |
-| `do Game.advance_time("單位", 數量)` | 推進遊戲時間 |
+| `do Game.advance_time("單位", 數量)` | 推進遊戲時間；單位為 `"ke"`（刻）、`"shichen"`（時辰）、`"day"`、`"month"` |
 | `do Game.schedule_event("事件ID", "時間")` | 排程後續事件（連鎖） |
 | `do Game.spread_rumor("傳聞ID")` | 散布傳聞 |
 | `do Game.send_letter("書信ID", "延遲")` | 寄送家書或書信 |
 | `do Game.record("江湖錄條目ID")` | 寫入江湖錄 |
+| `Game.knows("角色ID", "消息ID")` | 某角色知道某消息到什麼程度：`"none"`／`"rumor"`／`"truth"`；角色ID 填 `player` 為主角（設計總綱 2.8） |
+| `do Game.learn("角色ID", "消息ID", "版本")` | 讓某角色得知某消息，版本為 `"rumor"` 或 `"truth"`；主角得知時同步更新人物簿與風聲頁 |
 | `do Game.trigger_insight("頓悟ID")` | 進入頓悟演出 |
 | `do Game.achieve("成就ID")` | 達成成就；白銀成就會詢問玩家是否結束遊戲 |
 | `do Game.npc_line(角色ID, "欄位")` | 通用行動模板中取用角色台詞（角色卡第 12 節）；無則用模板通用台詞 |
@@ -202,6 +204,8 @@ else:
 | `do Game.choose_sect_for_route()` | 開啟選擇宗門的介面，結果寫入 `player_route_target` |
 | `do Game.start_route("路線")` | 序章結束，進入成年後的路線 |
 | `do Game.resolve_prologue("選擇")` | 序章終局結算：依序章累積狀態與終局選擇，決定家人遭遇與槐里狀態 |
+| `Game.at("地點ID")` | 主角此刻是否在某地點（含所在時辰），回傳 bool；用於「人要在場才發生」的事件 |
+| `do Game.prologue_review()` | 序章結尾回顧「你成了什麼樣的人」，並使悟性、先天根骨定型（設計總綱 0.3；`bible/prologue.md` 第 5 節） |
 
 新增系統呼叫須先在本表登記。
 

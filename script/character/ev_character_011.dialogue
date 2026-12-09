@@ -1,0 +1,53 @@
+# event: ev_character_011
+# location: loc_huaili
+# characters: player, npc_yan_gengfu
+# purpose: 夜雨樓引子晏更夫；夜裡跟蹤更夫走完全程（極隱藏）
+# status: L2
+
+~ start
+
+narrator: [bgm=night_village]子時。梆子聲從巷口過去，比平常快了一些。
+narrator: 新來的更夫姓晏，白天睡覺，夜裡巡街。來了四年，誰也沒看清過他的臉。
+- 悄悄跟上去。
+	=> follow
+- 回去睡覺。
+	=> END
+
+~ follow
+
+narrator: 梆子聲過了老槐樹，過了渡口，忽然停了。
+narrator: 巷子盡頭，空無一人。只有梆子靠在牆根。
+if stat_minjie >= 60 and trait_temper <= 0:
+	=> on_roof
+narrator: {{player_given}}在巷口等到雞叫，更夫沒有回來。
+narrator: 第二天，縣城傳來消息：昨夜縣裡死了一個收租的師爺，屋裡沒丟東西，人是在睡夢中沒的。
+set flag_gengfu_absent_seen = true
+set flag_ev_character_011_done = true
+=> END
+
+~ on_roof
+
+narrator: 牆頭的瓦響了一下，很輕。{{player_given}}抬頭，看見一個影子從屋脊上滑下來，落地沒有聲音。
+narrator: 是更夫。他手裡沒有刀，袖口濕了一塊，顏色比夜還深。
+npc_yan_gengfu: [expr=冷]……
+narrator: 他看了{{player_given}}很久。久到{{player_given}}以為自己會死。
+npc_yan_gengfu: [expr=冷]不殺婦孺。
+narrator: 他撿起梆子，敲了一聲。三更。
+npc_yan_gengfu: 你什麼也沒看見。
+- 點頭。
+	set ws_gengfu_secret = "kept"
+	do Game.make_promise("prm_gengfu_secret", "")
+	set trait_heart += 5
+- 「你殺了誰？」
+	npc_yan_gengfu: [expr=冷]一個該死的人。也可能不該死。不是我說了算。
+	set ws_gengfu_secret = "asked"
+	set stat_jianghu += 15
+- 天亮後去縣裡告發。
+	set ws_gengfu_secret = "told"
+	set trait_order -= 5
+	narrator: 差役來搜的時候，更夫的屋子裡只剩一副梆子。
+	narrator: 那之後，槐里換了一個更夫。可是半夜醒來，牆外偶爾還是會有腳步聲。
+set flag_followed_gengfu = true
+set stat_jianghu += 20
+set flag_ev_character_011_done = true
+=> END

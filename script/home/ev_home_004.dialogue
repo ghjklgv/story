@@ -1,0 +1,131 @@
+# event: ev_home_004
+# location: loc_huaili
+# characters: player, npc_helan_shuo, zheng-shouzhuo, zhou-shi, npc_yan_gengfu
+# purpose: 柴房之謎的開端；教學：夜裡的時辰、承諾
+# status: L2
+
+~ start
+
+if player_sect != "none":
+	=> away
+narrator: [bgm=winter_night]元年，冬。第一場大雪下了三天。
+narrator: 子時，柴房那邊傳來一聲悶響，像是一捆柴倒了。
+- 披上衣服，提燈去看。
+	=> shed
+- 叫醒爹。
+	=> father
+- 縮回被窩。
+	=> sleep
+
+~ shed
+
+narrator: [sfx=door_creak]柴房門虛掩著。燈一照，柴堆後面縮著一個人。
+narrator: 是春天在老槐樹下問路的那個胡人。皮襖上全是凍住的血，嘴唇發紫。
+if flag_told_helan_han:
+	npc_helan_shuo: [expr=喘]……是你。你說過，打鐵的韓……我沒找到他。追我的人，先找到了我。
+else:
+	npc_helan_shuo: [expr=警覺]別喊。……我不害你。
+npc_helan_shuo: 我叫賀蘭朔。讓我躲幾天，不要告訴任何人。
+npc_helan_shuo: 等我能走了，你替我去找那個打鐵的韓，說「沙河堡的賀蘭朔，來還債」。
+- 「好，我不說。」
+	do Game.make_promise("prm_helan_secret", "")
+	set ws_helan_fate = "hidden"
+	set trait_heart -= 5
+	=> hide_days
+- 「我去叫我爹，他會幫你。」
+	=> father
+- 退出去，天亮後去縣裡報官。
+	set ws_helan_fate = "officers"
+	set trait_order -= 5
+	=> officers
+
+~ hide_days
+
+narrator: 接下來幾天，{{player_given}}每天從灶上偷留一個饅頭，夜裡送進柴房。
+- 再去藥鋪，偷偷買一包金瘡藥。 [if money >= 50]
+	set money -= 50
+	set flag_helan_medicine = true
+	narrator: 藥鋪掌櫃多看了兩眼：小孩子買金瘡藥做什麼？
+- 只送吃的。
+narrator: 第五天夜裡，雪停了。巡夜的梆子聲從巷口經過。
+narrator: 新來的更夫走得很慢，在鄭家牆外停了一停，才又敲著梆子走遠。
+if flag_helan_medicine:
+	npc_helan_shuo: [expr=平靜]你這孩子……好。我多說幾句。
+	npc_helan_shuo: 十年前，我跟著一夥「馬賊」破了隴右一座城，叫沙河堡。那不是馬賊。下令的人，現在坐在河北。
+	npc_helan_shuo: 他要把當年的人一個一個清乾淨。我逃出來，是要把一樣東西交給守過那座城的人。
+	set flag_helan_told_more = true
+	do Game.learn("player", "info_shahe_massacre", "rumor")
+else:
+	npc_helan_shuo: [expr=平靜]……十年前的事，你不懂。找到打鐵的韓，他懂。
+=> death
+
+~ father
+
+narrator: 父親看了一眼柴堆後面的人，又看了一眼{{player_given}}，什麼也沒問。
+zheng-shouzhuo: [expr=憂心]先抬進屋。燒水。
+zhou-shi: [expr=精明]……來路不明的人，你也敢往家裡抬。
+zheng-shouzhuo: [expr=溫和]見死不救，讀那麼多書做什麼。
+set ws_helan_fate = "told_father"
+set aff_zheng_shouzhuo += 5
+narrator: 胡人在廂房躺了兩天。第三天清晨，他自己走回了柴房，說：不能連累你們。
+=> death
+
+~ officers
+
+narrator: 第二天中午，兩個差役踩著雪來了，把柴房裡的人拖上了板車。
+narrator: 那人一路沒出聲，只在經過{{player_given}}身邊時看了一眼。
+narrator: 三天後，縣裡傳出消息：那胡人死在牢裡，說是凍死的。
+set ws_helan_fate = "officers"
+=> after_death
+
+~ sleep
+
+narrator: 天亮時，雪地上有一串腳印通到柴房。
+narrator: 柴堆後面躺著一個人，已經凍硬了。
+set ws_helan_fate = "frozen"
+=> after_death
+
+~ death
+
+narrator: [bgm=grief]那天夜裡，柴房裡再沒有聲音。
+narrator: 天亮時，賀蘭朔靠著柴堆坐著，眼睛半睜，手還按在胸口。
+if ws_helan_fate == "hidden":
+	narrator: 他死前把一樣東西塞進了最底下那捆柴裡，指了指，又指了指北邊。
+	=> find
+else:
+	narrator: 父親報了里正，草草葬在了鎮外的亂墳崗。
+	=> find_maybe
+
+~ find
+
+narrator: 柴堆最底下，是一塊狼頭銅牌，和一個巴掌大的油布包。
+do Game.give_item("item_misc_langtou_pai", 1)
+do Game.give_item("item_misc_half_order_a", 1)
+set flag_proof_half = true
+narrator: 油布包裡是半張紙，上面蓋著一方紅印，字一個也認不得。
+=> after_death
+
+~ find_maybe
+
+- 再去柴房翻一翻。
+	narrator: 最底下那捆柴裡，摸到一塊冰涼的銅牌，和一個油布包。
+	do Game.give_item("item_misc_langtou_pai", 1)
+	do Game.give_item("item_misc_half_order_a", 1)
+	set flag_proof_half = true
+- 不去了。
+	set flag_oilcloth_at_home = true
+=> after_death
+
+~ after_death
+
+narrator: 那之後，鎮上的更夫天天從鄭家牆外經過。
+narrator: 有時候半夜醒來，梆子聲就停在牆外，很久才走。
+set flag_ev_home_004_done = true
+=> END
+
+~ away
+
+set ws_helan_fate = "frozen"
+set flag_oilcloth_at_home = true
+set flag_ev_home_004_done = true
+=> END

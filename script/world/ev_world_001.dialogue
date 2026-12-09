@@ -17,6 +17,7 @@ narrator: [sfx=footsteps]石頭扛著一個空米袋從門口經過，一眼也�
 shi-tou: [expr=挑釁]看什麼看。
 narrator: 父母都轉頭看向{{player_given}}。
 - 「爹，開倉吧。」
+	set mem_zheng_shouzhuo_open_granary = true
 	set home_granary_choice = "open"
 	set trait_mercy -= 10
 	set trait_heart -= 5

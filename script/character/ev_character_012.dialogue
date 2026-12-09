@@ -1,0 +1,92 @@
+# event: ev_character_012
+# location: loc_huaili
+# characters: player, npc_ya_heshang, npc_bandit
+# purpose: 五台宗引子啞和尚；破廟施粥
+# status: L2
+
+~ start
+
+narrator: [bgm=snow_temple]第三年冬。流民散了一半，鎮外破廟裡還收著十來個孩子。
+narrator: 第三次在雪後來到破廟，那個老和尚終於從佛像後面走了出來。
+narrator: 他不說話，只比手勢：指指鍋，指指孩子，搖搖頭。鍋裡只剩半鍋米湯。
+- 回家扛半袋米來。
+	set trait_heart -= 5
+	set home_granary -= 5
+	set flag_monk_porridge = true
+	narrator: 老和尚雙手合十，對著{{player_given}}深深一拜。
+	=> raid
+- 去鎮上挨家挨戶討。
+	set trait_heart -= 3
+	set home_renwang += 5
+	set flag_monk_porridge = true
+	narrator: 討了一天，討回一斗雜糧，還有一身冷眼。
+	=> raid
+- 看看就走。
+	set flag_ev_character_012_done = true
+	=> END
+
+~ raid
+
+narrator: [sfx=door_kick]那天傍晚，三個背刀的漢子踹開了廟門，頭上包著綠巾。
+npc_bandit: [expr=smile]老禿驢，糧呢？山上的兄弟也要過冬。
+narrator: 老和尚盤腿坐在米袋前面，一動不動。一個漢子抬腳就踹。他不躲，也不還手。
+- 衝上去攔。
+	=> fight
+- 跑回鎮上叫人。
+	narrator: 等{{player_given}}帶著人趕回來，米袋已經空了。老和尚嘴角帶血，仍坐在原地。
+	set flag_ev_character_012_done = true
+	=> END
+
+~ fight
+
+do Game.start_battle("bt_temple_raid")
+if Game.battle_result() == "win":
+	=> win
+else:
+	=> lose
+
+~ win
+
+narrator: 最後一個漢子被打倒在雪地裡，刀掉在一邊。
+- 撿起他的刀。
+	=> kill_choice
+- 叫他們滾。
+	set trait_mercy -= 10
+	set mem_ya_heshang_spared = true
+	narrator: 三個人連滾帶爬出了廟門。
+	narrator: 老和尚站起來，走到{{player_given}}面前，伸手在{{p_he}}額頭上輕輕按了一下。
+	narrator: 那一按，像是有一股暖流從頭頂一直走到腳底。
+	set stat_yizhi += 5
+	set stat_gengu_xian += 3
+	set flag_monk_approved = true
+	set flag_ev_character_012_done = true
+	=> END
+
+~ kill_choice
+
+- 一刀下去。
+	set trait_mercy += 15
+	narrator: 雪地上紅了一片。
+	narrator: 老和尚閉上眼睛，搖了搖頭，轉身回了佛像後面。從那以後，再去破廟，都找不到他。
+	set flag_monk_turned_away = true
+	set flag_ev_character_012_done = true
+	=> END
+- 把刀扔進雪堆，放他們走。
+	set trait_mercy -= 10
+	set mem_ya_heshang_spared = true
+	narrator: 老和尚站起來，走到{{player_given}}面前，伸手在{{p_he}}額頭上輕輕按了一下。
+	set stat_yizhi += 5
+	set stat_gengu_xian += 3
+	set flag_monk_approved = true
+	set flag_ev_character_012_done = true
+	=> END
+
+~ lose
+
+narrator: {{player_given}}被一腳踹翻在地。刀背抬起來的時候，老和尚動了。
+narrator: [sfx=palm_strike]他只出了一掌。三個漢子像被風捲走的乾草，摔出廟門外。
+narrator: 老和尚又坐回米袋前面，比了個手勢：別說出去。
+set flag_monk_seen = true
+set stat_jianghu += 20
+set flag_ev_character_012_done = true
+=> END

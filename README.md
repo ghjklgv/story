@@ -18,6 +18,7 @@
 |---|---|
 | [design/design-bible.md](design/design-bible.md) | 設計總綱：所有設計規則與待決事項 |
 | [design/combat.md](design/combat.md) | 戰鬥系統 |
+| [design/art-style.md](design/art-style.md) | 美術與立繪設定指南（風格 A 定案、四段式提示詞規範） |
 | [design/data-architecture.md](design/data-architecture.md) | 數據架構總覽：世界、勢力、角色、武學、事件、劇本的資料結構與 ID |
 | [CLAUDE.md](CLAUDE.md) | 寫作規則與流程 |
 | [bible/overview.md](bible/overview.md) | 已確定的基本設定 |

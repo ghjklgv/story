@@ -31,15 +31,17 @@
 | `stat_qixue` | int | 0～上限 | 上限 | 氣血；上限依根骨、力量由程式計算 |
 | `stat_shangshi` | int | 0～3 | 0 | 傷勢：0 無傷、1 輕傷、2 重傷、3 垂危 |
 | `stat_shouyuan` | int | — | 約 60 | 壽元 |
+| `stat_pilao` | int | 0～100 | 0 | 疲勞；由系統依行動與休息增減 |
+| `time_shichen` | enum | 子～亥 | 依開局 | 現在時辰，只讀 |
 | `rep_勢力ID` | int | -300～300 | 0 | 各勢力對主角的聲望 |
 | `stat_jianghu` | int | 0～999 | 0（序章中可能調整） | 江湖閱歷 |
 | `stat_liliang` | int | 1～999 | 開局擲骰＋問答＋喜好 | 力量 |
 | `stat_minjie` | int | 1～999 | 開局擲骰＋問答＋喜好 | 敏捷 |
-| `stat_gengu_xian` | int | 1～999 | 開局擲骰＋問答＋喜好 | 先天根骨 |
+| `stat_gengu_xian` | int | 1～999 | 開局小幅隨機＋問答＋喜好；序章成形 | 先天根骨，16 歲定型 |
 | `stat_gengu_hou` | int | 0～上限 | 0 | 後天根骨，上限由先天根骨決定 |
 | `stat_gengu` | int | — | 程式計算 | 總根骨（先天＋後天），只讀 |
 | `stat_yizhi` | int | 1～100 | 開局擲骰＋問答＋喜好 | 意志 |
-| `stat_wuxing` | int | 1～100 | 開局擲骰＋問答＋喜好 | 悟性（天生） |
+| `stat_wuxing` | int | 1～100 | 開局小幅隨機＋問答＋喜好；序章成形 | 悟性，16 歲定型 |
 | `stat_neili_yang` | int | 0～上限 | 0 | 陽剛內力 |
 | `stat_neili_yin` | int | 0～上限 | 0 | 陰柔內力 |
 | `stat_neili_he` | int | 0～上限 | 0 | 陰陽融合內力 |
@@ -60,6 +62,9 @@
 | `skill_qishu` | int | 1～999 | 依序章 | 騎術 |
 | `skill_shuixing` | int | 1～999 | 依序章 | 水性 |
 | `skill_pengren` | int | 1～999 | 依序章 | 烹飪 |
+| `rank_tian` | int | 0～100 | 程式計算 | 天榜名次，0 為未上榜，只讀 |
+| `rank_qianlong` | int | 0～50 | 程式計算 | 潛龍榜名次（男主角，30 歲以下），只讀 |
+| `rank_qifeng` | int | 0～50 | 程式計算 | 棲鳳榜名次（女主角，30 歲以下），只讀 |
 | `dominant_trait` | enum | `"軸名+"`／`"軸名-"`／`"none"` | 程式計算 | 最突出的性格軸 |
 
 ## 登記表
@@ -130,13 +135,88 @@
 | `flag_ev_character_005_done` | bool | false | ev_character_005 | — | 事件完成 |
 | `flag_ev_world_004_done` | bool | false | ev_world_004 | — | 事件完成 |
 
+| `flag_home_visit` | bool | false | 系統：宗門弟子獲准下山（`Game.request_leave`、`Game.leave_granted`）並人在槐里期間為 true，離開槐里即為 false | ev_home_002 | 主角正在回鄉探親；序章在宗門時，家中事件依此決定親歷或改為家書 |
+| `flag_gifted_pending` | bool | false | ev_sect_001 | ev_sect_001 | 天賦出眾、等宗門高層上門 |
+| `flag_got_pingan` | bool | false | ev_sect_001、ev_sect_002、ev_home_003 | ev_home_003 | 已收到小妹的平安符，避免重複給予 |
+| `aff_zheng_shouzhuo` | int | 見角色卡 | ev_home_001、ev_home_002、ev_sect_001、ev_world_001、ev_world_004、rum_003 | 成年後 | 父親對主角的好感 |
+| `aff_zhou_shi` | int | 見角色卡 | ev_sect_001、ev_world_001、ev_world_003、ev_world_004 | 成年後 | 母親對主角的好感 |
+| `aff_zheng_he` | int | 見角色卡 | ev_sect_002、ev_world_004 | 成年後 | 小妹對主角的好感 |
+| `aff_han_jin` | int | 見角色卡 | ev_character_002、ev_character_003 | ev_character_002 | 韓燼對主角的好感 |
+| `res_han_jin` | int | 見角色卡 | ev_character_002、ev_character_003、ev_world_004 | ev_character_003 | 韓燼對主角的敬重 |
+| `en_han_jin` | int | 0 | ev_character_004 | 成年後 | 韓燼欠主角的恩 |
+| `aff_shi_tou` | int | 見角色卡 | ev_character_001、ev_character_005、ev_sect_001、ev_world_001 | ev_character_005 | 石頭對主角的好感 |
+| `res_shi_tou` | int | 見角色卡 | ev_character_001 | 成年後 | 石頭對主角的敬重 |
+| `chou_shi_tou` | int | 0 | ev_character_001 | ev_character_005 | 石頭對主角的仇 |
+| `en_shi_tou` | int | 0 | ev_character_005、ev_world_001 | 成年後 | 石頭欠主角的恩 |
+
+| `flag_told_helan_han` | bool | false | ev_home_001 | ev_home_004 | 開蒙傍晚告訴胡人鐵匠鋪在哪 |
+| `flag_helan_medicine` | bool | false | ev_home_004 | ev_home_004 | 替賀蘭朔買了金瘡藥 |
+| `flag_helan_told_more` | bool | false | ev_home_004 | 成年後 | 賀蘭朔說出沙河堡 |
+| `flag_oilcloth_at_home` | bool | false | ev_home_004、ev_character_008 | ev_character_008 | 油布包留在家裡未被主角拿到（在宗門或沒去翻） |
+| `flag_proof_half` | bool | false | ev_home_004、ev_world_006 | ev_character_008、ev_character_014、ev_world_004、ev_world_006 | 持有半張軍令 |
+| `flag_proof_full` | bool | false | ev_world_006 | ev_world_004 | 持有完整軍令與假家書 |
+| `flag_kept_fake_letter` | bool | false | ev_world_006 | ev_world_004 | 荒廟交出軍令，但晏更夫留下假家書 |
+| `flag_han_knows_shahe` | bool | false | ev_character_008 | ev_world_006 | 韓燼得知屠沙河堡的是拓跋烈 |
+| `flag_han_saw_letter` | bool | false | ev_world_004 | 成年後韓燼線 | 韓燼看過假家書 |
+| `flag_pei_copied` | bool | false | ev_character_008 | 成年後睚眥鎮線 | 裴相公讀過並記下軍令 |
+| `flag_met_pei` | bool | false | ev_character_014 | ev_character_008、ev_world_004 | 結識裴相公 |
+| `flag_met_zhong` | bool | false | ev_character_010 | ev_world_004、ev_home_003 | 結識鍾先生（鎮岳司門路） |
+| `flag_tan_read_three` | bool | false | ev_character_007 | ev_character_007 | 讓談瞎子算過命 |
+| `flag_tan_prophecy` | bool | false | ev_character_007 | ev_character_007 | 聽到溺水預言 |
+| `flag_tan_challenged` | bool | false | ev_character_007 | 成年後衡山線 | 對談瞎子說要去救 |
+| `flag_tan_warning` | bool | false | ev_character_007 | ev_world_004、序章結算 | 談瞎子算出第八年大劫，家裡預作準備 |
+| `flag_ev_character_007_seen` | bool | false | ev_character_007 | — | 第一次到算命攤 |
+| `flag_monk_porridge` | bool | false | ev_character_012 | 成年後五台線 | 幫啞和尚施粥 |
+| `flag_monk_approved` | bool | false | ev_character_012、ev_world_005 | ev_world_005、成年後五台線 | 啞和尚認可主角（擊敗不殺） |
+| `flag_monk_turned_away` | bool | false | ev_character_012、ev_world_005 | ev_world_005、成年後五台線 | 啞和尚因主角殺人而離去 |
+| `flag_monk_seen` | bool | false | ev_character_012 | ev_world_005 | 見過啞和尚出手 |
+| `flag_followed_gengfu` | bool | false | ev_character_011 | 成年後夜雨樓線 | 跟蹤更夫走完全程 |
+| `flag_gengfu_absent_seen` | bool | false | ev_character_011 | 成年後 | 發現更夫夜裡不在巡街路上 |
+| `flag_dajiao_bridge` | bool | false | ev_character_009 | ev_home_002、ev_world_004、序章結算 | 幫大腳修過橋 |
+| `flag_dajiao_tianzhu` | bool | false | ev_character_009 | ev_home_003 | 大腳指引主角去天柱山 |
+| `flag_steward_grudge` | bool | false | ev_home_002 | 成年後桑梓莊線 | 宗家管事記仇 |
+| `flag_got_lvjin` | bool | false | ev_world_005 | ev_world_004、ev_world_006、序章結算 | 得到樊三的綠巾 |
+| `flag_foothill_asked` | bool | false | ev_world_005 | ev_world_004 | 逼問出綠林借糧計畫 |
+| `flag_fan_saved_temple` | bool | false | ev_world_006 | 成年後綠林線 | 樊三在荒廟逼退更夫 |
+| `flag_wei_held` | bool | false | ev_world_004 | ev_home_003、序章結算 | 縣尉守住北路口 |
+| `mem_ya_heshang_spared` | bool | false | ev_character_012 | 成年後五台線 | 啞和尚記得主角擊敗不殺 |
+| `ws_helan_fate` | enum | none | ev_home_004 | ev_character_014 | 賀蘭朔：hidden／told_father／officers／frozen |
+| `ws_order_reader` | enum | none | ev_character_008 | 成年後 | 誰讀懂了軍令：yan／pei／han／sect／self |
+| `ws_maliu` | enum | none | ev_character_006 | 成年後飛燕幫線 | 麻六：missed／ignored／lectured／let_go／apprentice／failed／reported |
+| `ws_drown_saved` | bool | false | ev_character_007 | 成年後衡山線 | 周家小兒子是否得救 |
+| `ws_bridge` | enum | none | ev_character_009 | ev_home_002 | 修橋：negotiated／forced／paid |
+| `ws_zhong_asked` | enum | none | ev_character_010 | 成年後鎮岳司線 | 鍾先生打聽老韓：plain／lied／told／exposed |
+| `ws_gengfu_secret` | enum | none | ev_character_011 | ev_world_006 | 更夫的秘密：kept／asked／told |
+| `ws_gengfu_quit` | bool | false | ev_world_006 | 成年後夜雨樓線 | 晏更夫不接荒廟這一單 |
+| `ws_yan_petition` | enum | none | ev_character_013 | ev_character_008、ev_world_004 | 狀子：delivered／sold |
+| `ws_pei_message` | enum | none | ev_character_014 | 成年後雲夢線 | 傳話：meddled／honest／refused |
+| `ws_foothill` | enum | none | ev_world_005 | ev_world_006、序章結算 | 山腳：fan_passed／paid／spared／killed／robbed／avoided |
+| `flag_ev_character_006_done` | bool | false | ev_character_006 | — | 事件完成 |
+| `flag_ev_character_007_done` | bool | false | ev_character_007 | — | 事件完成 |
+| `flag_ev_character_008_done` | bool | false | ev_character_008 | — | 事件完成 |
+| `flag_ev_character_009_done` | bool | false | ev_character_009 | — | 事件完成 |
+| `flag_ev_character_010_done` | bool | false | ev_character_010 | — | 事件完成 |
+| `flag_ev_character_011_done` | bool | false | ev_character_011 | — | 事件完成 |
+| `flag_ev_character_012_done` | bool | false | ev_character_012 | — | 事件完成 |
+| `flag_ev_character_013_done` | bool | false | ev_character_013 | — | 事件完成 |
+| `flag_ev_character_014_done` | bool | false | ev_character_014 | — | 事件完成 |
+| `flag_ev_home_004_done` | bool | false | ev_home_004 | — | 事件完成 |
+| `flag_ev_world_005_done` | bool | false | ev_world_005 | — | 事件完成 |
+| `flag_ev_world_006_done` | bool | false | ev_world_006 | — | 事件完成 |
+| `flag_sect_knows_shahe` | bool | false | ev_character_008 | 成年後宗門路線 | 宗門師長讀過軍令（宗門線） |
+| `flag_letter_doubt` | bool | false | ltr_home_001 | 成年後 | 看出家書「安好」兩字描過 |
+| `flag_ltr_home_001_read` | bool | false | ltr_home_001 | — | 讀過入門後第一封家書 |
+| `flag_ltr_player_warn_001_read` | bool | false | ltr_player_warn_001 | — | 收到父親回信 |
+| `mem_zheng_shouzhuo_open_granary` | bool | false | ev_world_001 | 成年後家人台詞 | 父親記得主角勸他開倉 |
+| `mem_zhou_shi_first_letter` | bool | false | ltr_player_warn_001 | 成年後家人台詞 | 母親記得主角頭一回寫信回家 |
+| `mem_zheng_he_kite_promise` | bool | false | ev_home_001 | 成年後小妹台詞 | 小妹記得主角答應補風箏 |
 ## 系統呼叫 ID
 
 | ID | 類型 | 使用事件 | 說明 |
 |---|---|---|---|
-| `bt_shitou_final` | 戰鬥 | ev_character_001 | 序章簡易徒手戰：與石頭了結一架 |
+| `bt_shitou_final` | 戰鬥 | ev_character_001 | 序章第一場完整戰鬥教學：廟會擂台與石頭了結一架（看破意圖、拆招、破綻） |
 | `bt_huaili_gate` | 戰鬥 | ev_world_004 | 與韓燼守槐里鎮口 |
-| `bt_shitou_01` | 戰鬥 | 小任務「和石頭打架」 | 序章教學：意圖、出招、氣勢（`bible/prologue.md` 5.3） |
+| `bt_shitou_01` | 戰鬥 | 小任務「和石頭打架」 | 序章教學：意圖、出招、氣勢（`bible/prologue.md` 7.3） |
 | `bt_shitou_02` | 戰鬥 | 小任務「和石頭打架」 | 序章教學：拆招、動搖、破綻 |
 | `bt_shitou_03` | 戰鬥 | 小任務「和石頭打架」 | 序章教學：虛招、決鬥身位 |
 | `bt_father_spar` | 戰鬥 | 練武活動（待建事件） | 序章教學：招架三條件 |
@@ -149,3 +229,14 @@
 | `ev_home_003` | 事件 | ev_world_004 | 十六歲：成年，決定去向 |
 | `item_han_jin_blade` | 物品 | ev_home_003 | 韓燼戰死後留下的刀 |
 | `ev_insight_001` | 事件（待建） | 序章結算 | 韓燼守槐里頓悟孤城萬仞 |
+| `bt_temple_raid` | 戰鬥 | ev_character_012 | 破廟護糧：三名綠林嘍囉 |
+| `bt_foothill_formation` | 戰鬥 | ev_world_005 | 山腳攔路：五名綠林嘍囉結陣，吹哨者為陣眼（結陣教學） |
+| `prm_sister_kite` | 承諾 | ev_home_001 | 答應小妹補風箏（承諾教學） |
+| `prm_helan_secret` | 承諾 | ev_home_004 | 答應賀蘭朔保密 |
+| `prm_maliu_bet` | 承諾 | ev_character_006 | 和麻六打賭 |
+| `prm_gengfu_secret` | 承諾 | ev_character_011 | 答應更夫什麼也沒看見 |
+| `item_misc_langtou_pai` | 物品 | ev_home_004 | 狼頭銅牌 |
+| `item_misc_half_order_a` | 物品 | ev_home_004 | 半張軍令（柴房） |
+| `item_misc_half_order_b` | 物品 | ev_world_006 | 另半張軍令（荒廟） |
+| `item_misc_fake_letter` | 物品 | ev_world_006 | 假家書 |
+| `item_acc_lvjin` | 物品 | ev_world_005 | 樊三的綠巾 |

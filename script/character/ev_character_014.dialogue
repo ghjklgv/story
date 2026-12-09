@@ -1,0 +1,81 @@
+# event: ev_character_014
+# location: loc_linhuan
+# characters: player, npc_pei_xianggong
+# purpose: 雲夢宗引子裴相公；下棋、傳話；他是睚眥鎮的探子，也是柴房線的對手
+# status: L2
+
+~ start
+
+narrator: [bgm=teahouse]第四年。臨渙縣城的茶館，角落裡總坐著一個落魄書生，一個人擺棋。
+narrator: 第三次經過他的桌子，他抬起頭。
+npc_pei_xianggong: [expr=smile]看了三回了。坐下，殺一盤。輸了不收你錢，贏了我請你吃茶。
+- 坐下。
+	=> chess
+- 「我不會下棋。」
+	npc_pei_xianggong: [expr=smile]不會才好教。
+	=> chess
+
+~ chess
+
+narrator: 一盤棋下了半個時辰。他每一步都下得很慢，像是在等{{player_given}}犯錯。
+if stat_wuxing >= 45 or trait_guile >= 30:
+	narrator: 下到收官，竟和了。
+	npc_pei_xianggong: [expr=smile]有意思。
+	set stat_wuxing += 2
+else:
+	narrator: 輸得很乾淨。
+	npc_pei_xianggong: [expr=smile]輸得不難看。
+set flag_met_pei = true
+npc_pei_xianggong: 我託你一件事。城東張家和城西李家為了一條水渠吵了三年。你替我給兩家各帶一句話。
+npc_pei_xianggong: 跟張家說，李家要去州裡告他。跟李家說，張家要先動手掘渠。
+- 照他說的帶話。
+	=> meddle
+- 「這不是挑撥嗎？」
+	npc_pei_xianggong: [expr=smile]挑撥？你等著看。
+	- 還是照帶。
+		=> meddle
+	- 不帶。
+		=> refuse
+- 帶話，但改成實話：兩家都想把渠修好。
+	=> honest
+
+~ meddle
+
+narrator: 話帶到了。第二天兩家的家丁在渠邊對峙，差點打起來。
+narrator: 第三天，縣裡出面，兩家各出一半的錢，把渠修了。
+npc_pei_xianggong: [expr=smile]你看，吵三年不如怕三天。人怕了，才肯讓。
+set ws_pei_message = "meddled"
+set trait_guile += 10
+set stat_jianghu += 15
+=> after
+
+~ honest
+
+narrator: 兩家聽了，各自哼了一聲，什麼也沒做。渠還是爛著。
+npc_pei_xianggong: [expr=smile]說實話是好事。只是實話，常常沒用。
+set ws_pei_message = "honest"
+set trait_guile -= 10
+=> after
+
+~ refuse
+
+npc_pei_xianggong: [expr=smile]也好。
+narrator: 第二天，他自己去了。第三天，渠修好了。
+set ws_pei_message = "refused"
+set trait_guile -= 5
+=> after
+
+~ after
+
+if flag_proof_half or ws_helan_fate == "hidden" or ws_helan_fate == "told_father":
+	npc_pei_xianggong: [expr=smile]對了。前年冬天，你們槐里是不是死了個胡人？
+	- 「是。凍死的。」
+		set trait_guile += 3
+	- 「不知道。」
+		set trait_guile += 3
+	- 「你怎麼知道？」
+		npc_pei_xianggong: [expr=smile]茶館裡，什麼話都聽得到。
+	narrator: 他低頭落了一子，沒再問。
+	do Game.learn("npc_pei_xianggong", "info_helan_chased", "rumor")
+set flag_ev_character_014_done = true
+=> END

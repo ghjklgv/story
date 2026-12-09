@@ -1,0 +1,69 @@
+# event: ev_character_010
+# location: loc_huaili
+# characters: player, npc_zhong_xiansheng, han-jin
+# purpose: 鎮岳司引子鍾先生；打聽韓燼；接 mem_han_jin_kept_secret
+# status: L2
+
+~ start
+
+narrator: [bgm=inn_day]第四年春。客棧住進一個賣布的外鄉人，姓鍾，總拿著一本小冊子記東西。
+narrator: 他賣布不怎麼吆喝，倒是常在鐵匠鋪對面的茶攤坐一下午。
+if stat_jianghu >= 120:
+	narrator: 他的布挑子很新，扁擔卻磨得發亮。賣布的人，手上沒有剪刀繭。
+if player_gender == "female":
+	npc_zhong_xiansheng: [expr=和氣]小姑娘，坐。請你吃碗茶。
+else:
+	npc_zhong_xiansheng: [expr=和氣]小兄弟，坐。請你吃碗茶。
+npc_zhong_xiansheng: 對面那個打鐵的老韓，在你們這裡住了多少年了？聽說他的手藝，不像鄉下鐵匠。
+- 「十來年吧。他打的鋤頭好使。」
+	set ws_zhong_asked = "plain"
+	npc_zhong_xiansheng: [expr=和氣]只會打鋤頭？
+	- 「只會打鋤頭。」
+		=> lie
+	- 「前年他一棍子打斷了一個山賊的手。」 [if flag_ev_character_002_done]
+		=> tell
+- 「你為什麼問他？」
+	set trait_guile += 3
+	npc_zhong_xiansheng: [expr=和氣]賣布的，順口問問。
+	narrator: 他在冊子上寫了一筆。
+	=> leave
+- 「你不是賣布的。」 [if stat_jianghu >= 120]
+	=> expose
+
+~ lie
+
+set trait_guile += 5
+set aff_han_jin += 10
+set ws_zhong_asked = "lied"
+npc_zhong_xiansheng: [expr=和氣]……好，好。
+narrator: 他在冊子上寫了一筆。第二天，鍾先生退了房，往北走了。
+=> leave
+
+~ tell
+
+set ws_zhong_asked = "told"
+set flag_told_on_han = true
+set aff_han_jin -= 10
+npc_zhong_xiansheng: [expr=和氣]一棍子？了不起。
+narrator: 他把這句話一字一字記進冊子裡，付了茶錢。
+do Game.learn("npc_zhong_xiansheng", "info_han_jin_identity", "rumor")
+=> leave
+
+~ expose
+
+npc_zhong_xiansheng: [expr=笑]……眼睛不錯。
+narrator: 他把冊子合上，從懷裡露出一角腰牌：一座山的形狀，壓著一個「鎮」字。
+npc_zhong_xiansheng: 鎮岳司，鍾離硯。我不是來抓人的，是來看人的。
+npc_zhong_xiansheng: 你若哪天想吃公家飯，到宿州分司報我的名字。
+set ws_zhong_asked = "exposed"
+set flag_met_zhong = true
+set stat_jianghu += 20
+=> leave
+
+~ leave
+
+if ws_zhong_asked != "exposed":
+	set flag_met_zhong = true
+narrator: 那天傍晚，鐵匠鋪很早就關了門。
+set flag_ev_character_010_done = true
+=> END

@@ -1,0 +1,112 @@
+# event: ev_world_006
+# location: loc_mangdang_temple
+# characters: player, npc_yan_gengfu, npc_lao_fan
+# purpose: 柴房線：荒廟取得另一半軍令與假家書；教學：被捲入
+# status: L2
+
+~ start
+
+if not flag_proof_half:
+	=> END
+if player_sect != "none" and not flag_home_visit:
+	=> END
+narrator: [bgm=ruined_temple]第七年春。銅牌背面的刻痕，對上了芒碭山腳一座塌了半邊的山神廟。
+narrator: 神像的底座是空的。手伸進去，摸到一個油布包，比柴房那個大一些。
+do Game.give_item("item_misc_half_order_b", 1)
+do Game.give_item("item_misc_fake_letter", 1)
+set flag_proof_full = true
+narrator: 裡面是另外半張軍令，和一封信。信上寫著：妻兒困於西門外，速來。落款是一個女人的名字。
+if flag_han_knows_shahe:
+	narrator: 老韓說過，十七年前那一夜，他接到一封信。
+do Game.learn("player", "info_fake_letter", "truth")
+=> ambush
+
+~ ambush
+
+narrator: [sfx=tile]屋頂的瓦響了一聲。
+narrator: 廟門口站著一個人。灰布短衣，臉色白得像不常見日頭。是槐里的更夫。
+if ws_gengfu_secret == "kept":
+	npc_yan_gengfu: [expr=冷]又是你。
+	npc_yan_gengfu: 你守過一回口。我也守一回規矩。
+npc_yan_gengfu: [expr=冷]東西放下。我不殺婦孺，你走。
+- 把油布包放在地上，退出去。
+	=> hand_over
+- 「這東西害死了一座城。我不給。」
+	=> refuse
+- 轉身從後牆的破洞鑽出去，往山下跑。
+	=> flee
+- 大喊：「樊爺！」 [if flag_got_lvjin or ws_foothill == "spared"]
+	=> call_fan
+
+~ hand_over
+
+narrator: 更夫拾起油布包，看了一眼，收進懷裡。
+if ws_gengfu_secret == "kept":
+	narrator: 他走到門口，停了一下，把其中一張紙扔回地上。
+	npc_yan_gengfu: [expr=冷]雇主要的是軍令。信，不是。
+	set flag_proof_full = false
+	set flag_proof_half = false
+	set flag_kept_fake_letter = true
+	set ws_shahe_proof = "lost"
+else:
+	set flag_proof_full = false
+	set flag_proof_half = false
+	set ws_shahe_proof = "lost"
+set trait_temper -= 5
+=> after
+
+~ refuse
+
+npc_yan_gengfu: [expr=冷]……
+narrator: 他動了。{{player_given}}只看見一道灰影，手腕一麻，油布包已經不在手裡了。
+narrator: 更夫站在三步外，低頭看了一眼紙上的紅印。
+npc_yan_gengfu: [expr=冷]你知道這上面寫的是什麼？
+- 「扮作馬賊，取沙河堡。一座城的人，都死了。」 [if flag_ev_character_008_done]
+	npc_yan_gengfu: [expr=冷]……
+	narrator: 他沉默了很久。然後把油布包扔回{{player_given}}腳下。
+	npc_yan_gengfu: 雇主沒說過這個。這一單，我不接了。
+	set ws_gengfu_quit = true
+	set trait_guile -= 5
+	=> after
+- 「不知道。」
+	narrator: 更夫把油布包收進懷裡，走了。
+	set flag_proof_full = false
+	set flag_proof_half = false
+	set ws_shahe_proof = "lost"
+	=> after
+
+~ flee
+
+if stat_minjie >= 80:
+	narrator: [sfx=running]{{player_given}}滾下山坡，鑽進灌木叢，趴到天黑。
+	narrator: 沒有人追上來。也許是追不上，也許是沒想追。
+	set stat_minjie += 3
+else:
+	narrator: 跑出不到半里，前面的路上站著那個灰衣人。他伸出手。
+	narrator: 油布包交了出去。
+	set flag_proof_full = false
+	set flag_proof_half = false
+	set ws_shahe_proof = "lost"
+=> after
+
+~ call_fan
+
+narrator: [sfx=footsteps]山道上傳來腳步聲。茶棚的樊三提著一把厚背刀，帶著三個兄弟走進廟來。
+npc_lao_fan: [expr=豪爽]誰在老子的山腳下欺負孩子？
+npc_yan_gengfu: [expr=冷]夜雨樓的事。
+npc_lao_fan: [expr=豪爽]夜雨樓的事，出了芒碭山再辦。
+narrator: 更夫看了看樊三，又看了看{{player_given}}，轉身出了廟門。
+set flag_fan_saved_temple = true
+set rep_fac_lulin += 10
+narrator: 樊三瞥了一眼{{player_given}}懷裡的油布包，什麼也沒問。
+npc_lao_fan: 往後別一個人往山裡跑。
+=> after
+
+~ after
+
+if flag_proof_full:
+	narrator: 回家的路上，懷裡的兩張紙沉得像兩塊鐵。
+narrator: 有人在找這東西。不只一個人。
+set stat_jianghu += 30
+set flag_ev_world_006_done = true
+=> END

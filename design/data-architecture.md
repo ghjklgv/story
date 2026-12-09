@@ -1,6 +1,6 @@
 ---
 status: v1
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 # 數據架構總覽
 
@@ -59,7 +59,10 @@ flowchart LR
 
 | 項目 | 內容 |
 |---|---|
-| 單位 | 天；活動依性質消耗多天 |
+| 單位 | 天，一天分十二時辰；移動、練武、對話、生活行動、戰鬥都耗時；閉關與長途可快轉，有事時中斷（設計總綱 1.9） |
+| 現在時辰 | `time_shichen`：子、丑、寅、卯、辰、巳、午、未、申、酉、戌、亥 |
+| 疲勞 | `stat_pilao` 0～100，從寬：只影響練武效率與戰鬥狀態 |
+| 時間預算 | 每遊戲年的命運線節點、干涉點、找上門、共同場合、傳聞數量參考（設計總綱 1.9） |
 | 元年 | 遊戲開始那年，主角 8 歲；序章開始 |
 | 成年 | 16 歲，第 8 年 |
 | 階段 | 太平（元年）→ 暗湧（元年～第 8 年）→ 亂世開端（第 8 年）→ 亂世（不設終點） |
@@ -126,6 +129,18 @@ ID：`wt_` + 三位數。欄位：時間、事件、地點、參與角色與勢�
 
 錢屬中度重要；貨幣以文、貫、兩計，程式以文儲存（`money`）；主角家業可經營，有天災、苛稅、綠林、兵燹、宗家吞併等風險（`home_`）。家族遭遇隨主角處境與主角對待家人的方式而變；家人可支持主角，主角可索取或給予；隊友與故人依交情與勢力可能出面護家；家中細節不直接顯示，只能從家書、回家、傳聞、打探得知（設計總綱 1.3）；物價隨所在地平衡程度波動（設計總綱 1.14）。
 
+### 2.9 資訊
+
+每件事都有「誰知道」（設計總綱 2.8）。
+
+| 資料 | 內容 |
+|---|---|
+| 消息 `info_` | 真相、規模、目前圈層（在場、親近、地方、一道、天下）、各圈版本、已知者及其所知版本、線索、時間 |
+| 角色與勢力的已知事項 | 每條消息對每個角色、勢力：不知道／知道傳聞／知道真相；NPC 依此行動 |
+| 主角的已知事項 | 驅動人物簿、風聲頁、江湖錄的顯示內容 |
+| 江湖榜 | 五榜名次與天機樓評語（設計總綱 2.7）；主角名次為 `rank_` |
+| 暴露值 | 主角暗事的暴露程度，比照兼修暴露值（`exp_`） |
+
 ### 2.8 成就
 
 | 等級 | 內容 |
@@ -153,7 +168,8 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 朝堂：朝廷 | 1 | 王朝中央 | — |
 | 朝堂：鎮岳司 | 1 | 朝廷管理江湖的衙門 | 可投身為鎮岳使（官府路線） |
 | 朝堂：九鎮 | 9 | 藩鎮，對應龍生九子；門閥五、寒門四 | 可投靠為門客（門客路線） |
-| 合計 | 43 | | 不加入任何勢力則為散修（江湖路線） |
+| 中立 | 1 | 天機樓：買賣消息、編修江湖榜，不分正邪 | 不能加入 |
+| 合計 | 44 | | 不加入任何勢力則為散修（江湖路線） |
 
 ### 3.2 勢力 ID
 
@@ -164,6 +180,7 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 門 | `fac_fengchi` 鳳池府、`fac_mingzhong` 鳴鐘山莊、`fac_wuyi` 烏衣園、`fac_qinxin` 琴心苑、`fac_chiwu` 尺五莊、`fac_dingxi` 定西府、`fac_sangzi` 桑梓莊、`fac_cangfeng` 藏鋒山莊、`fac_jingu` 金谷園、`fac_yuexiu` 越秀山莊 |
 | 隱世 | `fac_jinglei` 驚雷谷、`fac_xuanbing` 玄冰淵 |
 | 魔道 | `fac_shiwan` 十萬大山 |
+| 中立 | `fac_tianji` 天機樓 |
 | 朝堂（ID 為本文件新訂） | `fac_court` 朝廷、`fac_zhenyue` 鎮岳司；九鎮 `fac_zhen_qiuniu` 囚牛（清商軍）、`fac_zhen_yazi` 睚眥（天雄軍）、`fac_zhen_chaofeng` 嘲風（定遠軍）、`fac_zhen_pulao` 蒲牢（靖海軍）、`fac_zhen_suanni` 狻猊（護國軍）、`fac_zhen_baxia` 霸下（保寧軍）、`fac_zhen_bian` 狴犴（天平軍）、`fac_zhen_fuxi` 負屓（崇文軍）、`fac_zhen_chiwen` 螭吻（奉義軍） |
 
 ### 3.3 勢力狀態與關係
@@ -173,7 +190,7 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 武力、財力、人望 | `fac_ID_wuli`、`fac_ID_caili`、`fac_ID_renwang` | 1～999 |
 | 地盤 | `fac_ID_dipan` | 州的清單 |
 | 立場 | `fac_ID_stance` | 擁護王朝／中立／反王朝 |
-| 正邪 | `fac_ID_align` | 正道／邪異／魔道（朝堂不分） |
+| 正邪 | `fac_ID_align` | 正道／邪異／魔道（朝堂與天機樓不分） |
 | 存亡 | `fac_ID_alive` | bool |
 | 勢力之間的關係 | `rel_勢力A_勢力B` | -300～300：世仇、敵對、中立、友好、同盟 |
 
@@ -184,7 +201,7 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | 群組 | 欄位 |
 |---|---|
 | 基本 | 類型、思想或行當或門第、據點、規模、祖師或家族源流 |
-| 武學 | 武學類型、內力、心法造詣、輕功造詣、核心武學與品級、武學代價 |
+| 武學 | 武學類型、內力、心法造詣、輕功造詣、核心武學與品級、武學代價、陣法 |
 | 行事 | 門風（由武學推導）、門規、收徒標準、對特例弟子的態度、兼修門規與處置 |
 | 組成 | 派系、主要角色 |
 | 路線 | 預設路線、可能轉向、勢力目標與白銀成就、亂世中的處境 |
@@ -214,11 +231,11 @@ ID：`ach_`。欄位：達成條件、預設由誰達成、觸發的世界事件
 | | 性別 | `player_gender` | male／female | 開局 |
 | 基礎數值 | 力量 | `stat_liliang` | 1～999 | 擲骰＋問答＋喜好，之後成長 |
 | | 敏捷 | `stat_minjie` | 1～999 | 同上 |
-| | 先天根骨 | `stat_gengu_xian` | 1～999 | 擲骰為主；只能由特殊武功或天材地寶改變 |
+| | 先天根骨 | `stat_gengu_xian` | 1～999 | 開局小幅隨機，序章成形，16 歲定型；成年後只能由特殊武功或天材地寶改變 |
 | | 後天根骨 | `stat_gengu_hou` | 0～上限 | 修練、外力；上限由先天決定 |
 | | 總根骨 | `stat_gengu` | 程式計算 | 先天＋後天 |
 | | 意志 | `stat_yizhi` | 1～100 | 擲骰＋問答＋喜好，之後成長 |
-| | 悟性 | `stat_wuxing` | 1～100 | 天生；只有特殊武功、丹藥、天材地寶能提升 |
+| | 悟性 | `stat_wuxing` | 1～100 | 開局小幅隨機，序章成形，16 歲定型；成年後只有特殊武功、丹藥、天材地寶能提升 |
 | 修為 | 修為 | `stat_xiuwei` | 程式計算 | 內力、基礎數值、武學品級與熟練等級 |
 | | 境界 | `stat_jingjie` | 1～20 | 由修為換算，五大境二十階（5.11） |
 | 見識 | 江湖閱歷 | `stat_jianghu` | 0～999，只增不減 | 遊歷、見聞、經歷、交手、吃虧 |
@@ -428,7 +445,7 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 
 ### 8.2 事件欄位
 
-概要、觸發（時間窗口、地點、前置旗標、關係、性格、觸發方式）、誘因與傳聞前導、不插手的結果、選擇與結果、連鎖影響、檢查清單；完成度 L1 骨架 → L2 可玩 → L3 完整 → L4 打磨。
+概要、觸發（條件：身分、作為、門檻、持有、關係、地點與時辰；觸發：主動或被捲入、時間窗口、被捲入的理由與退路；設計總綱 2.9）、誘因與傳聞前導、知情與發現、不插手的結果、選擇與結果（含應對方式與牽連的後續事件）、連鎖影響、檢查清單；完成度 L1 骨架 → L2 可玩 → L3 完整 → L4 打磨。
 
 ### 8.3 事件規模
 
@@ -470,18 +487,20 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 | `look_`、`hide_` | 外觀特徵、遮掩部位 | bool／enum |
 | `flag_` | 事件是否發生 | bool |
 | `ach_` | 成就是否達成 | bool |
+| `info_` | 消息（知情紀錄）ID | 由系統管理；劇本以 `Game.knows`、`Game.learn` 讀寫 |
 | `rep_` | 勢力對主角的聲望 | int -300～300 |
 | `rel_` | 勢力之間的關係 | int -300～300 |
 | `fac_` | 勢力狀態 | int／enum |
 | `ws_` | 世界狀態 | bool／enum |
+| `rank_` | 主角在江湖榜的名次 | int，0 為未上榜；程式計算，只讀 |
 
 ### 9.2 程式計算、劇本只讀
 
-`dominant_trait`、`stat_gengu`、`stat_neili_max`、`stat_xiuwei`、`stat_jingjie`、`ma_xxx_level`、`Game.sees()`；威力、勝負、走火入魔、頓悟結果、暴露值累積由系統處理。
+`dominant_trait`、`stat_gengu`、`stat_neili_max`、`stat_xiuwei`、`stat_jingjie`、`rank_`、`ma_xxx_level`、`Game.sees()`；威力、勝負、走火入魔、頓悟結果、暴露值累積由系統處理。
 
 ### 9.3 系統呼叫
 
-`Game.start_battle`、`Game.battle_result`、`Game.advance_time`、`Game.schedule_event`、`Game.spread_rumor`、`Game.send_letter`、`Game.record`、`Game.trigger_insight`、`Game.achieve`、`Game.npc_line`、`Game.sees`、`Game.sect_exam`、`Game.assign_gifted_sect`、`Game.adjust_home`、`Game.learn_martial`、`Game.request_leave`、`Game.leave_granted`、`Game.resolve_prologue`、`Game.make_promise`、`Game.keep_promise`、`Game.break_promise`、`Game.recent_broken`、`Game.give_item`、`Game.choose_sect_for_route`、`Game.start_route`。用法見 `dialogue_spec/format.md` 第 8 節。
+`Game.start_battle`、`Game.battle_result`、`Game.advance_time`、`Game.schedule_event`、`Game.spread_rumor`、`Game.send_letter`、`Game.record`、`Game.trigger_insight`、`Game.achieve`、`Game.npc_line`、`Game.sees`、`Game.sect_exam`、`Game.assign_gifted_sect`、`Game.adjust_home`、`Game.learn_martial`、`Game.request_leave`、`Game.leave_granted`、`Game.resolve_prologue`、`Game.make_promise`、`Game.keep_promise`、`Game.break_promise`、`Game.recent_broken`、`Game.give_item`、`Game.choose_sect_for_route`、`Game.start_route`、`Game.knows`、`Game.learn`、`Game.at`、`Game.prologue_review`。用法見 `dialogue_spec/format.md` 第 8 節。
 
 ### 9.4 演出標籤
 
@@ -511,6 +530,7 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 | 戰鬥 | `bt_` | `bt_shitou_final` |
 | 成就 | `ach_` | `ach_xxx` |
 | 傳聞、書信、見聞 | `rum_`、`ltr_`、`note_` | `rum_012` |
+| 消息（知情紀錄） | `info_` | `info_shahe_massacre` |
 
 ---
 
@@ -521,6 +541,5 @@ NPC 自身的屬性寫作 `trait_角色ID_軸`、`stat_角色ID_項目`。
 | Q17 | 序章的活動清單與耗時 |
 | Q32 | 收徒條件、開宗立派的條件 |
 | Q34 | 物品系統：類別與規則為初版，待確認 |
-| Q35 | 資訊系統：江湖錄、人物簿、傳聞的資料結構與存放位置 |
 | Q37 | 二周目：世界是否延續、繼承什麼 |
 | 其他 | 各勢力的核心武學、主要角色、勢力目標；平衡指標、修為各階數值區間等系統數值 |

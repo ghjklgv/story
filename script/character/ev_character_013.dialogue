@@ -1,0 +1,65 @@
+# event: ev_character_013
+# location: loc_huaili
+# characters: player, npc_yan_xiansheng, npc_county_wei, npc_bandit
+# purpose: 泰山宗引子顏先生；縣令剋扣賑糧，替先生送狀子
+# status: L2
+
+~ start
+
+if player_sect != "none":
+	=> END
+narrator: [bgm=drought]第二年秋。縣裡發下來的賑糧，到了槐里只剩一半，摻著沙。
+narrator: 私塾裡，顏先生把一張狀子寫了又撕，撕了又寫。
+npc_yan_xiansheng: [expr=嚴]{{player_given}}，過來。你腿快，替先生跑一趟州裡。
+npc_yan_xiansheng: 這狀子交給宿州的錄事參軍，親手交，不許經第二個人。
+- 「先生，告的是誰？」
+	npc_yan_xiansheng: [expr=嚴]告的是剋扣賑糧的人。是誰，你不必知道。知道了，路上反倒危險。
+	=> road
+- 接過狀子，揣進懷裡。
+	=> road
+
+~ road
+
+narrator: 往州裡的路走了一天半。第二天傍晚，在路邊茶棚歇腳時，有人在對面坐了下來。
+npc_county_wei: [expr=smile]這不是鄭家的孩子嗎？大老遠的，替先生跑腿？
+narrator: 是縣尉。他把一串銅錢推過桌面，足有兩百文。
+npc_county_wei: 先生年紀大了，脾氣倔。那張紙給我，這錢你拿去，給你娘扯塊布。
+- 把狀子交給縣尉，收下錢。
+	set money += 200
+	set ws_yan_petition = "sold"
+	set trait_guile += 10
+	narrator: 縣尉把狀子湊到茶棚的灶火上，看著它燒完。
+	=> back_sold
+- 「先生說，不許經第二個人。」
+	set trait_guile -= 5
+	npc_county_wei: [expr=neutral]……鄭家的孩子，倒是聽話。
+	narrator: 他收回銅錢，起身走了。那天夜裡，{{player_given}}換了一條小路。
+	=> deliver
+- 說狀子已經交出去了，騙他走。
+	set trait_guile += 5
+	npc_county_wei: [expr=neutral]……是嗎。
+	narrator: 縣尉看了{{player_given}}很久，起身走了。
+	=> deliver
+
+~ deliver
+
+narrator: 第三天，狀子親手交到了錄事參軍手上。
+narrator: 半個月後，州裡來了人。剋扣賑糧的倉曹被革了職，縣尉罰俸半年。
+narrator: 顏先生也挨了二十板子：以民告官，越級上訴，不合禮制。
+npc_yan_xiansheng: [expr=嚴]挨打是應當的。禮不可廢。
+npc_yan_xiansheng: 狀子送到了，糧也補了。那這二十板，打得值。
+set ws_yan_petition = "delivered"
+set home_renwang += 10
+set stat_jianghu += 15
+narrator: 那之後，先生教書時，常把{{player_given}}留下來多講一段。
+set skill_wenmo += 20
+set stat_wuxing += 2
+set flag_ev_character_013_done = true
+=> END
+
+~ back_sold
+
+narrator: 回到槐里，顏先生沒有問。過了一個月，他也沒再提。
+narrator: 只是那年冬天，先生的私塾關了門。有人說，他自己去了州裡。
+set flag_ev_character_013_done = true
+=> END

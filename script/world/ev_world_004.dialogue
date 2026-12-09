@@ -1,7 +1,7 @@
 # event: ev_world_004
 # location: loc_huaili
 # characters: player, zheng-shouzhuo, zhou-shi, zheng-he, han-jin, npc_bandit
-# purpose: 序章終局：戰火燒到槐里；序章累積決定家人的遭遇，主角成年
+# purpose: 序章終局：戰火燒到槐里；引子人物依回報出手；決定柴房證據的去處；序章累積決定家人的遭遇
 # status: L2
 
 ~ start
@@ -16,13 +16,64 @@ if flag_prepared_home:
 	narrator: 半個月前，家裡已經把一半的糧食和細軟送去了南邊的舅家，院牆也加高了三尺。
 if home_renwang >= 40:
 	narrator: 鎮上的青壯，拿著鋤頭扁擔，自己聚到了鄭家門口。
+=> helpers
+
+~ helpers
+
+if flag_tan_warning:
+	narrator: 瞎子三年前說的話，家裡一直記著。後院的地窖，早就挖好了。
+if flag_got_lvjin:
+	narrator: 母親把那條洗白了的綠巾，掛在了大門的門環上。
+if flag_dajiao_bridge:
+	narrator: 村口橋頭的窩棚裡，大腳扛著一根門閂粗的木樁走了出來，往橋中間一站。
+if ws_yan_petition == "delivered":
+	narrator: 縣尉帶著七八個差役，守在鎮北的路口。他罰過俸，也挨過州裡的訓，這一回沒敢先跑。
+	set flag_wei_held = true
+else:
+	narrator: 縣裡的差役，天沒黑就跟著縣尉往南撤了。
+=> proof
+
+~ proof
+
+if not flag_proof_half and not flag_kept_fake_letter:
+	=> choice
+narrator: 火光底下，{{player_given}}摸了摸懷裡的油布包。拓跋烈打的旗號是「清君側」。這張紙上，蓋的是他的帥印。
+if flag_proof_half:
+	- 交給老韓。 [if ws_han_fate == "defended"]
+		set ws_shahe_proof = "han_jin"
+		set res_han_jin += 20
+		han-jin: [expr=沉默]……原來是這樣。
+		if flag_proof_full:
+			han-jin: [expr=殺氣]那封信，是假的。十八年了。
+		narrator: 他把紙折好，貼身收著。
+	- 交給鎮岳司的鍾先生，讓朝廷拿去討賊。 [if flag_met_zhong]
+		set ws_shahe_proof = "court"
+		narrator: 天亮前，一匹快馬從鎮南出去，往宿州分司去了。
+	- 交給縣城的裴相公。 [if flag_met_pei]
+		set ws_shahe_proof = "yazi"
+		narrator: 裴相公接過油布包，笑著說了聲多謝。他的笑，和下棋的時候不太一樣。
+	- 交給說書人，讓天下人都知道。
+		set ws_shahe_proof = "public"
+		narrator: 第二天起，茶館裡多了一段新書：天雄軍屠城記。
+	- 自己留著。
+		set ws_shahe_proof = "kept"
+	- 扔進火裡。
+		set ws_shahe_proof = "burned"
+		narrator: 紙捲起來，紅印最後才燒沒。家裡平安，什麼都沒發生。
+elif flag_kept_fake_letter:
+	- 把那封假信交給老韓。 [if ws_han_fate == "defended"]
+		set flag_han_saw_letter = true
+		han-jin: [expr=沉默]……這是我妻子的名字。她不識字。
+		set res_han_jin += 15
+	- 收好。
+		set ws_shahe_proof = "lost"
 => choice
 
 ~ choice
 
 if ws_han_fate == "defended":
 	narrator: 鎮口老槐樹下，站著一個高大的身影。右腿微跛，手裡是那把漆都掉光了的刀。
-	han-jin: [expr=沉默]十年前我跑過一次。
+	han-jin: [expr=沉默]十八年前我跑過一次。
 - 跟老韓一起守鎮口。 [if ws_han_fate == "defended"]
 	=> hold_gate
 - 護著爹娘和小妹，往南邊逃。
