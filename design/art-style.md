@@ -1,6 +1,6 @@
 ---
 status: v1
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 # 美術與立繪設定指南（風格 A 定案）
 
@@ -10,9 +10,15 @@ updated: 2026-12-07
 
 ---
 
-## 一、畫風錨點（全遊戲共用・純美術技法版）
+## 戰鬥角色畫風（定稿）
 
-所有角色立繪的提示詞最前面一律貼上此段，確保跨角色筆觸、紙紋、光影與比例統一。採純美術技法描述，不引用第三方遊戲名稱，避免觸發版權過濾。
+戰鬥人物以[赤焰紅翎第三版待機圖](../prototype/art/concepts/chiyan-hongling/battle-ready-v3.png)為畫風基準。製作其他角色時，以該角色自己的定稿立繪校對臉型、身材、髮型與服飾，沿用日系半厚塗與擬 3D 的細緻明暗。髮絲保留成束的層次，皮革呈柔光，金屬邊緣呈清楚的窄高光。
+
+姿勢與武器依各角色的戰鬥方式設計。縮到實際戰場尺寸時，核對視線、雙手、武器與腳步的輪廓是否清楚。赤焰紅翎的[黑風坡預覽](../prototype/art/concepts/chiyan-hongling/heifeng-battle-preview-v3.png)採 1280 × 800 畫面、人物高約 160 px，供比對顯示效果。
+
+## 一、畫風錨點（通用立繪・純美術技法版）
+
+通用風格 A 立繪的提示詞最前面貼上此段，確保跨角色筆觸、紙紋、光影與比例統一。戰鬥角色依上節定稿製作。採純美術技法描述，不引用第三方遊戲名稱，避免觸發版權過濾。
 
 ```
 Hand-drawn flagship character concept art in loose graphite pencil hatching and luminous translucent watercolor washes on warm textured ivory paper,
