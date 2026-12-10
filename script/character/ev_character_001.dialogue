@@ -8,10 +8,10 @@
 
 if player_sect != "none":
 	=> END
-narrator: [bgm=village_fair]第二年，入夏。槐里的土地廟會，廟前搭了一座擂台，誰都能上去比劃兩下，贏了有一串銅錢。
-npc_village_kid: [expr=neutral]{{player_given}}，石頭讓我拿這個給你。
-narrator: 一塊拳頭大的石頭，上面用炭畫了個叉。
-npc_village_kid: 石頭說，明天廟會，擂台上見。打完這一架，以後誰也不欠誰。
+narrator: [bgm=village_fair]第二年，入夏。土地廟前的蒸籠剛揭蓋。小妹踮腳看包子，一個孩子從人縫裡鑽了過來。
+npc_village_kid: [expr=neutral]{{player_given}}，石頭叫我跟你說一聲。
+narrator: 那孩子指了指鎮口，嘴裡還嚼著半顆棗。
+npc_village_kid: 等攤子收了，到老槐樹那邊。石頭說，上回那個泥坑，你可別裝忘了。
 - 去。
 	=> fight
 - 不去。
@@ -19,11 +19,12 @@ npc_village_kid: 石頭說，明天廟會，擂台上見。打完這一架，以
 
 ~ fight
 
-narrator: [bgm=tension_kids]第二天。擂台下圍了一圈人，小妹擠在最前面。
-narrator: 台角的條凳上坐著鐵匠老韓，手裡拎著酒葫蘆，像是來看熱鬧的。
-shi-tou: [expr=挑釁]還以為你不敢來。
-shi-tou: 鄭家的，今天打完，以後誰也不欠誰！
-- 擺開架子，正面打。
+narrator: [bgm=tension_kids]攤販開始收竹簍了。石頭蹲在槐樹根上摳鞋底，小妹牽著你的衣角跟過來。
+narrator: 老韓打了酒，正從樹旁經過。
+shi-tou: [expr=挑釁]你推我那一下，害我回去洗了半天。
+shi-tou: 你還笑！那天我連鞋裡都是泥！
+narrator: 石頭伸手搡了你一下。
+- 伸手推回去。
 	=> battle
 - 「我不跟你打了。」
 	=> refuse
@@ -46,7 +47,7 @@ else:
 
 ~ win
 
-narrator: 石頭第三次被摔在地上，沒再爬起來，就那麼仰面躺著，喘氣。
+narrator: 石頭一屁股坐進草裡。你伸手去拉，石頭扭開臉，自己爬了起來。
 shi-tou: [expr=哭]……下回，下回我一定贏。
 narrator: 沒有下回了。兩個人都知道。
 set ws_shitou_fight = "win"
@@ -69,7 +70,7 @@ set stat_yizhi += 3
 
 ~ draw
 
-narrator: 打到天黑，誰也打不倒誰。最後兩個人一起躺在老槐樹下，滿身泥。
+narrator: 兩個人滾進草窩，誰也懶得先爬起來。小妹過來，一人拍掉一片黏在背上的槐葉。
 shi-tou: [expr=挑釁]……你這細胳膊，也還行。
 narrator: 石頭從懷裡摸出兩顆棗子，扔過來一顆。
 set ws_shitou_fight = "draw"
@@ -82,7 +83,7 @@ set trait_heart -= 5
 
 shi-tou: [expr=挑釁]……你說什麼？
 player: 不打了。打了兩年，沒意思。
-narrator: 石頭盯著{{player_given}}看了半天，把手裡的石頭扔進了草叢。
+narrator: 石頭盯著{{player_given}}看了半天，拿鞋尖踢了踢草根。
 shi-tou: 沒種。
 set ws_shitou_fight = "refuse"
 set res_shi_tou -= 10
@@ -92,7 +93,7 @@ set trait_temper -= 10
 
 ~ refuse_absent
 
-narrator: 第二天日落，{{player_given}}沒有去。
+narrator: 當天日落，{{player_given}}沒有去。
 narrator: 後來聽說，石頭在老槐樹下一直等到天黑。從那以後，在路上碰見，石頭總是繞道走。
 set ws_shitou_fight = "refuse"
 set res_shi_tou -= 10
@@ -115,7 +116,7 @@ set flag_ev_character_001_done = true
 
 zheng-he: [expr=笑]{{p_sibling}}加油！石頭也加油！……咦，打完了？
 if ws_shitou_fight == "win" or ws_shitou_fight == "lose" or ws_shitou_fight == "draw":
-	narrator: 台角的條凳空了。老韓已經晃回鐵匠鋪去了。
+	narrator: 回頭只看見樹下晃動的葉影。老韓早已拎著酒走遠了。
 	set aff_han_jin += 5
 set flag_ev_character_001_done = true
 => END

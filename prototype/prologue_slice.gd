@@ -1063,5 +1063,5 @@ func _show_end() -> void:
 		S.ma_sang_zi_quan_layer, fights.win, fights.lose, fights.draw, parry_total, S.aff_shi_tou, S.res_shi_tou, S.aff_han_jin, shed, journal.size(),
 		"\n".join(journal.map(func(j): return "・" + JOURNAL[j]))]
 	v.add_child(_label(body, 15, Color("#e8dcc4")))
-	v.add_child(_label("下一章（十歲・擂台）：宗門擇徒、石頭線收尾、布商打聽受傷的胡人。這個切片到此為止。", 13, Color("#a89b85")))
+	v.add_child(_label("下一章（十歲・槐樹下）：宗門擇徒、石頭線收尾、布商打聽受傷的胡人。這個切片到此為止。", 13, Color("#a89b85")))
 	v.add_child(_button("從頭再玩", func(): get_tree().reload_current_scene()))
