@@ -1,0 +1,20 @@
+{
+  "frame_width": 112,
+  "frame_height": 100,
+  "columns": 12,
+  "duration_ms": [
+    330,
+    90,
+    110,
+    120,
+    60,
+    90,
+    80,
+    100,
+    100,
+    100,
+    90,
+    190
+  ],
+  "contact_frame_zero_based": 5
+}

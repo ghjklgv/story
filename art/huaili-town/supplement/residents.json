@@ -1,0 +1,122 @@
+{
+  "reference": "huaili-spring-v2.png",
+  "image_size": [
+    1671,
+    941
+  ],
+  "coordinate_system": "原圖左上角為原點，x 向右、y 向下。人工估讀像素錨點；群組共用一個錨點。",
+  "placements": [
+    {
+      "id": "teacher",
+      "actor": "先生",
+      "area": "私塾",
+      "activity": "講課",
+      "x_px": 243,
+      "y_px": 164
+    },
+    {
+      "id": "pupils",
+      "actor": "學童群",
+      "area": "私塾",
+      "activity": "坐讀",
+      "x_px": 228,
+      "y_px": 179
+    },
+    {
+      "id": "smith",
+      "actor": "老韓",
+      "area": "鐵匠鋪",
+      "activity": "在砧前打鐵",
+      "x_px": 1433,
+      "y_px": 209
+    },
+    {
+      "id": "tea-guests",
+      "actor": "茶客群",
+      "area": "茶館",
+      "activity": "坐席交談",
+      "x_px": 249,
+      "y_px": 527
+    },
+    {
+      "id": "well-left",
+      "actor": "井邊住戶甲",
+      "area": "公井",
+      "activity": "提桶",
+      "x_px": 1168,
+      "y_px": 448
+    },
+    {
+      "id": "well-right",
+      "actor": "井邊住戶乙",
+      "area": "公井",
+      "activity": "候水",
+      "x_px": 1267,
+      "y_px": 436
+    },
+    {
+      "id": "vendor",
+      "actor": "菜攤攤主",
+      "area": "市集",
+      "activity": "招呼客人",
+      "x_px": 564,
+      "y_px": 684
+    },
+    {
+      "id": "porter",
+      "actor": "挑夫",
+      "area": "市集",
+      "activity": "挑擔穿過主路",
+      "x_px": 695,
+      "y_px": 756
+    },
+    {
+      "id": "farmer",
+      "actor": "石家大人",
+      "area": "石家",
+      "activity": "彎腰照料菜畦",
+      "x_px": 205,
+      "y_px": 838
+    },
+    {
+      "id": "child",
+      "actor": "院內小孩",
+      "area": "石家",
+      "activity": "站在成人右側",
+      "x_px": 270,
+      "y_px": 801
+    },
+    {
+      "id": "practice-a",
+      "actor": "練武者甲",
+      "area": "鄭家",
+      "activity": "獨練",
+      "x_px": 1308,
+      "y_px": 764
+    },
+    {
+      "id": "practice-b",
+      "actor": "練武者乙",
+      "area": "鄭家",
+      "activity": "獨練",
+      "x_px": 1379,
+      "y_px": 730
+    },
+    {
+      "id": "practice-c",
+      "actor": "練武者丙",
+      "area": "鄭家",
+      "activity": "相對搭手",
+      "x_px": 1408,
+      "y_px": 774
+    },
+    {
+      "id": "practice-d",
+      "actor": "練武者丁",
+      "area": "鄭家",
+      "activity": "相對搭手",
+      "x_px": 1434,
+      "y_px": 765
+    }
+  ]
+}
