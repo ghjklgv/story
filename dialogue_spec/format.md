@@ -192,8 +192,8 @@ else:
 | `do Game.npc_line(角色ID, "欄位")` | 通用行動模板中取用角色台詞（角色卡第 12 節）；無則用模板通用台詞 |
 | `Game.sees("觀察者ID", "外觀特徵")` | 判定觀察者是否看見主角某外觀特徵，回傳值見第 6 節 |
 | `Game.battle_result()` | 上一場戰鬥的結果：`"win"`／`"lose"`／`"draw"` |
-| `Game.sect_exam("宗門ID")` | 宗門考核判定，回傳 `"pass"`／`"fail"`；考核內容依勢力條目「收徒標準」 |
-| `do Game.assign_gifted_sect()` | 天賦出眾時，依主角數值指定上門的宗門，寫入 `player_gifted_sect` |
+| `Game.sect_exam("宗門ID")` | 宗門考核判定，回傳 `"pass"`／`"fail"`；先按宗門收徒資格判定（五台限男性），再依勢力條目考核 |
+| `do Game.assign_gifted_sect()` | 天賦出眾時，先依收徒資格篩選宗門（五台限男性），再依主角數值指定上門的宗門，寫入 `player_gifted_sect` |
 | `do Game.adjust_home("項目", 百分比)` | 依百分比增減家業（`granary` 存糧、`land` 田畝等）；家中細節不顯示給玩家 |
 | `do Game.learn_martial("武學ID", 層數)` | 學得武學到指定層數，並記錄取得來源 |
 | `do Game.request_leave("宗門ID")`、`Game.leave_granted()` | 向宗門請假下山，及是否獲准 |
@@ -201,7 +201,7 @@ else:
 | `do Game.keep_promise("承諾ID")`、`do Game.break_promise("承諾ID")` | 兌現或背棄承諾；逾期由系統自動判定失信 |
 | `Game.recent_broken()` | 30 天內的失信次數 |
 | `do Game.give_item("物品ID", 數量)` | 給予主角物品 |
-| `do Game.choose_sect_for_route()` | 開啟選擇宗門的介面，結果寫入 `player_route_target` |
+| `do Game.choose_sect_for_route()` | 開啟選擇宗門的介面，只列符合收徒資格的宗門（五台限男性），結果寫入 `player_route_target` |
 | `do Game.start_route("路線")` | 序章結束，進入成年後的路線 |
 | `do Game.resolve_prologue("選擇")` | 序章終局結算：依序章累積狀態與終局選擇，決定家人遭遇與槐里狀態 |
 | `Game.at("地點ID")` | 主角此刻是否在某地點（含所在時辰），回傳 bool；用於「人要在場才發生」的事件 |

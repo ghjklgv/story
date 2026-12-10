@@ -28,7 +28,7 @@ else:
 ~ ordinary
 
 npc_sect_scout: 想入哪一宗？
-- 五台宗（佛，拳掌刀棍）
+- 五台宗（佛，拳掌刀棍） [if player_gender == "male"]
 	set player_token = "fac_wutai"
 - 鶴鳴宗（道，劍掌）
 	set player_token = "fac_heming"
