@@ -1,0 +1,564 @@
+{
+  "id": "B01",
+  "name": "北門樓與石拱門",
+  "tris": 4984,
+  "limit": 6000,
+  "dimensions_m": [
+    7.3961992263793945,
+    3.750000476837158,
+    7.761943817138672
+  ],
+  "components": [
+    {
+      "name": "Left masonry pier",
+      "tris": 44
+    },
+    {
+      "name": "Right masonry pier",
+      "tris": 44
+    },
+    {
+      "name": "Continuous arch and vaulted soffit",
+      "tris": 132
+    },
+    {
+      "name": "Upper pier",
+      "tris": 42
+    },
+    {
+      "name": "Upper pier.001",
+      "tris": 42
+    },
+    {
+      "name": "Parapet stringcourse",
+      "tris": 44
+    },
+    {
+      "name": "Battlement",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.001",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.002",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.003",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.004",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.005",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.006",
+      "tris": 44
+    },
+    {
+      "name": "Cut-stone voussoir",
+      "tris": 12
+    },
+    {
+      "name": "Cut-stone voussoir.001",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.002",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.003",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.004",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.005",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.006",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.007",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.008",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.009",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.010",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.011",
+      "tris": 10
+    },
+    {
+      "name": "Battlement.007",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.008",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.009",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.010",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.011",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.012",
+      "tris": 44
+    },
+    {
+      "name": "Battlement.013",
+      "tris": 44
+    },
+    {
+      "name": "Cut-stone voussoir.012",
+      "tris": 12
+    },
+    {
+      "name": "Cut-stone voussoir.013",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.014",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.015",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.016",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.017",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.018",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.019",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.020",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.021",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.022",
+      "tris": 10
+    },
+    {
+      "name": "Cut-stone voussoir.023",
+      "tris": 10
+    },
+    {
+      "name": "Open timber door",
+      "tris": 44
+    },
+    {
+      "name": "Door iron strap",
+      "tris": 44
+    },
+    {
+      "name": "Door iron strap.001",
+      "tris": 44
+    },
+    {
+      "name": "Door iron strap.002",
+      "tris": 44
+    },
+    {
+      "name": "Open timber door.001",
+      "tris": 44
+    },
+    {
+      "name": "Door iron strap.003",
+      "tris": 44
+    },
+    {
+      "name": "Door iron strap.004",
+      "tris": 44
+    },
+    {
+      "name": "Door iron strap.005",
+      "tris": 44
+    },
+    {
+      "name": "Upper gatehouse floor",
+      "tris": 44
+    },
+    {
+      "name": "Rear timber room",
+      "tris": 44
+    },
+    {
+      "name": "Upper side enclosure",
+      "tris": 44
+    },
+    {
+      "name": "Upper side enclosure.001",
+      "tris": 44
+    },
+    {
+      "name": "Red gatehouse post",
+      "tris": 44
+    },
+    {
+      "name": "Red gatehouse post.001",
+      "tris": 44
+    },
+    {
+      "name": "Red gatehouse post.002",
+      "tris": 44
+    },
+    {
+      "name": "Red gatehouse post.003",
+      "tris": 44
+    },
+    {
+      "name": "Plaque backing",
+      "tris": 44
+    },
+    {
+      "name": "Upper window jamb",
+      "tris": 44
+    },
+    {
+      "name": "Upper window jamb.001",
+      "tris": 44
+    },
+    {
+      "name": "Upper window lintel",
+      "tris": 44
+    },
+    {
+      "name": "Upper window lintel.001",
+      "tris": 44
+    },
+    {
+      "name": "Upper window vertical",
+      "tris": 44
+    },
+    {
+      "name": "Upper window vertical.001",
+      "tris": 44
+    },
+    {
+      "name": "Upper window vertical.002",
+      "tris": 44
+    },
+    {
+      "name": "Upper window horizontal",
+      "tris": 44
+    },
+    {
+      "name": "Upper window horizontal.001",
+      "tris": 44
+    },
+    {
+      "name": "Upper window jamb.002",
+      "tris": 44
+    },
+    {
+      "name": "Upper window jamb.003",
+      "tris": 44
+    },
+    {
+      "name": "Upper window lintel.002",
+      "tris": 44
+    },
+    {
+      "name": "Upper window lintel.003",
+      "tris": 44
+    },
+    {
+      "name": "Upper window vertical.003",
+      "tris": 44
+    },
+    {
+      "name": "Upper window vertical.004",
+      "tris": 44
+    },
+    {
+      "name": "Upper window vertical.005",
+      "tris": 44
+    },
+    {
+      "name": "Upper window horizontal.002",
+      "tris": 44
+    },
+    {
+      "name": "Upper window horizontal.003",
+      "tris": 44
+    },
+    {
+      "name": "Lower eaves",
+      "tris": 84
+    },
+    {
+      "name": "Lower eaves ridge",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.001",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.002",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.003",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.004",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.005",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.006",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.007",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.008",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.009",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.010",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.011",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.012",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.013",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.014",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.015",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.016",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.017",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.018",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves hip trim.019",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves eave",
+      "tris": 12
+    },
+    {
+      "name": "Lower eaves eave.001",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof",
+      "tris": 84
+    },
+    {
+      "name": "Upper double roof ridge",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.001",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.002",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.003",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.004",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.005",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.006",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.007",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.008",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.009",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.010",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.011",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.012",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.013",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.014",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.015",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.016",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.017",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.018",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof hip trim.019",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof eave",
+      "tris": 12
+    },
+    {
+      "name": "Upper double roof eave.001",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial.001",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial.002",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial.003",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial.004",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial.005",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial.006",
+      "tris": 12
+    },
+    {
+      "name": "Ridge end finial.007",
+      "tris": 12
+    },
+    {
+      "name": "Town name",
+      "tris": 1420
+    }
+  ],
+  "packed_textures": true,
+  "assumptions": [
+    "以全鎮及斜視決定比例，AI三視衝突處以可建造結構補全",
+    "所有尺寸依2公尺門高等視覺基準推定",
+    "背面與室內陳設依相鄰結構推定"
+  ],
+  "status": "pending_render_review"
+}

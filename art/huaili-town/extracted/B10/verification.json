@@ -1,0 +1,117 @@
+{
+  "id": "B10",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B10_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        374,
+        193,
+        1062,
+        895
+      ],
+      "w": 688,
+      "h": 702,
+      "native": [
+        1448,
+        1086
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        120,
+        112,
+        903,
+        911
+      ],
+      "scale": 1.1396011396011396
+    },
+    "front": {
+      "bbox": [
+        253,
+        96,
+        1195,
+        991
+      ],
+      "w": 942,
+      "h": 895,
+      "native": [
+        1448,
+        1086
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        132,
+        911,
+        891
+      ],
+      "scale": 0.8492569002123143
+    },
+    "right": {
+      "bbox": [
+        241,
+        154,
+        956,
+        1157
+      ],
+      "w": 715,
+      "h": 1003,
+      "native": [
+        1199,
+        1312
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        242,
+        133,
+        783,
+        892
+      ],
+      "scale": 0.7578114912163721
+    },
+    "top": {
+      "bbox": [
+        224,
+        150,
+        1225,
+        975
+      ],
+      "w": 1001,
+      "h": 825,
+      "native": [
+        1448,
+        1086
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        113,
+        183,
+        912,
+        841
+      ],
+      "scale": 0.7992007992007992
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 0,
+    "front_right_height_px": 0,
+    "right_top_depth_px": 117,
+    "depth_relative_error": 0.178
+  },
+  "limitations": "四張方向已目視核對，頂視少許外壁露出且尺寸配準待驗。輪滑軸與井內構造推定。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

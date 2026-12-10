@@ -1,0 +1,308 @@
+{
+  "id": "B10",
+  "reopened_blend": true,
+  "evaluated_tris": 1356,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 59,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Well ring brick",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.013",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.014",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.015",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.016",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.017",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.018",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.019",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.020",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.021",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.022",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.023",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.024",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.025",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.026",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.027",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.028",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.029",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.030",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.031",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.032",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.033",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.034",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.035",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.036",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.037",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.038",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.039",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.040",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.041",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.042",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.043",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.044",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.045",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.046",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Well ring brick.047",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Recessed water",
+      "tris": 252,
+      "uv": true
+    },
+    {
+      "name": "Post footing",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Well upright",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Post footing.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Well upright.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Pulley crossbeam",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Timber brace",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Timber brace.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wood pulley",
+      "tris": 124,
+      "uv": true
+    },
+    {
+      "name": "Rope",
+      "tris": 68,
+      "uv": true
+    },
+    {
+      "name": "Pulley axle",
+      "tris": 92,
+      "uv": true
+    }
+  ]
+}

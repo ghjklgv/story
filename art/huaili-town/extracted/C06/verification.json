@@ -1,0 +1,54 @@
+[
+  {
+    "view": "oblique",
+    "size": [
+      1314,
+      1197
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "needs_top_chair_removal_and_scale_review"
+  },
+  {
+    "view": "front",
+    "size": [
+      1199,
+      1312
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "needs_top_chair_removal_and_scale_review"
+  },
+  {
+    "view": "right",
+    "size": [
+      1313,
+      1198
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "needs_top_chair_removal_and_scale_review"
+  },
+  {
+    "view": "top",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "needs_top_chair_removal_and_scale_review"
+  }
+]

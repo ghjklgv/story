@@ -1,0 +1,117 @@
+{
+  "id": "B23",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B23_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        272,
+        71,
+        1172,
+        975
+      ],
+      "w": 900,
+      "h": 904,
+      "native": [
+        1448,
+        1086
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        114,
+        112,
+        910,
+        911
+      ],
+      "scale": 0.8849557522123894
+    },
+    "front": {
+      "bbox": [
+        257,
+        81,
+        1191,
+        990
+      ],
+      "w": 934,
+      "h": 909,
+      "native": [
+        1448,
+        1086
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        123,
+        911,
+        900
+      ],
+      "scale": 0.8565310492505354
+    },
+    "right": {
+      "bbox": [
+        227,
+        98,
+        984,
+        1223
+      ],
+      "w": 757,
+      "h": 1125,
+      "native": [
+        1199,
+        1312
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        250,
+        123,
+        772,
+        901
+      ],
+      "scale": 0.6920770877944326
+    },
+    "top": {
+      "bbox": [
+        147,
+        140,
+        1389,
+        911
+      ],
+      "w": 1242,
+      "h": 771,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        264,
+        911,
+        760
+      ],
+      "scale": 0.644122383252818
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 0,
+    "front_right_height_px": 1,
+    "right_top_depth_px": 26,
+    "depth_relative_error": 0.05
+  },
+  "limitations": "AI生成側背面為推定，三視比例仍需模型校準。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

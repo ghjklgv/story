@@ -1,0 +1,39 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "uniform_scaling_only": true,
+  "views": {
+    "oblique": {
+      "solid_bbox_size": [
+        586,
+        790
+      ],
+      "scale": 0.8186528497409327
+    },
+    "front": {
+      "solid_bbox_size": [
+        601,
+        790
+      ],
+      "scale": 0.7287822878228782
+    },
+    "right": {
+      "solid_bbox_size": [
+        753,
+        790
+      ],
+      "scale": 0.8077709611451943
+    },
+    "top": {
+      "solid_bbox_size": [
+        601,
+        734
+      ],
+      "scale": 0.7922382653905695
+    }
+  },
+  "depth_relative_error": 0.025232403718459494,
+  "status": "pending_visual_review"
+}

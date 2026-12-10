@@ -1,0 +1,82 @@
+{
+  "game": {
+    "source": "exec-0c4a2f2e-528c-4285-b487-fb97acb0338d.png",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "ink_extent_px": [
+      401,
+      540
+    ],
+    "bbox_a128": [
+      313,
+      243,
+      712,
+      781
+    ],
+    "alpha_0": 912593,
+    "alpha_255": 133857,
+    "alpha_partial": 2126
+  },
+  "front": {
+    "source": "exec-052cbabb-7aff-4f88-be26-e40f5c592ae4.png",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "ink_extent_px": [
+      404,
+      540
+    ],
+    "bbox_a128": [
+      311,
+      243,
+      713,
+      781
+    ],
+    "alpha_0": 902480,
+    "alpha_255": 143957,
+    "alpha_partial": 2139
+  },
+  "right": {
+    "source": "exec-e2736ebb-9c3c-4ffe-9b18-847660a84189.png",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "ink_extent_px": [
+      464,
+      540
+    ],
+    "bbox_a128": [
+      281,
+      243,
+      743,
+      781
+    ],
+    "alpha_0": 910627,
+    "alpha_255": 135245,
+    "alpha_partial": 2704
+  },
+  "top": {
+    "source": "exec-fe753e6d-488f-4589-b37d-0dcb757cd233.png",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "ink_extent_px": [
+      404,
+      455
+    ],
+    "bbox_a128": [
+      311,
+      286,
+      713,
+      739
+    ],
+    "alpha_0": 933413,
+    "alpha_255": 113531,
+    "alpha_partial": 1632
+  }
+}

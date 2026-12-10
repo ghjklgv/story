@@ -1,0 +1,51 @@
+{
+  "id": "B07",
+  "triangles": 1770,
+  "limit": 6000,
+  "mesh_objects": 99,
+  "dimensions_m": [
+    4.214200019836426,
+    3.309999942779541,
+    4.646113872528076
+  ],
+  "modifiers_applied": true,
+  "texture_source": "art/huaili-town/supplement/tiles",
+  "uv_world_repeat_m": 4,
+  "interior_depth": true,
+  "inferred": "Back walls, wall thickness, interior furniture and scale inferred from front reference; standalone AI orthographic images have conflicting depth.",
+  "reopened_blend_triangle_count": 1770,
+  "budget_pass": true,
+  "all_meshes_have_uv": true,
+  "missing_uv": [],
+  "zero_area_faces": 0,
+  "exact_duplicate_world_faces": [],
+  "open_boundary_objects": [
+    {
+      "object": "Teaching calligraphy decal",
+      "boundary_edges": 4,
+      "designed_surface_decal": true
+    }
+  ],
+  "packed_images": [
+    {
+      "name": "plaque.png",
+      "packed": true
+    },
+    {
+      "name": "plaster.png",
+      "packed": true
+    },
+    {
+      "name": "roof.png",
+      "packed": true
+    },
+    {
+      "name": "stone.png",
+      "packed": true
+    },
+    {
+      "name": "wood.png",
+      "packed": true
+    }
+  ]
+}

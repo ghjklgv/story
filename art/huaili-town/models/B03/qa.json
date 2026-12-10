@@ -1,0 +1,268 @@
+{
+  "id": "B03",
+  "name": "瓦頂小崗亭",
+  "tris": 1964,
+  "limit": 6000,
+  "dimensions_m": [
+    5.019999980926514,
+    3.740000009536743,
+    3.9600000381469727
+  ],
+  "components": [
+    {
+      "name": "Stone foundation",
+      "tris": 44
+    },
+    {
+      "name": "Interior floor",
+      "tris": 44
+    },
+    {
+      "name": "Back wall",
+      "tris": 44
+    },
+    {
+      "name": "Side wall",
+      "tris": 44
+    },
+    {
+      "name": "Gable",
+      "tris": 8
+    },
+    {
+      "name": "Side wall.001",
+      "tris": 44
+    },
+    {
+      "name": "Gable.001",
+      "tris": 8
+    },
+    {
+      "name": "Front sill wall",
+      "tris": 44
+    },
+    {
+      "name": "Front upper wall",
+      "tris": 44
+    },
+    {
+      "name": "Window dividing wall",
+      "tris": 44
+    },
+    {
+      "name": "Window dividing wall.001",
+      "tris": 44
+    },
+    {
+      "name": "Window dividing wall.002",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice jamb",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice jamb.001",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice lintel",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice lintel.001",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice vertical",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice vertical.001",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice vertical.002",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice horizontal",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice horizontal.001",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice jamb.002",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice jamb.003",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice lintel.002",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice lintel.003",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice vertical.003",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice vertical.004",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice vertical.005",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice horizontal.002",
+      "tris": 44
+    },
+    {
+      "name": "Recessed lattice horizontal.003",
+      "tris": 44
+    },
+    {
+      "name": "Corner post",
+      "tris": 44
+    },
+    {
+      "name": "Corner post.001",
+      "tris": 44
+    },
+    {
+      "name": "Corner post.002",
+      "tris": 44
+    },
+    {
+      "name": "Corner post.003",
+      "tris": 44
+    },
+    {
+      "name": "Interior bench",
+      "tris": 44
+    },
+    {
+      "name": "Bench leg",
+      "tris": 44
+    },
+    {
+      "name": "Bench leg.001",
+      "tris": 44
+    },
+    {
+      "name": "Gray tile roof-1",
+      "tris": 68
+    },
+    {
+      "name": "Gray tile roof eave",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.001",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.002",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.003",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.004",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.005",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.006",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.007",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.008",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.009",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof1",
+      "tris": 64
+    },
+    {
+      "name": "Gray tile roof eave.001",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.010",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.011",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.012",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.013",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.014",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.015",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.016",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.017",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.018",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof verge.019",
+      "tris": 12
+    },
+    {
+      "name": "Gray tile roof ridge",
+      "tris": 12
+    }
+  ],
+  "packed_textures": true,
+  "assumptions": [
+    "以全鎮及斜視決定比例，AI三視衝突處以可建造結構補全",
+    "所有尺寸依2公尺門高等視覺基準推定",
+    "背面與室內陳設依相鄰結構推定"
+  ],
+  "status": "pending_render_review"
+}

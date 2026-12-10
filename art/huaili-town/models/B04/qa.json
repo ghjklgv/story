@@ -1,0 +1,232 @@
+{
+  "id": "B04",
+  "name": "土地小祠",
+  "tris": 1556,
+  "limit": 6000,
+  "dimensions_m": [
+    3.3523380756378174,
+    3.5,
+    4.2829508781433105
+  ],
+  "components": [
+    {
+      "name": "Raised shrine platform",
+      "tris": 44
+    },
+    {
+      "name": "Stone access step",
+      "tris": 44
+    },
+    {
+      "name": "Stone access step.001",
+      "tris": 44
+    },
+    {
+      "name": "Stone access step.002",
+      "tris": 44
+    },
+    {
+      "name": "Stone access step.003",
+      "tris": 44
+    },
+    {
+      "name": "Sanctum rear",
+      "tris": 44
+    },
+    {
+      "name": "Side wall",
+      "tris": 44
+    },
+    {
+      "name": "Stone column shoe",
+      "tris": 44
+    },
+    {
+      "name": "Vermilion column",
+      "tris": 44
+    },
+    {
+      "name": "Side wall.001",
+      "tris": 44
+    },
+    {
+      "name": "Stone column shoe.001",
+      "tris": 44
+    },
+    {
+      "name": "Vermilion column.001",
+      "tris": 44
+    },
+    {
+      "name": "Lintel",
+      "tris": 44
+    },
+    {
+      "name": "Offering altar",
+      "tris": 44
+    },
+    {
+      "name": "Altar slab",
+      "tris": 44
+    },
+    {
+      "name": "Statue pedestal",
+      "tris": 44
+    },
+    {
+      "name": "Seated deity robe",
+      "tris": 100
+    },
+    {
+      "name": "Deity head",
+      "tris": 100
+    },
+    {
+      "name": "Deity pointed beard",
+      "tris": 28
+    },
+    {
+      "name": "Deity ceremonial hat",
+      "tris": 28
+    },
+    {
+      "name": "Deity eyes",
+      "tris": 12
+    },
+    {
+      "name": "Deity eyes.001",
+      "tris": 12
+    },
+    {
+      "name": "Deity arms",
+      "tris": 12
+    },
+    {
+      "name": "Deity arms.001",
+      "tris": 12
+    },
+    {
+      "name": "Deity staff",
+      "tris": 12
+    },
+    {
+      "name": "Candle holder",
+      "tris": 44
+    },
+    {
+      "name": "Candle",
+      "tris": 44
+    },
+    {
+      "name": "Candle holder.001",
+      "tris": 44
+    },
+    {
+      "name": "Candle.001",
+      "tris": 44
+    },
+    {
+      "name": "Shrine roof",
+      "tris": 84
+    },
+    {
+      "name": "Shrine roof ridge",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.001",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.002",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.003",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.004",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.005",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.006",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.007",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.008",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.009",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.010",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.011",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.012",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.013",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.014",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.015",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.016",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.017",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.018",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof hip trim.019",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof eave",
+      "tris": 12
+    },
+    {
+      "name": "Shrine roof eave.001",
+      "tris": 12
+    }
+  ],
+  "packed_textures": true,
+  "assumptions": [
+    "以全鎮及斜視決定比例，AI三視衝突處以可建造結構補全",
+    "所有尺寸依2公尺門高等視覺基準推定",
+    "背面與室內陳設依相鄰結構推定"
+  ],
+  "status": "pending_render_review"
+}

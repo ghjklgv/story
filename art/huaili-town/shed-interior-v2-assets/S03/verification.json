@@ -1,0 +1,89 @@
+{
+  "id": "S03",
+  "source": "../../shed-interior-hd2d-v2.png",
+  "scalePixelsPerMeter": 600,
+  "expectedLengthMeters": 0.42,
+  "status": "造型參考；獨立生成，等比配準；正頂視長軸同寬，重生右視後正交截面對齊。背側與手掌遮住端部推定。",
+  "images": [
+    {
+      "file": "S03_game.png",
+      "bbox": [
+        397,
+        446,
+        626,
+        578
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25f22-fbdc-7032-804a-bd3e1a60ca88/exec-57854665-2ac4-40a1-83b4-755310db301e.png",
+      "sourceSha256": "786c5796dfaa3eacde07966ecdace7e15229e9c12d614c7040b4f280ee80337f",
+      "ratio": 0.27858880778588807
+    },
+    {
+      "file": "S03_front.png",
+      "bbox": [
+        386,
+        498,
+        638,
+        525
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25f22-fbdc-7032-804a-bd3e1a60ca88/exec-286111eb-f028-456f-8829-7c5364a2f03d.png",
+      "sourceSha256": "43a9987d3e5163b6099bdb3a20ad8fba91fc6597c19d78fa484a8ad868778da2",
+      "ratio": 0.12631578947368421
+    },
+    {
+      "file": "S03_right.png",
+      "bbox": [
+        501,
+        498,
+        522,
+        525
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25f22-fbdc-7032-804a-bd3e1a60ca88/exec-b5c1f6ba-f3a4-4f15-af06-6cba218e55bd.png",
+      "sourceSha256": "e9489b126eea118132535dadfad0ba1d0b07f40878c4b1216de9cf345cc0ed85",
+      "ratio": 0.059159482758620686
+    },
+    {
+      "file": "S03_top.png",
+      "bbox": [
+        386,
+        501,
+        638,
+        522
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25f22-fbdc-7032-804a-bd3e1a60ca88/exec-6e7ebb5b-7f79-47f6-bd9b-b33e98849ed3.png",
+      "sourceSha256": "dacd46a958feef79a945fcb283fb191aabc744d1a89396d53be61055f6fe83d4",
+      "ratio": 0.22241835834068843
+    }
+  ]
+}

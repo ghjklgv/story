@@ -1,0 +1,48 @@
+{
+  "id": "B02",
+  "name": "北境石城牆段",
+  "tris": 308,
+  "limit": 6000,
+  "dimensions_m": [
+    5.139999866485596,
+    0.8600000143051147,
+    3.0350000858306885
+  ],
+  "components": [
+    {
+      "name": "Solid stone wall",
+      "tris": 44
+    },
+    {
+      "name": "Stone coping",
+      "tris": 44
+    },
+    {
+      "name": "Crenel block",
+      "tris": 44
+    },
+    {
+      "name": "Crenel block.001",
+      "tris": 44
+    },
+    {
+      "name": "Crenel block.002",
+      "tris": 44
+    },
+    {
+      "name": "Crenel block.003",
+      "tris": 44
+    },
+    {
+      "name": "Wall foundation",
+      "tris": 44
+    }
+  ],
+  "packed_textures": true,
+  "assumptions": [
+    "以全鎮及斜視決定比例，AI三視衝突處以可建造結構補全",
+    "所有尺寸依2公尺門高等視覺基準推定",
+    "背面與室內陳設依相鄰結構推定"
+  ],
+  "status": "pending_render_review"
+}

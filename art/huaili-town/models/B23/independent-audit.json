@@ -1,0 +1,688 @@
+{
+  "id": "B23",
+  "reopened_blend": true,
+  "evaluated_tris": 4334,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 135,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Stall corner post",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone foot",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Rope loop around post",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall corner post.001",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone foot.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Rope loop around post.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall corner post.002",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone foot.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Rope loop around post.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall corner post.003",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone foot.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Rope loop around post.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall side rail",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall side rail.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall side rail.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall side rail.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Stall rear rail",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Sagging blue cotton",
+      "tris": 920,
+      "uv": true
+    },
+    {
+      "name": "Scalloped blue valance",
+      "tris": 292,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.001",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.002",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.003",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.004",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.005",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.006",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.007",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.008",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.009",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.010",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.011",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.012",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.013",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.014",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.015",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.016",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.017",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.018",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.019",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.020",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.021",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.022",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.023",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.024",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.025",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.026",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.027",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.028",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.029",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.030",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.031",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.032",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.033",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.034",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold scalloped hem.035",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.010",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.011",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.012",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.013",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Gold flower petal.014",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Side scalloped valance",
+      "tris": 196,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.001",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.002",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.003",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.004",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.005",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.006",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.007",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.008",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.009",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.010",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.011",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.012",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.013",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.014",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.015",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.016",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.017",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.018",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.019",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.020",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.021",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.022",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.023",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side scalloped valance.001",
+      "tris": 196,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.024",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.025",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.026",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.027",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.028",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.029",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.030",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.031",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.032",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.033",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.034",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.035",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.036",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.037",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.038",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.039",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.040",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.041",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.042",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.043",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.044",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.045",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.046",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Side gold hem.047",
+      "tris": 16,
+      "uv": true
+    },
+    {
+      "name": "Counter leg",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter leg.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter leg.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter leg.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter plank",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter plank.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter plank.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter plank.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter front panel",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter front rail",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Counter front rail.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Panel vertical stile",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Panel vertical stile.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Panel vertical stile.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "STUDIO ground excluded from asset tris",
+      "tris": 2,
+      "uv": true
+    }
+  ]
+}

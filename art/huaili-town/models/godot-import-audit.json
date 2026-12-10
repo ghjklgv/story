@@ -1,0 +1,186 @@
+[
+  {
+    "id": "B01",
+    "loaded": true,
+    "mesh_instances": 136,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 136
+  },
+  {
+    "id": "B02",
+    "loaded": true,
+    "mesh_instances": 7,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 7
+  },
+  {
+    "id": "B03",
+    "loaded": true,
+    "mesh_instances": 62,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 62
+  },
+  {
+    "id": "B04",
+    "loaded": true,
+    "mesh_instances": 53,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 53
+  },
+  {
+    "id": "B05",
+    "loaded": true,
+    "mesh_instances": 333,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 333
+  },
+  {
+    "id": "B06",
+    "loaded": true,
+    "mesh_instances": 319,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 319
+  },
+  {
+    "id": "B07",
+    "loaded": true,
+    "mesh_instances": 99,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 99
+  },
+  {
+    "id": "B08",
+    "loaded": true,
+    "mesh_instances": 210,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 210
+  },
+  {
+    "id": "B09",
+    "loaded": true,
+    "mesh_instances": 89,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 89
+  },
+  {
+    "id": "B10",
+    "loaded": true,
+    "mesh_instances": 59,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 59
+  },
+  {
+    "id": "B11",
+    "loaded": true,
+    "mesh_instances": 253,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 253
+  },
+  {
+    "id": "B12",
+    "loaded": true,
+    "mesh_instances": 72,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 72
+  },
+  {
+    "id": "B13",
+    "loaded": true,
+    "mesh_instances": 153,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 153
+  },
+  {
+    "id": "B14",
+    "loaded": true,
+    "mesh_instances": 144,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 144
+  },
+  {
+    "id": "B15",
+    "loaded": true,
+    "mesh_instances": 162,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 162
+  },
+  {
+    "id": "B16",
+    "loaded": true,
+    "mesh_instances": 205,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 205
+  },
+  {
+    "id": "B17",
+    "loaded": true,
+    "mesh_instances": 71,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 71
+  },
+  {
+    "id": "B18",
+    "loaded": true,
+    "mesh_instances": 22,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 22
+  },
+  {
+    "id": "B19",
+    "loaded": true,
+    "mesh_instances": 151,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 151
+  },
+  {
+    "id": "B20",
+    "loaded": true,
+    "mesh_instances": 221,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 221
+  },
+  {
+    "id": "B21",
+    "loaded": true,
+    "mesh_instances": 84,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 84
+  },
+  {
+    "id": "B22",
+    "loaded": true,
+    "mesh_instances": 80,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 80
+  },
+  {
+    "id": "B23",
+    "loaded": true,
+    "mesh_instances": 134,
+    "missing_materials": 0,
+    "missing_meshes": 0,
+    "surfaces": 134
+  }
+]

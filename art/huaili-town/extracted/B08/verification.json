@@ -1,0 +1,117 @@
+{
+  "id": "B08",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B08_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        138,
+        155,
+        1363,
+        890
+      ],
+      "w": 1225,
+      "h": 735,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        272,
+        911,
+        751
+      ],
+      "scale": 0.6530612244897959
+    },
+    "front": {
+      "bbox": [
+        92,
+        50,
+        1675,
+        813
+      ],
+      "w": 1583,
+      "h": 763,
+      "native": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        319,
+        912,
+        704
+      ],
+      "scale": 0.505369551484523
+    },
+    "right": {
+      "bbox": [
+        150,
+        139,
+        1408,
+        880
+      ],
+      "w": 1258,
+      "h": 741,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        184,
+        319,
+        839,
+        705
+      ],
+      "scale": 0.5203737756851432
+    },
+    "top": {
+      "bbox": [
+        93,
+        227,
+        1424,
+        795
+      ],
+      "w": 1331,
+      "h": 568,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        342,
+        911,
+        682
+      ],
+      "scale": 0.6010518407212622
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 1,
+    "front_right_height_px": 1,
+    "right_top_depth_px": 315,
+    "depth_relative_error": 0.481
+  },
+  "limitations": "母圖重試三次仍有背景灰霧，先保存建築空件版本。其餘三視待母圖通過後生成。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

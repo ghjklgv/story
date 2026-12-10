@@ -1,0 +1,48 @@
+{
+  "id": "B02",
+  "reopened_blend": true,
+  "evaluated_tris": 308,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 7,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Solid stone wall",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Stone coping",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Crenel block",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Crenel block.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Crenel block.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Crenel block.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Wall foundation",
+      "tris": 44,
+      "uv": true
+    }
+  ]
+}

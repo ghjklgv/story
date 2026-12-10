@@ -1,0 +1,117 @@
+{
+  "id": "B22",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B22_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        279,
+        256,
+        1036,
+        1020
+      ],
+      "w": 757,
+      "h": 764,
+      "native": [
+        1312,
+        1199
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        115,
+        113,
+        908,
+        911
+      ],
+      "scale": 1.0471204188481675
+    },
+    "front": {
+      "bbox": [
+        196,
+        159,
+        1116,
+        1059
+      ],
+      "w": 920,
+      "h": 900,
+      "native": [
+        1312,
+        1199
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        121,
+        911,
+        903
+      ],
+      "scale": 0.8695652173913043
+    },
+    "right": {
+      "bbox": [
+        285,
+        152,
+        1027,
+        1063
+      ],
+      "w": 742,
+      "h": 911,
+      "native": [
+        1312,
+        1199
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        194,
+        121,
+        830,
+        902
+      ],
+      "scale": 0.8590655276094115
+    },
+    "top": {
+      "bbox": [
+        249,
+        238,
+        1062,
+        957
+      ],
+      "w": 813,
+      "h": 719,
+      "native": [
+        1312,
+        1199
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        158,
+        912,
+        864
+      ],
+      "scale": 0.984009840098401
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 1,
+    "front_right_height_px": 1,
+    "right_top_depth_px": 70,
+    "depth_relative_error": 0.099
+  },
+  "limitations": "AI生成側背面為推定，三視比例仍需模型校準。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

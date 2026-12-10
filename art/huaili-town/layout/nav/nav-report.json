@@ -1,0 +1,456 @@
+{
+  "schema": "generate2dmap.nav_report.v1",
+  "status": "pass",
+  "method": "plan Appendix C validity (centre + 8 footprint samples against walk regions, solids, object footprints scaled once, tile collision and material classes) on a grid of cell max(1, round(r/2)) px; 4-neighbour moves open when segmentClear holds between node centres (samples every cell/2, plus the exact thin-gap centre path and one_way direction); BFS from every spawn and portal arrival to every interaction, exit, anchor slot and approach point",
+  "notProven": [
+    "that the collision data matches the painted art",
+    "positions closer than one grid cell to a blocker (the grid samples cell centres)",
+    "runtime movement code: map-runtime.mjs parity is tested during integration",
+    "links to maps not passed with --link"
+  ],
+  "checks": [
+    {
+      "id": "starts_valid",
+      "status": "pass",
+      "value": {
+        "starts": 1,
+        "blocked": []
+      },
+      "threshold": {
+        "blocked": 0
+      }
+    },
+    {
+      "id": "targets_reachable",
+      "status": "pass",
+      "value": {
+        "reachable": 20,
+        "total": 20,
+        "unreachable": []
+      },
+      "threshold": {
+        "unreachable": 0
+      }
+    },
+    {
+      "id": "portals_inside_world",
+      "status": "pass",
+      "value": {
+        "outside": []
+      },
+      "threshold": {
+        "outside": 0
+      }
+    },
+    {
+      "id": "arrivals_outside_triggers",
+      "status": "pass",
+      "value": {
+        "problems": 0
+      },
+      "threshold": {
+        "problems": 0
+      }
+    },
+    {
+      "id": "reciprocal_links",
+      "status": "pass",
+      "value": {
+        "links": [],
+        "notChecked": []
+      },
+      "threshold": {
+        "errors": 0
+      }
+    },
+    {
+      "id": "thin_gaps",
+      "status": "pass",
+      "value": 0,
+      "threshold": "reported: moves the thin-gap rule closed although every footprint sample was valid"
+    },
+    {
+      "id": "unreachable_walkable_area",
+      "status": "pass",
+      "value": {
+        "pockets": 0,
+        "cells": 0
+      },
+      "threshold": "reported"
+    },
+    {
+      "id": "blocked_rects_union",
+      "status": "pass",
+      "value": {
+        "rects": 83,
+        "blockedCells": 6950
+      },
+      "threshold": "union == blocked cells"
+    },
+    {
+      "id": "footprints_scaled_once",
+      "status": "pass",
+      "value": {
+        "objectSolids": 0
+      },
+      "threshold": "object footprint x scale, never inflated by the actor radius"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "../../../../Users/a00911621/Documents/story/art/huaili-town/layout/map-bundle.json",
+      "sha256": "237e0318b107dde8b8aea03ec8f56a1f7197fcd96bbc124406710187be7ed2c0",
+      "bytes": 18330
+    },
+    {
+      "path": "../../../../Users/a00911621/Documents/story/art/huaili-town/layout/ground-plan.png",
+      "sha256": "3e1a5ce23f3664bf45373f375285ad8a9b8467cbf2706df305d347bb12c59752",
+      "bytes": 2377
+    }
+  ],
+  "outputs": [
+    {
+      "path": "nav-grid.json",
+      "sha256": "23d4faaf93f5ec74a90976ee4235e80226de7dc5d138d76b569ccb41198271c7",
+      "bytes": 58726
+    },
+    {
+      "path": "nav-debug.png",
+      "sha256": "e4c3aea78d345ace93342c2344787d75a01cb03b5b5c88428808f8146a845c27",
+      "bytes": 3988
+    }
+  ],
+  "tool": {
+    "name": "map_nav.py",
+    "version": "0.7.0"
+  },
+  "map": "huaili",
+  "cell": 1,
+  "starts": [
+    {
+      "kind": "spawn",
+      "id": "gate",
+      "point": [
+        108.8,
+        27.0
+      ],
+      "reachable": true,
+      "steps": 0,
+      "node": [
+        108.5,
+        26.5
+      ],
+      "reason": null
+    }
+  ],
+  "targets": [
+    {
+      "kind": "interaction",
+      "id": "entry",
+      "point": [
+        108.8,
+        27.0
+      ],
+      "reachable": true,
+      "steps": 0,
+      "node": [
+        107.5,
+        25.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "fork",
+      "point": [
+        106.2,
+        15.0
+      ],
+      "reachable": true,
+      "steps": 9,
+      "node": [
+        106.5,
+        16.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "tree",
+      "point": [
+        98.6,
+        20.3
+      ],
+      "reachable": true,
+      "steps": 11,
+      "node": [
+        100.5,
+        20.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "shrine",
+      "point": [
+        98.1,
+        8.2
+      ],
+      "reachable": true,
+      "steps": 23,
+      "node": [
+        99.5,
+        9.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "north",
+      "point": [
+        108.0,
+        3.0
+      ],
+      "reachable": true,
+      "steps": 21,
+      "node": [
+        107.5,
+        4.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "east",
+      "point": [
+        196.0,
+        12.0
+      ],
+      "reachable": true,
+      "steps": 98,
+      "node": [
+        194.5,
+        11.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "school",
+      "point": [
+        32.0,
+        30.0
+      ],
+      "reachable": true,
+      "steps": 73,
+      "node": [
+        33.5,
+        29.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "smith",
+      "point": [
+        172.0,
+        30.0
+      ],
+      "reachable": true,
+      "steps": 67,
+      "node": [
+        170.5,
+        30.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "tea",
+      "point": [
+        28.0,
+        68.0
+      ],
+      "reachable": true,
+      "steps": 115,
+      "node": [
+        28.5,
+        66.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "well",
+      "point": [
+        146.0,
+        60.0
+      ],
+      "reachable": true,
+      "steps": 64,
+      "node": [
+        144.5,
+        59.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "flower",
+      "point": [
+        96.0,
+        56.0
+      ],
+      "reachable": true,
+      "steps": 35,
+      "node": [
+        96.5,
+        54.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "market",
+      "point": [
+        86.0,
+        92.0
+      ],
+      "reachable": true,
+      "steps": 81,
+      "node": [
+        86.5,
+        90.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "shi",
+      "point": [
+        34.0,
+        106.0
+      ],
+      "reachable": true,
+      "steps": 147,
+      "node": [
+        34.5,
+        104.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "zheng",
+      "point": [
+        160.0,
+        116.0
+      ],
+      "reachable": true,
+      "steps": 134,
+      "node": [
+        159.5,
+        114.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "practice",
+      "point": [
+        164.0,
+        100.0
+      ],
+      "reachable": true,
+      "steps": 122,
+      "node": [
+        163.5,
+        98.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "shed",
+      "point": [
+        184.0,
+        96.0
+      ],
+      "reachable": true,
+      "steps": 138,
+      "node": [
+        183.5,
+        94.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "inn",
+      "point": [
+        104.0,
+        86.0
+      ],
+      "reachable": true,
+      "steps": 63,
+      "node": [
+        104.5,
+        84.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "herb",
+      "point": [
+        130.0,
+        70.0
+      ],
+      "reachable": true,
+      "steps": 58,
+      "node": [
+        129.5,
+        68.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "grain",
+      "point": [
+        130.0,
+        102.0
+      ],
+      "reachable": true,
+      "steps": 90,
+      "node": [
+        128.5,
+        101.5
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "south",
+      "point": [
+        86.0,
+        124.0
+      ],
+      "reachable": true,
+      "steps": 113,
+      "node": [
+        86.5,
+        122.5
+      ],
+      "reason": null
+    }
+  ],
+  "links": [],
+  "thinGaps": [],
+  "unreachablePockets": [],
+  "bundleNav": {
+    "cell": 1,
+    "grid": "nav-grid.json"
+  },
+  "problems": []
+}

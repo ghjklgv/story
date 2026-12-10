@@ -1,0 +1,32 @@
+{
+  "id": "V06",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "uniform_scaling_only": true,
+  "registered_dimensions": {
+    "oblique": [
+      800,
+      300
+    ],
+    "front": [
+      800,
+      281
+    ],
+    "right": [
+      280,
+      281
+    ],
+    "top": [
+      800,
+      340
+    ]
+  },
+  "projection_differences": {
+    "front_top_width_pct": 0.0,
+    "front_right_height_pct": 0.0,
+    "right_top_depth_pct": 17.65
+  },
+  "status": "尺度待修正"
+}

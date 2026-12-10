@@ -1,0 +1,5448 @@
+{
+  "source_sha256": "b2b6e8ecba2ef6c4aea6b944f2ddb08a625713cae63fb05917eb2befa1c557ea",
+  "required": 334,
+  "generated": 334,
+  "items": [
+    {
+      "id": "B01",
+      "name": "北門樓與石拱門",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B01/B01_oblique.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "09170f9967ac48b85ba16ac9944461ca54e5440d0d019c4ab673cb0f86d6fb08"
+        },
+        {
+          "view": "front",
+          "path": "B01/B01_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "df4acf28b7fde7b01cfdb3fe4868d0d4e2dd7496b3a47ee5faa1263c93e2c8e2"
+        },
+        {
+          "view": "right",
+          "path": "B01/B01_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "92cc92e84b0dc716f1894e1aebd8579b1136feb2128200889073a3f38bbd66aa"
+        },
+        {
+          "view": "top",
+          "path": "B01/B01_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9b317976f5b70b8844a09692e36f27311ae352fd851478befadc901610c3c655"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B02",
+      "name": "北境石城牆段",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B02/B02_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "bb4034b75535ca7db21c935f8aad6efd609d41be009aa39c81641d1627fa68a2"
+        },
+        {
+          "view": "front",
+          "path": "B02/B02_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "75b1d2473c8bb03f64329ed827478065355fd5b7f71c80cf861ede4fe3668c88"
+        },
+        {
+          "view": "right",
+          "path": "B02/B02_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4c5445ec859b9c51996dd36d8211f7f859fbd5e596ff0933b7cfb6e8d6d81d61"
+        },
+        {
+          "view": "top",
+          "path": "B02/B02_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "919b6775470f7302e267c4b79ada81ee2fd872e7373e173c85b5fb2c359f58c2"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B03",
+      "name": "瓦頂小崗亭",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B03/B03_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "85194a4932b5712f3ed6f5fe8e95e1ccda11cb622df4f5b372c4315c0c1956b7"
+        },
+        {
+          "view": "front",
+          "path": "B03/B03_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "b9aeadf4efaef7b823d0e7ce6cffb6cce07882f16ae98677fe8106312f9191f0"
+        },
+        {
+          "view": "right",
+          "path": "B03/B03_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a52bff3b1102e98537465cb864d63420bdee730650a000a5696d9a8b4fc2001f"
+        },
+        {
+          "view": "top",
+          "path": "B03/B03_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "777cdbb8438ebfe44f3282243ce7920732c29cc8b79f16a78176c674fce0d7d6"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B04",
+      "name": "土地小祠",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B04/B04_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "56486a210cb155c5aa89f6bbd08e443d338177cde0aaf9e13c2c43e347db170a"
+        },
+        {
+          "view": "front",
+          "path": "B04/B04_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0eb23eb15fe0f62b03549938607e638c2b631dfa0e1b356ae53bd787b3d0d207"
+        },
+        {
+          "view": "right",
+          "path": "B04/B04_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            254
+          ],
+          "sha256": "3f20b2107ffe4af726e3fc79bc8c6b61ee2fc95a7a39d128565eb7bc10f9c180"
+        },
+        {
+          "view": "top",
+          "path": "B04/B04_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "aff29a75874b77926ec63e465d160b6ffaf7eeb625026f9fb8db97d55437946b"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B05",
+      "name": "西側大堂",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B05/B05_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6ea901e8b2498c490093dc9cf91d87235c21264f74c84e2df3d9c1cc24fe35d2"
+        },
+        {
+          "view": "front",
+          "path": "B05/B05_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "5127cd3930ad56ee564e9af30455a4f77bc8e8f78973f06b1261f1bed2868966"
+        },
+        {
+          "view": "right",
+          "path": "B05/B05_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d176ab70aa4de487e932f1a1d272f09653b0ee758c527eb0f8ffcfa8aec9b4d1"
+        },
+        {
+          "view": "top",
+          "path": "B05/B05_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "62013c350592aee8c7f016afdddd24f923c6b1d48b2d37ace9b836b757fc4c82"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B06",
+      "name": "東側書院",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B06/B06_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "87fb557d4908412e7e0d19fd44bbcd63b28dc38f70e294523f43cf6424129bd9"
+        },
+        {
+          "view": "front",
+          "path": "B06/B06_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3a5513f60bc2c9b9a99de7355d78a3773190767f683fada696bbeaac04f9f57a"
+        },
+        {
+          "view": "right",
+          "path": "B06/B06_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a0864de789fced8d5570157a85fcc4ccefaa1ddd1260635b47ccd0a16e80991f"
+        },
+        {
+          "view": "top",
+          "path": "B06/B06_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "33c5dd9f646f2ada1971bb2da5ba1ce0efac841a69b1988227a1fa64a4503e61"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B07",
+      "name": "書院院門",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B07/B07_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4879e19f1cdf85605dda2847cdd803994cf3ef7b6819a6b586becca259c926e4"
+        },
+        {
+          "view": "front",
+          "path": "B07/B07_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "339ade6b1ddf54d21fa9c55c625d897723d760c448b08242392e8a3f312716eb"
+        },
+        {
+          "view": "right",
+          "path": "B07/B07_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f53b86be9d58c73b36413700ce12a624215007786bbc8b8b85910bba8aec034d"
+        },
+        {
+          "view": "top",
+          "path": "B07/B07_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "cd0fc10527f880eb87f6a288706ff7912cf74c4659f6cc4768fa387ff9646238"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B08",
+      "name": "鐵匠房",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B08/B08_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "867bf89f46d5e9eff49df5c268015a6f2c9e332beaad305b233d44aec8a62d30"
+        },
+        {
+          "view": "front",
+          "path": "B08/B08_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1caee78a6a28b9779ebc2775d214e741217ba16f3428608867a52c8b3862dc7e"
+        },
+        {
+          "view": "right",
+          "path": "B08/B08_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0951488bef19722e70ccf5cb2d4bb46d441f34f64000c0c1d04a7d1dd1c3bb99"
+        },
+        {
+          "view": "top",
+          "path": "B08/B08_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "eda7f65851ed46496fade098727066a6736234603951ae20867b442dd59040b8"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B09",
+      "name": "石爐與高煙囪",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B09/B09_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3abb61c8035f46a2479481fbdeecdb7fb13b69bc23612181d8d10cb21d1d4a71"
+        },
+        {
+          "view": "front",
+          "path": "B09/B09_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "bcdcfc3cc113811c60cb8dd04d96fe76c0ca52d4d1098e3bb5fc1ba6e9fcf077"
+        },
+        {
+          "view": "right",
+          "path": "B09/B09_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "01b133fc349d5f2fce48b00ab3d5a36d9f7ac2740a773b4f92d7ce831393a7e7"
+        },
+        {
+          "view": "top",
+          "path": "B09/B09_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "911141e4efc56557ca395d8b1876a90824da699e5a10bc78c00b2631bc8e3815"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B10",
+      "name": "井圈與轆轤架",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B10/B10_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e46b1b11ee1681e2e8c649f4c794e9731d8a3773dae4188b4c1e830b626c0240"
+        },
+        {
+          "view": "front",
+          "path": "B10/B10_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "74e2a586c2c8c9e47734e030162bed85458f1ef555f1b1d93d0f94cb1078975d"
+        },
+        {
+          "view": "right",
+          "path": "B10/B10_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1d5bba87f410cec5faf7ac7388d20993756a16ee76dc708124d913baaa18d411"
+        },
+        {
+          "view": "top",
+          "path": "B10/B10_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a55596994ee3228946912a841e67c90044c1a0a6d2b1dc85bc876f118975796d"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B11",
+      "name": "西南農院正房",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B11/B11_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d607f8e35d43353823bc6373fadf8224c5ef97944c00cc8b57e6e6bd19891305"
+        },
+        {
+          "view": "front",
+          "path": "B11/B11_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "5d7b492a99db021a06f086e4d356874e93addfba8d60784be0c90d87867fe223"
+        },
+        {
+          "view": "right",
+          "path": "B11/B11_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "40034713d4f632e7775ae3608e6202642b5a72891c5ea93ddc274d10e4446522"
+        },
+        {
+          "view": "top",
+          "path": "B11/B11_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "03e7f2311a07dd680b1d58c4a5cecb83d524f6c0d9b0bbc3370b9cf1252e1e8e"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B12",
+      "name": "農院瓦頂門樓",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B12/B12_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "797466402a84a8146944efd22de65db2559d822e5dcac8d0864e8bef6baa6fb1"
+        },
+        {
+          "view": "front",
+          "path": "B12/B12_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0a93d926bb502c16a88fbea3bb8b6af2dfb3a4f3e9288c6365abc8ee6009dfd2"
+        },
+        {
+          "view": "right",
+          "path": "B12/B12_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "088522901ad3bd0da06b9693fc1accb8d610f3a1e22f7b1c3089a1c0a77d9002"
+        },
+        {
+          "view": "top",
+          "path": "B12/B12_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "04672905bbc5fe9c5d749c974aea807cb5b8bdbd8073e87c13d56c477e251547"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B13",
+      "name": "鄭家後場廳堂",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B13/B13_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ef6187d22e736a78d1f75c518e93520f164ea4b08a34474acdb172feb46b9c8c"
+        },
+        {
+          "view": "front",
+          "path": "B13/B13_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4e51dc2d876c81e2ff72b1772d84691be39232f48151c82788e822d3c1cad3f5"
+        },
+        {
+          "view": "right",
+          "path": "B13/B13_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6ec9438ffce328ce58728a86738c9412047a1994586e1c88a532d8b11b73e50a"
+        },
+        {
+          "view": "top",
+          "path": "B13/B13_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "73c1447157b0528b45f1e851c482a91e56d648f461c36b374214bbe533e3ef81"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B14",
+      "name": "鄭家臨街長廂",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B14/B14_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4748304016b3843f9ed37bda084d9dc354ca0901b1b883bacd1c7499fb78128f"
+        },
+        {
+          "view": "front",
+          "path": "B14/B14_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "308a6f3b246cd143572249904039d767125f3d041c1f799cc899dac0746a34da"
+        },
+        {
+          "view": "right",
+          "path": "B14/B14_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "375e67642dbffbaab93b92765877024e120246fa43e7d80828cc819df2754db9"
+        },
+        {
+          "view": "top",
+          "path": "B14/B14_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "b7be1ef48f3ecbbf352a0121edff1b443ffb17daffb470b63f1f12e19aea97b2"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B15",
+      "name": "鄭家內場廂房",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B15/B15_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "91c12ce3662a44452b84480a18a72a5580ca5d66cc30ffc73cef35191537fecd"
+        },
+        {
+          "view": "front",
+          "path": "B15/B15_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8fb14a3872b874d313864130fa154efdfb4baed9475467deca08597b56cda641"
+        },
+        {
+          "view": "right",
+          "path": "B15/B15_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "127b5407c924cf943c418240fb15e54896ea7e4be1af359476969dd62b184918"
+        },
+        {
+          "view": "top",
+          "path": "B15/B15_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c848b6254de6616c8f44c5a0eeb0da12e69342daff03b089048efdec79edc100"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B16",
+      "name": "鄭家武場門樓",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B16/B16_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1bba66a4e5a19139703ca0cfa61e478375c4b80e722f9ab6f3b0d936c9f2ca06"
+        },
+        {
+          "view": "front",
+          "path": "B16/B16_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1210dcada206f5570fb76f2940242c94ce0c0e7f21599fc1ababb788f638c395"
+        },
+        {
+          "view": "right",
+          "path": "B16/B16_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "dc04d0b8cf540c284062d760d67261de985a1126a55e2f0f266fd38a700fe54e"
+        },
+        {
+          "view": "top",
+          "path": "B16/B16_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "197c1c705023f55c9efaa9a84a0b457894695e911ffcbfcf9f780994bd53d950"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B17",
+      "name": "灰瓦封閉院牆",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B17/B17_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7f0013a2871ad6caf58dbc41646d20068d30bd0e72e85962f090eab24c84d432"
+        },
+        {
+          "view": "front",
+          "path": "B17/B17_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "310f36272deee617f554c8b15e387e47974c62d6d83bbe033d9a22f5dd1e45ad"
+        },
+        {
+          "view": "right",
+          "path": "B17/B17_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a0a5f7c74277b49b34f1433bf84890166769846a9df1eaa70bc195ade9418b70"
+        },
+        {
+          "view": "top",
+          "path": "B17/B17_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3734292c8395550bd297a03422962412c5688ac3d14347d373faf56116b00d5b"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B18",
+      "name": "矮石田界與擋牆",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B18/B18_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0d212c55cc112662524d3375465cc87c01f43c52fed0ed3c9b356cd24b532aa6"
+        },
+        {
+          "view": "front",
+          "path": "B18/B18_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9aad8a2b6f75ab45cb998d4ecba023068c5f9600c771171bc8bbaff55eed3251"
+        },
+        {
+          "view": "right",
+          "path": "B18/B18_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "737badc596957a35a1ee9bdab1d33f483df684bedb483dbdaa0979eb843747a9"
+        },
+        {
+          "view": "top",
+          "path": "B18/B18_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "45f3ec57f48067d5d0211bd7bb8b8e4d953c4169d8b1de499c3601c335fc7c37"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B19",
+      "name": "單開間灰瓦民宅",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B19/B19_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "75a628abba593aa5782213a13158f0ecfdc27a97b5c8a66e3cfb4a818f06a199"
+        },
+        {
+          "view": "front",
+          "path": "B19/B19_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "431391aa479e6fb4ead26318c67ae755c582b50b781e10ffca2325d4adcd7948"
+        },
+        {
+          "view": "right",
+          "path": "B19/B19_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "518e9b0a8ad0a32022261be6d8330672e9b78cc7b83fff6d6c2ad00ade8909d8"
+        },
+        {
+          "view": "top",
+          "path": "B19/B19_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fbfb98f9796a5361ea449f4eb69ef24637e3c711e6fe02b069d72c13efbc71f9"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B20",
+      "name": "雙開間帶側翼民宅",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B20/B20_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "02a4a8b9ccfbfda1be366711ed569dbce2d537b7a8c7f5ea462414b9aacf2bf0"
+        },
+        {
+          "view": "front",
+          "path": "B20/B20_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2608df25400abdc9d69775d435f4401f9c810e20ce8333967d3dcae0204e061f"
+        },
+        {
+          "view": "right",
+          "path": "B20/B20_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c6cda42c0d951259ebcdf8c60be65f37487f58368d7fe8370bfaed6334b4945a"
+        },
+        {
+          "view": "top",
+          "path": "B20/B20_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "5d4d8701bbaf6a15e0d929db6f0d2b4c2e0cb239b9a0e0f1f08cc4bd94bff8e3"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B21",
+      "name": "敞口柴棚與木架棚",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B21/B21_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "49289adf2fda8b13f824c626eb08d18a01c50adff84ae9cd0ea905d25b427279"
+        },
+        {
+          "view": "front",
+          "path": "B21/B21_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9794283813fe12d6779f151b8c36a5f96a81ab0e758a470e770cd352a2797233"
+        },
+        {
+          "view": "right",
+          "path": "B21/B21_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9e442bf9efba122cfa9f9a6523421138018e6cebd0d3becffc680ef46df50854"
+        },
+        {
+          "view": "top",
+          "path": "B21/B21_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ca17bdb78938b09275606a52dadf162a301852bd1fc79271addae9e892bf9107"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B22",
+      "name": "小型田邊架棚",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B22/B22_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a7af209a8b8f7c8d55f3d5369df2ffb256ebad20afaa5374717c2e9fc82bc3a7"
+        },
+        {
+          "view": "front",
+          "path": "B22/B22_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2e23063ef4070a0f7dc74abc20d6fe31eeacf0079b18644547516621068ebf73"
+        },
+        {
+          "view": "right",
+          "path": "B22/B22_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "16cd5c38975097710515d4b9effb15aa32f8854fc0ad9fc054e1b425a736108d"
+        },
+        {
+          "view": "top",
+          "path": "B22/B22_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "665aba9e196aa15e7f42f2b4313642a708a11386382adc327547441ae8b31cd8"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "B23",
+      "name": "藍布菜攤骨架",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "B23/B23_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "060c676bfe671e236e7162e0c429b7a4ea6f41a95202a2777458cfda7f80e249"
+        },
+        {
+          "view": "front",
+          "path": "B23/B23_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2aae8e41983b510c8a550655af3b31c7c9b1e37a524009a144c32943c5b5c846"
+        },
+        {
+          "view": "right",
+          "path": "B23/B23_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "42d76070f462d49700bc7f039af3d606649e45a492475ee89619ebee0d4c456d"
+        },
+        {
+          "view": "top",
+          "path": "B23/B23_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a62139151134ea69c3f7fb80b32f0cfc6b399ee0a55b2b08938712bb25e27420"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V01",
+      "name": "老槐樹",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V01/V01_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7af0447dd3c5954010836ed98f947a532b2cd7ff47ac16e5687d25a469503afc"
+        },
+        {
+          "view": "front",
+          "path": "V01/V01_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fa572d7f121a1c0b4c5630e6c428c309286bae4379483cdd7c4cb9caf40f4d72"
+        },
+        {
+          "view": "right",
+          "path": "V01/V01_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2d57214d0205f9169183fa1b17016213e9a561aac7b6d57a67f1c1c157bd5c4f"
+        },
+        {
+          "view": "top",
+          "path": "V01/V01_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e7ff04e7282668b3a33e243e66f0e57cd90e8f145ca3ce34fe5348701a55b088"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V02",
+      "name": "粉花樹",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V02/V02_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9c1d3865439c46d034cf109e98d87afe81f9cc027beb2a8017e57090883da403"
+        },
+        {
+          "view": "front",
+          "path": "V02/V02_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "46a6f3ed1d72aa02b256e7fd1accd7b87e47485de545074ecb7548ed15b09482"
+        },
+        {
+          "view": "right",
+          "path": "V02/V02_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4a59749a31e8f968e3672fb03464a00ebe3e1ad7ade031c8c7eccc48611e0cfb"
+        },
+        {
+          "view": "top",
+          "path": "V02/V02_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2fa1b17327127e477f270b1cb5602e75f4e6c9ffee909251f1ec0ea9968cfdda"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V03",
+      "name": "白花小樹",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V03/V03_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3b277b466fefed23aa9f9d07e81cdc856a7df4b69d53255e1ddf19b483d0d3aa"
+        },
+        {
+          "view": "front",
+          "path": "V03/V03_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "cd9671fe94fe68fe247576cc90a215ea77da78c6dfbd9a388fecb33b211e179c"
+        },
+        {
+          "view": "right",
+          "path": "V03/V03_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6fd6d29c225f5d456613024c6948b84f51a612b35201fb27436caa20b858c5ff"
+        },
+        {
+          "view": "top",
+          "path": "V03/V03_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "574992824ae7ced28c24d3a8c9ca4fa3d12c6873a970fcdc0fb3fae6ea78c466"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V04",
+      "name": "落葉闊葉樹",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V04/V04_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "558840406d6621684adc230920063468235d834f3b2b477bf4f287e64e747f8c"
+        },
+        {
+          "view": "front",
+          "path": "V04/V04_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "dd6a5499f3abf25edff355a21a08a79e2fbaafce050db2be2df8516cd65e3167"
+        },
+        {
+          "view": "right",
+          "path": "V04/V04_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "80ba32d5d04e6fa409a69a33ed32a2bfb6578e6a256d149ddb589046e5ab460e"
+        },
+        {
+          "view": "top",
+          "path": "V04/V04_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "76fa172116f5fdbaec4fea330d5b8d0ee038374ba0974a98c5430bd9d0ac78f3"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V05",
+      "name": "竹林叢",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V05/V05_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "794c1a0b50879e676c85c309908eba6a184d44f475babd5912a6230b087de853"
+        },
+        {
+          "view": "front",
+          "path": "V05/V05_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f640459757130a7ba15ce36324551f7ef923598778db6a68339376296ca7c1fe"
+        },
+        {
+          "view": "right",
+          "path": "V05/V05_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "eed56fcb2d1a4f4b8b71c9bd89f3d63581e65221ef767459b779d40ff82a42b1"
+        },
+        {
+          "view": "top",
+          "path": "V05/V05_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "eb356e708005d9e169211079d15d622110728f7ee098072a491dfcc92d53b84d"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V06",
+      "name": "矮灌木與地被",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V06/V06_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f7a0959e62bb43318a3e8f4c1b2e239f5ef9b4f00607d13333c73ca2edd0db6c"
+        },
+        {
+          "view": "front",
+          "path": "V06/V06_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1eb601cbb788a6b1a8a2abd1c42b46223597ecd11a6978d6e00c53ffcf610a28"
+        },
+        {
+          "view": "right",
+          "path": "V06/V06_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8855b1adf382046e6b79e7f12d152ab0f0f01e30334d2ce22f4b04cf8192f020"
+        },
+        {
+          "view": "top",
+          "path": "V06/V06_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "eb3f5d46e393a3def323f68efab26371365568ee28d4cb9a266be014e4e2d704"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V07",
+      "name": "野花叢",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V07/V07_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6a44463c4e74b0c757d42ae62752a80910900193c3e3152dadd9dbc7dc421995"
+        },
+        {
+          "view": "front",
+          "path": "V07/V07_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2e79d7bbf38458ece0b9ffe59d18ba9179f41fd8914c95f272dcf3b0c6916804"
+        },
+        {
+          "view": "right",
+          "path": "V07/V07_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "399104878ff5c0b16e23e757eac6810c6ab68d20f2e76071d996b5867f3c5ae8"
+        },
+        {
+          "view": "top",
+          "path": "V07/V07_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1c8fdba0531d51733676ce35474eedd8392a89e4d0fa043021a53a145fa503e6"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V08",
+      "name": "菜畦作物",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V08/V08_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0cd0693694bdf40bbae1f1a68330c6a0b046dc03c1eaeef19f82dcab58f5746c"
+        },
+        {
+          "view": "front",
+          "path": "V08/V08_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "72947ebcb330f11d99943d8569d24eed6654d4ca40b1b03dbc5c42909bd4f129"
+        },
+        {
+          "view": "right",
+          "path": "V08/V08_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "628ea59bdeec4041c88538fdec313f0d1d98076118051cfe7558b0a326fc3ed5"
+        },
+        {
+          "view": "top",
+          "path": "V08/V08_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3e7fe5aa18aacdda89778968acbedf4fd55d7e87ebc2ccc12a837e8b22dae25f"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V09",
+      "name": "攀架蔬菜",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V09/V09_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "b178f9c4363ddc1a4e0c9bb4d58ccc93c5bec62a41380a1b96f7798aa4b2be8d"
+        },
+        {
+          "view": "front",
+          "path": "V09/V09_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f093837074ca136c8340bb2b9adbf8ea3e376281de74935c946102aaaa900991"
+        },
+        {
+          "view": "right",
+          "path": "V09/V09_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3fbccc0d89f42c3f8bd67c626791edd5692c40f17feb55ee621f874c51d72118"
+        },
+        {
+          "view": "top",
+          "path": "V09/V09_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9018a2586cd59851da7400654207f84ed1f06be19ccff8b56d7c6b4b2e508c47"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V10",
+      "name": "熟穀作物",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V10/V10_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1de4ee18f8011d79f7fbc7581aa8f1c60e09368346cbbaa496ab0efb0a536f7b"
+        },
+        {
+          "view": "front",
+          "path": "V10/V10_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c64be2cac3993422d877acc5d014cb3c48c3a8f4c1641a85b8d4b3f82b25ccf8"
+        },
+        {
+          "view": "right",
+          "path": "V10/V10_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ffee18a65c4eba75b091dc559da978e736ac9cd435e02dc65ab9930a7b053fee"
+        },
+        {
+          "view": "top",
+          "path": "V10/V10_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2fc8ee19b62dac143ca282f9e3c11d05a1a5ebf45db401896900cbfdbddc20cc"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V11",
+      "name": "高低立石",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V11/V11_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "16a4075051e610b06423bb88b3042fead077260851a30d79a6e6df284f0f37e7"
+        },
+        {
+          "view": "front",
+          "path": "V11/V11_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "808e06ee3d59204f6392c27b11be7e12db3c8cc545aa1ec77a5d184c14365b0f"
+        },
+        {
+          "view": "right",
+          "path": "V11/V11_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a983186d1f6078c6b8a1f6e02f178c118200f87b0dca3c18aeeb97398c923a67"
+        },
+        {
+          "view": "top",
+          "path": "V11/V11_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "08779a9192f80dad771a50a7b2c00e7f4625c4fab2f648fac9f6d4a1d52b8cf4"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "V12",
+      "name": "溪岸卵石組",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "V12/V12_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "533567022e3f4701cefc26cfbcdae223227ef9b1966c929fa30d783c906f8598"
+        },
+        {
+          "view": "front",
+          "path": "V12/V12_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "53467888f012704f3fd22233007ac76ac4ae744e4f23b51c57345c819a83b2db"
+        },
+        {
+          "view": "right",
+          "path": "V12/V12_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ee551b8c19a4b02ad5a83253c5df1dcd6a69f6cee32f6a2c53414731839cb7c9"
+        },
+        {
+          "view": "top",
+          "path": "V12/V12_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2ddd46987b1020f7956094342aebf5ca60895322773986c4c1997c2aa849c09c"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P01",
+      "name": "雙橫竹籬段",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P01/P01_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c8b0a20116dd91b07f3b5bfde18cb26bb841d81a2dc942d184968afa34a61e53"
+        },
+        {
+          "view": "front",
+          "path": "P01/P01_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "29b841cd90639b21cb300d3af8dccba0d14c4654a3acac8a11b0852966c4cec9"
+        },
+        {
+          "view": "right",
+          "path": "P01/P01_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9c88f7b68f1b7292e7f54a0dffcd7467ab845d2912255a197a2c837d96f1c3d7"
+        },
+        {
+          "view": "top",
+          "path": "P01/P01_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "90a1bef9d0ebb440b6e555dd3ee37eaad8cba2dd7bff49ac2009e805aa08bb1b"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P02",
+      "name": "柴堆",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P02/P02_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "601f32241a13dfdc20450482c381b41ca0ae8842ed3277c84691212c28d9a438"
+        },
+        {
+          "view": "front",
+          "path": "P02/P02_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "42ab08cf063e9a2b8f09fdb76c284510f082574f54c506257696ef3da0722bd3"
+        },
+        {
+          "view": "right",
+          "path": "P02/P02_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "749eef94b3cfccb295b2d828c92a2ce2cd17b09d709177660e8e82a7f69f6291"
+        },
+        {
+          "view": "top",
+          "path": "P02/P02_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1b5f59e2d7447479b26ddeb709da72f2972026f92ee8976343c9b275f0772bd9"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P03",
+      "name": "茶桌",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P03/P03_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "5a911295d6b3b2de53afee9a47d9f8defac870d86cc4be2de080049114a6b0b7"
+        },
+        {
+          "view": "front",
+          "path": "P03/P03_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "5a3ee2e62a172f19540b6b8092451f47d3c090eee820920b15d2384286465fc2"
+        },
+        {
+          "view": "right",
+          "path": "P03/P03_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "59368fdb078ade5aab775d2d558bf8f93a6b07b3d313972e72c9cfeeca59d633"
+        },
+        {
+          "view": "top",
+          "path": "P03/P03_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4029ead320806780c16007b5d588b2af3ef42d4443547704d1b2780f93781437"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P04",
+      "name": "長凳與矮凳",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P04/P04_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fd374a7373df2804fb8978c41329e192424623d1da43a68466897799c5df5a39"
+        },
+        {
+          "view": "front",
+          "path": "P04/P04_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "052b1812f1c64251486433f116f022702fe0821669e12a0763fdfa135c82c4ab"
+        },
+        {
+          "view": "right",
+          "path": "P04/P04_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4482070f374c810ff82ca2122a5f6f580d9b2154eb105ed5bc87723cab93ce8a"
+        },
+        {
+          "view": "top",
+          "path": "P04/P04_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fb737de4fdd7e5ca16ad344cd229a5ce34c7835f974f94330f9e68a132ce15d7"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P05",
+      "name": "茶具組",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P05/P05_oblique.png",
+          "size": [
+            1026,
+            1026
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ff20f3888dc9ad71c9be47566c72532a3bcd0a51c28d54f2cdb28b34b38f43a2"
+        },
+        {
+          "view": "front",
+          "path": "P05/P05_front.png",
+          "size": [
+            1026,
+            1026
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6b7b5a97078c0638b6e50272a618eaac8468e577385b2cd79508231094cac593"
+        },
+        {
+          "view": "right",
+          "path": "P05/P05_right.png",
+          "size": [
+            1026,
+            1026
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "13ffdd61ef494730be0cdb11fa26e3bf740acef76557dae630aeadc51fa170c8"
+        },
+        {
+          "view": "top",
+          "path": "P05/P05_top.png",
+          "size": [
+            1026,
+            1026
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "87b77aa44554f697a78b73336fad250149a29ff3e96451fafaffa1603cb801fb"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P06",
+      "name": "書案與座位",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P06/P06_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "279d9138a366524c7e0cd2ed3b2299bb15c6339d6cc1ed864ada9c2113f83bb8"
+        },
+        {
+          "view": "front",
+          "path": "P06/P06_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6ef613cde332a704ad6d7eaf31039e1899f260af7e84e1d7f8d49dcf9dfa0736"
+        },
+        {
+          "view": "right",
+          "path": "P06/P06_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ff59ca4fdc706c043a040f74b359bf5d2ef7442820a09dc060a27ee8fac8c21f"
+        },
+        {
+          "view": "top",
+          "path": "P06/P06_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "de640dee69be2f9641736b1fd95a85b68e8e1c24318c81fca7417111d19d334d"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P07",
+      "name": "講學字板",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P07/P07_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7cac4089407d94f4743d8a94334c8867765d47f55d8949673857743af329f037"
+        },
+        {
+          "view": "front",
+          "path": "P07/P07_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "38faa59f97eb72d8dc556052a76811213b892889aacf5f9cb18e3d3efaf3c8c1"
+        },
+        {
+          "view": "right",
+          "path": "P07/P07_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0a08bdf6a87a1c1e6d44e43b2b9e1fc6e88ed38fa30f8cc4d2063eefab567a8f"
+        },
+        {
+          "view": "top",
+          "path": "P07/P07_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "b0e2a0194d7cbc0033bce0234ca68bb857117cce0726dcd0855deb8b5fd0ca15"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P08",
+      "name": "鐵砧",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P08/P08_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "623d54147a1d4c34cdb71c055f7ec412b190139a5211b9ca9eb15bf04f5008fd"
+        },
+        {
+          "view": "front",
+          "path": "P08/P08_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "df1518c031f211982cccb87f6086c08a222a35c67f1ce8fd1c8a078d59221e39"
+        },
+        {
+          "view": "right",
+          "path": "P08/P08_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "20636705ffa5d93b302e432d5a8325ec53ea898a222c864e546b6443b17dd645"
+        },
+        {
+          "view": "top",
+          "path": "P08/P08_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "aee2d76455085c304c77853aacc6ec2cfe878097e0cb8544760bbb5df53006a2"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P09",
+      "name": "鐵匠工具架",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P09/P09_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d53579ee7009ed74b10db1ab99da7a46e51f9fadd0e05dbe9213ea559bac6318"
+        },
+        {
+          "view": "front",
+          "path": "P09/P09_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1eb2e6c4eedca458e7cbdb7f81eea2b5859bf735d2d7e7749c487d5fd64bfc9c"
+        },
+        {
+          "view": "right",
+          "path": "P09/P09_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ef382485af4e94794e216fe1993c65a70d59b2f6da5d0dbe35456c68b9bc88f6"
+        },
+        {
+          "view": "top",
+          "path": "P09/P09_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fef8583dee2f4587a495985fad0bfeee261db6a91e280a92ad40d3d09be669e8"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P10",
+      "name": "儲物木箱",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P10/P10_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "b7fb0d25b95be8ce3385edabbea268c100249f82425c09a690c853b02d9056a1"
+        },
+        {
+          "view": "front",
+          "path": "P10/P10_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fd11dbfecfce6b2407bb51b59f056b47117d00235febaeb31e4251dd8b3b3152"
+        },
+        {
+          "view": "right",
+          "path": "P10/P10_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fc280ab909b60da0875ffeadb5240160ab3658c497fd8361f82dcfa86d260de5"
+        },
+        {
+          "view": "top",
+          "path": "P10/P10_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fae76e41c44c5e90cdbf2b3dd37d44b946d6706b1a45dc6f4833313a598fcab7"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P11",
+      "name": "木桶",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P11/P11_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f9267b5e3d7a98dfb17d23583ad4a37b46247dc95a99738e9df34b4016369c3e"
+        },
+        {
+          "view": "front",
+          "path": "P11/P11_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d72ac32e504205970178682f684c6839898783c89ab3e186b8c4b7b2b93594b7"
+        },
+        {
+          "view": "right",
+          "path": "P11/P11_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "47a1c80124473cdeeaac0950331d66d87931c0e2beee851db9d38cb36cf5eeda"
+        },
+        {
+          "view": "top",
+          "path": "P11/P11_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "aae763457fef8c6ede82e44daaf06e9ca54efec2ea86d2e022f21fa13777c557"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P12",
+      "name": "水缸／陶甕",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P12/P12_oblique.png",
+          "size": [
+            1056,
+            1056
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "78e637e91fe0118da3ae3b819c349186016ca15b32c77d4f97dd101d644b2fa4"
+        },
+        {
+          "view": "front",
+          "path": "P12/P12_front.png",
+          "size": [
+            1056,
+            1056
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1264859d3d28e1c3dbc6651bb65b15ddbbd176eab2b89b2a504a55cd21ef4011"
+        },
+        {
+          "view": "right",
+          "path": "P12/P12_right.png",
+          "size": [
+            1056,
+            1056
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c0616a910d2d62c44f4975d1a438dd1ff306c65cad25540a7896ab98e2663aaf"
+        },
+        {
+          "view": "top",
+          "path": "P12/P12_top.png",
+          "size": [
+            1056,
+            1056
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "69716a7c6d393e1576a4e0dcd476c0fd71f82bee2914578dfe06193d1dca59a6"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P13",
+      "name": "香爐",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P13/P13_oblique.png",
+          "size": [
+            1115,
+            1115
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d54a474655fd726c6793de1202c81d071c4c66b0dd8cdb825528d6711f9a73cd"
+        },
+        {
+          "view": "front",
+          "path": "P13/P13_front.png",
+          "size": [
+            1115,
+            1115
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e313829648030ccd93e0bb81839cc53015ef6e5d24f84a1573bda2fe91954f49"
+        },
+        {
+          "view": "right",
+          "path": "P13/P13_right.png",
+          "size": [
+            1115,
+            1115
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "49a87ac5b796cb12c54211d9b5638c502a14205e0d195c4585fe08229bde0a78"
+        },
+        {
+          "view": "top",
+          "path": "P13/P13_top.png",
+          "size": [
+            1115,
+            1115
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "76ba87aef93fa9d676c6958209080691dfbb553e59c7e3f06f250510c5b746b0"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P14",
+      "name": "菜箱與白蘿蔔",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P14/P14_oblique.png",
+          "size": [
+            1038,
+            1038
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "43df563a9a9d14f275fb91aa9f388f4d8ba1273488b3d4efd1d35d778a579660"
+        },
+        {
+          "view": "front",
+          "path": "P14/P14_front.png",
+          "size": [
+            1038,
+            1038
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e83bcf4be647f77d770aae1d56c08492288e28c85a0195e79b08bee0356ddded"
+        },
+        {
+          "view": "right",
+          "path": "P14/P14_right.png",
+          "size": [
+            1038,
+            1038
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4d453d1c941566a9e6339e3902611fb803fffcc60333671a49f8f068e190df6d"
+        },
+        {
+          "view": "top",
+          "path": "P14/P14_top.png",
+          "size": [
+            1038,
+            1038
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e11958a9f746938234f3613ebfcc6d330dd2e313266f6abbbccfa9c8f27c9e9e"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P15",
+      "name": "菜筐與青菜",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P15/P15_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3277aa4e51edbe5162124b175527f09be4abf4c49d61fe20598fce3f3c7d172c"
+        },
+        {
+          "view": "front",
+          "path": "P15/P15_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0dd20d2cc4538be9d2cbb2c776d188e0d968d3680e270fa3dfcbdbc23c4b07a0"
+        },
+        {
+          "view": "right",
+          "path": "P15/P15_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "45012367d2a1aceed1ea82acac2bd774876ddcb591da8d0df818085bfd00d66a"
+        },
+        {
+          "view": "top",
+          "path": "P15/P15_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f5303da946973583fc5b84bfbad4dbc0988bf3dc1ccb57dc9d4f1c60c82f5091"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P16",
+      "name": "立靠圓竹篩",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P16/P16_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "43914d33f3736776ff451bd8a222311b334986bf2dfedb2d93c53bd9b8cd7139"
+        },
+        {
+          "view": "front",
+          "path": "P16/P16_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "af66ee247df7f7515d02779bea9156169643d705d0445163e03f389322f18144"
+        },
+        {
+          "view": "right",
+          "path": "P16/P16_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e31b2932c34469eb61471a5eb6d81d122890146a8635a37cc859deb0ebe3e4c4"
+        },
+        {
+          "view": "top",
+          "path": "P16/P16_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "09bd58f7800f39942b2721d3e437cb936beb4e8cf0b87054af78d318abcd6211"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P17",
+      "name": "高腳晾曬盤",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P17/P17_oblique.png",
+          "size": [
+            1087,
+            1087
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ec39fc20eca45aa412d6e00ca5949bb10472d10a0bbe586e14181a03b3910bbf"
+        },
+        {
+          "view": "front",
+          "path": "P17/P17_front.png",
+          "size": [
+            1087,
+            1087
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "29bd48fd422894a76dc07479bb15a3b7d7e67336a930806d525b67239261f6ec"
+        },
+        {
+          "view": "right",
+          "path": "P17/P17_right.png",
+          "size": [
+            1087,
+            1087
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "732d11893b604ba2805b3c430883a75f1e2cdc65cbcebcfbfa2f2d507f67e0c2"
+        },
+        {
+          "view": "top",
+          "path": "P17/P17_top.png",
+          "size": [
+            1087,
+            1087
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "79fd21256f6592479a864cb54d23f98ecbccd27fa7d05db3bed05654e9976f63"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P18",
+      "name": "曬衣架與衣布",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P18/P18_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "460b5028620382e0d1c32e2a098b8d76f02e2e1db292373cce0c5aa711132ec1"
+        },
+        {
+          "view": "front",
+          "path": "P18/P18_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "cee650e6b0351a55240c4b8abd752d758d0971bde717cbfad3aed866b769f64f"
+        },
+        {
+          "view": "right",
+          "path": "P18/P18_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e5d9a630818ce078a1664f586f68c092e70e6a5ae07ed1bfc15567665a6c1655"
+        },
+        {
+          "view": "top",
+          "path": "P18/P18_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7c02d432743084c3f57109ac1e408a1b09ae12c3d36e5f74f7ae71877aa3d626"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P19",
+      "name": "肩挑扁擔",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P19/P19_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ded5c0ba4f67bd3fcd86c7371a831f4e28aa469143f7cb4f1f60a00e8006a3c2"
+        },
+        {
+          "view": "front",
+          "path": "P19/P19_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4d092679a53b28791b5829a79a57b68d620068518dcd71e4ffa092358278cef8"
+        },
+        {
+          "view": "right",
+          "path": "P19/P19_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9be02feb215d31ebef34853ffa20a3db8d333649165e7b31a1836af9c706167b"
+        },
+        {
+          "view": "top",
+          "path": "P19/P19_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "10cb53e00d85c662602b61a9fb74520674f9b11e82c0d8db34c8f1788cbf6536"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P20",
+      "name": "牆邊盆栽",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P20/P20_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8cd5c8c532b9cc8f5327372209ba13eb02987ef1183f863e9f4d24875b5722de"
+        },
+        {
+          "view": "front",
+          "path": "P20/P20_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "543c0f4a86522205cf00935ae2e15868b1e4ef1abaa37c4091c2379c3971458c"
+        },
+        {
+          "view": "right",
+          "path": "P20/P20_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1fcaa478a7152fb5f0a17f0f6a726a886bb3c2ca213bff479e887a2d99f8478e"
+        },
+        {
+          "view": "top",
+          "path": "P20/P20_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "74beea2f229373b8ac9ddc14826fc421bdff24b0ce6955c97516b346512af20b"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P21",
+      "name": "練武木樁",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P21/P21_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "db0df3dcf1b484efae24533a3b27179f00114b0803b8c7e17890418846764a7a"
+        },
+        {
+          "view": "front",
+          "path": "P21/P21_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "244c927038aa5e673b8be2f1bc10ab15046cff01e394f2f125588046c72a5d7f"
+        },
+        {
+          "view": "right",
+          "path": "P21/P21_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1fd6ceb35443282807eabc30a1ffba9f1c57831e3676af4ad6aaf742d9599466"
+        },
+        {
+          "view": "top",
+          "path": "P21/P21_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2d4a7de033c3161461a4d88e71e35df3f95b0c3cb0562b33b47d10fc9d6a70b0"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P22",
+      "name": "武場器械架",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P22/P22_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d5fe582ca2e8f175c7ccac993bd2f8a2244702d80b2bbbf78d7f1ef7b410d74c"
+        },
+        {
+          "view": "front",
+          "path": "P22/P22_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0960af210825a23a88b8f7bfd4af4627035b80d64074c8d04c1cedbe947c1a9a"
+        },
+        {
+          "view": "right",
+          "path": "P22/P22_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "13c4d70a958315eeb100dc77a039a911a881924e10717e499c2153027460da71"
+        },
+        {
+          "view": "top",
+          "path": "P22/P22_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3c87bf08cb65c613754532b7a02691e99d6ff8626e29186b9b2929130836f528"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P23",
+      "name": "架上箭靶",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P23/P23_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "5953ca03f2add9de15e91bc32ae699423bd476a34545858e1b26522afa3f287c"
+        },
+        {
+          "view": "front",
+          "path": "P23/P23_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1895f6b2f581c215673a3161648009fc7e788bdaf2637298a40a598ef641938b"
+        },
+        {
+          "view": "right",
+          "path": "P23/P23_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "08a75093679c930f2f7dc59ad47999abd04215348b16e0dab633a51a6466b8a1"
+        },
+        {
+          "view": "top",
+          "path": "P23/P23_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e59c3c7c04db2196337fa4ef466386c9bfbb28648aaa6571c4acfe0ad3ad957e"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P24",
+      "name": "鄭字掛幡",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P24/P24_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "02f7f50b746ad834afc3458340691daf6d9e02f61810bd24c6e1427d0dd67ea5"
+        },
+        {
+          "view": "front",
+          "path": "P24/P24_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "5c8c76c5dd44904b6d33ec0e00bd2a1e448e02620c461c0e8407f6731aa0d5ba"
+        },
+        {
+          "view": "right",
+          "path": "P24/P24_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4110e4545a9348588da200fe283a574bcb5488017206de841ab26508ff03bc5b"
+        },
+        {
+          "view": "top",
+          "path": "P24/P24_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "43185f1f9ccd1d2dfee30898c82aa4c56b67c9b28a51719503e34b90ba48fd14"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P25",
+      "name": "紅色令旗",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P25/P25_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6dee15db6b845d32c5b76924c0ef29820c284553aaf96abe44d44052c1dc6009"
+        },
+        {
+          "view": "front",
+          "path": "P25/P25_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8892fcd971251f9e3bb20eab60ea6c942a5a840892c1e6913c5f1fc69d4252e9"
+        },
+        {
+          "view": "right",
+          "path": "P25/P25_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "292b5394dd7a8dc4067e731bd3d3e0523cfd6f7cde6f44057c2d405ec7b5fb15"
+        },
+        {
+          "view": "top",
+          "path": "P25/P25_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7e8581264c472f7956fcf31951c02194829a14b0c97eb1664f68193e07b991d1"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P26",
+      "name": "武場大鼓",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P26/P26_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a053a6283cc9fa10399511fe72afc8b2e144f42137660b2fd875a1fdda1273e6"
+        },
+        {
+          "view": "front",
+          "path": "P26/P26_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "17e5b4149fc6466449671ec9d68b89aac13084e52411fee5933e2be9b18dce78"
+        },
+        {
+          "view": "right",
+          "path": "P26/P26_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d0a6f171525a7afd6f5e60dc5b875f7aee093b67a7df341b285b4fb53c116920"
+        },
+        {
+          "view": "top",
+          "path": "P26/P26_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3ca9f5922409baed5779873b50ed6f299def713150899dfc0f75d7a1ce08de60"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P27",
+      "name": "武場門燈籠",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P27/P27_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "31cd677ab29febc33babc9ef61b41902dd4bea409c4e338755689df7ed4522db"
+        },
+        {
+          "view": "front",
+          "path": "P27/P27_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2c57b218cfc781a097c6ece943909e5e8a2b63b1bb0de783889beb9e2454919f"
+        },
+        {
+          "view": "right",
+          "path": "P27/P27_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d8d8f4189550838be20d59f1fe168966a2e5aa7fdd67c2cde5e24a33cb11ecaf"
+        },
+        {
+          "view": "top",
+          "path": "P27/P27_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ad9d6bb40a7cb2fd163704327f5948a2fdf4bcd3e14587f5e10983fd72cb4817"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P28",
+      "name": "街口木吊燈",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P28/P28_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c19f504fe86788d7eed2b80afdf5d6c279bb95ed6f6647c34e33f4e3fbb7fa3b"
+        },
+        {
+          "view": "front",
+          "path": "P28/P28_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "819d26266376ed39c64cc479b0612552cb4eaff9a2a6a181db9d6d80eb8fc9ce"
+        },
+        {
+          "view": "right",
+          "path": "P28/P28_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3cffb9a0b3648118fc944cc72bb7a3a01d55da9c62b77bcdb6dcba63e307234d"
+        },
+        {
+          "view": "top",
+          "path": "P28/P28_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2913615229958a3873dca05ad71594c399877898113619cb725144fd87164fef"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P29",
+      "name": "木梯與矮踏架",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P29/P29_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e94f422a5c8068f3c3f948d8697490aec1a21ab3fe893faa65d39995904201bd"
+        },
+        {
+          "view": "front",
+          "path": "P29/P29_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "bd7115165fde43f9fba26604054b7351b87cbbad489e0dd4283937738c42d3c8"
+        },
+        {
+          "view": "right",
+          "path": "P29/P29_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "71763234577cb12dbf8c92faac8710a136c35015d0b496314d12f53e27aeeb10"
+        },
+        {
+          "view": "top",
+          "path": "P29/P29_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "2ab511037cc7d841a287de16830ba6255d02166baaa0e43979c9a620845523af"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P30",
+      "name": "紮束禾捆",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P30/P30_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "fe1cbfb850c189752d2afbfe000acca2b8ae13dfff78932d20bb4eb0fcbb1a3e"
+        },
+        {
+          "view": "front",
+          "path": "P30/P30_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7441f2d6ae42033904da72c78578e5e513b91913d8a507fa8a3903b7c6298bc2"
+        },
+        {
+          "view": "right",
+          "path": "P30/P30_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "09a2b7e4e80ee74d032374f9df28d6dc2c3489145e1d04ad77e5a3e11743039b"
+        },
+        {
+          "view": "top",
+          "path": "P30/P30_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6de35f65ecf0f832c82f555aeff69be30aac8f06f31984ecaef226ee95015828"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P31",
+      "name": "爐火",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P31/P31_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            253
+          ],
+          "sha256": "6e7687c1a041aa2c36b263bf4b16ab1f5570dc2fcc0669f5655873039c3f6f22"
+        },
+        {
+          "view": "front",
+          "path": "P31/P31_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "72ce5ba213fe6a37dd210624d438904baa9608ef6c64783d7915706442619315"
+        },
+        {
+          "view": "right",
+          "path": "P31/P31_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            254
+          ],
+          "sha256": "4bc62d653e5bf0ed9835d449d18a1f1f60b4c32ca26c052faaa2037e0a21e363"
+        },
+        {
+          "view": "top",
+          "path": "P31/P31_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            254
+          ],
+          "sha256": "ebef50241dfd8eee9e4eb5f7e4112d60d0ede394b23ea9ba433ee54e084fd358"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P32",
+      "name": "煙囪白煙",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P32/P32_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "319fe1ee47d70f6719149dc8769c78af5f596a256bfdea1b77c4eeabd329fbe3"
+        },
+        {
+          "view": "front",
+          "path": "P32/P32_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "92fd2d5ac96aed72b3257f8084ce0048846a4fcc86fe5fd4c02846a8be88ba70"
+        },
+        {
+          "view": "right",
+          "path": "P32/P32_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "05ac27d44497a44f11ae84dbf58fa71e475e9604234f9dabccc31188a5676631"
+        },
+        {
+          "view": "top",
+          "path": "P32/P32_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f61adab42e6a3c8da2ed8f1a96d1515bf23b6780d66bb1207d317e47ea792ee7"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C01",
+      "name": "玩家",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C01/C01_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "907ee2d6d70fec1809a85ea3d77db372739ad1f4b98db95328fc864f4fdd4a33"
+        },
+        {
+          "view": "front",
+          "path": "C01/C01_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0fdd84c95e3a71efbd6c960c4cd2bdef421b6149b02454bb029c6c7a390aca80"
+        },
+        {
+          "view": "right",
+          "path": "C01/C01_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8acb2418381a3fa1fb19e37dc4f31b08a9de0c08f4955955338c599ef699981f"
+        },
+        {
+          "view": "top",
+          "path": "C01/C01_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7047a797aef8525d3ee324aed46339b8bb90bb8b45acf3a73cf61376db394a40"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C02",
+      "name": "攤主",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C02/C02_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c5e1ebf016c0ffc215b2bc82605503a173e796bea8ddde2c9684309aa4b07a64"
+        },
+        {
+          "view": "front",
+          "path": "C02/C02_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6de41126af0ea996c8cca96925b1044cc610455515df01c0e3ccb9c5aa66d93d"
+        },
+        {
+          "view": "right",
+          "path": "C02/C02_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ce5da74491fdb00a466e60725cffd82de3859709fc9ebcb618d8ff33358e43eb"
+        },
+        {
+          "view": "top",
+          "path": "C02/C02_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "406a5b2d55082fdfc510eb2d04871ff22ea1082c66ef0f00d46ca51ef457b0f6"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C03",
+      "name": "鐵匠",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C03/C03_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "9ab025a31eb5d7cb41d6bf560010db09034de466219733265575e32ae44a8f2c"
+        },
+        {
+          "view": "front",
+          "path": "C03/C03_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a064431d84bb121ce500f7f01f3a54d236cf7f5bd1cd1b8f5abee00a32b68ee4"
+        },
+        {
+          "view": "right",
+          "path": "C03/C03_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0853fa27ffa7b14219229970b9b332200e6a888139a2d09401f91d8a8aa438ed"
+        },
+        {
+          "view": "top",
+          "path": "C03/C03_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "834d2031cdab2f9a395f67625fe8f1663fb644fdd59b60b6d03e5f5ae5326c3b"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C04",
+      "name": "提桶居民",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C04/C04_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f8770f4374a47cc2ddae9d82832e56a110fc0e587b7d1f322f97554a0a458a98"
+        },
+        {
+          "view": "front",
+          "path": "C04/C04_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1f72f1c249eaeef1ea89209fc964445d8af2adbd2c81ce546b7c33f90000fcd2"
+        },
+        {
+          "view": "right",
+          "path": "C04/C04_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3e24e91f5e1cc0fe2e5bb59abf2a4f6efbbd3f0eb4f867c65a8117e6d496d0b9"
+        },
+        {
+          "view": "top",
+          "path": "C04/C04_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3bd74f49577ad5bc8fde921fa033b9c0ded01971693a33547eab8712977040bb"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C05",
+      "name": "堂前站立成人",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C05/C05_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "ef3d7ba7c1c4b06f8ce571b5a5e6c7ecb1ed26dacbd8d711ae54a63d365dda66"
+        },
+        {
+          "view": "front",
+          "path": "C05/C05_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "671d5a5c41345e871584182fe72a4b79c9f3ed953805b22f14484f51bc3d162f"
+        },
+        {
+          "view": "right",
+          "path": "C05/C05_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1aeb2b13eeea763ff5653d25e7b364596af92f732fb10b79c98932892fe2d60c"
+        },
+        {
+          "view": "top",
+          "path": "C05/C05_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "173237dc7619065def8399f73037ac27f159f988cca20405ae7462642964737c"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C06",
+      "name": "茶客",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C06/C06_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8aa3f7fe5d67d18ea3815923cd796a5b0d294d4093cdf7e42c061edbaf308bab"
+        },
+        {
+          "view": "front",
+          "path": "C06/C06_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "89e4baecf1993ac71bc0cf0f2154ad6692a18001849f7601e7d9271011ae634c"
+        },
+        {
+          "view": "right",
+          "path": "C06/C06_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "cbd05ba31377d03cd599040eac5d3d6c9c1ac8984ba73c8c8a6beaeb259c4c80"
+        },
+        {
+          "view": "top",
+          "path": "C06/C06_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c695fddf318b2259b7a609f2fbee446b5264e272a904140640552487a5fe5e93"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C07",
+      "name": "書院學童",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C07/C07_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a80aaeead5c0fd7167dc7fb40c2c41eeb91519dddaba8f4b809cce98254f9e97"
+        },
+        {
+          "view": "front",
+          "path": "C07/C07_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f727d5951101d44dab634ca82f12bbd50abf5b9106c795ecfcc8260b60196deb"
+        },
+        {
+          "view": "right",
+          "path": "C07/C07_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "78a1322da65faa905216f949c94e0daa1e6585f8d2f5b15bbde8b893593d16e8"
+        },
+        {
+          "view": "top",
+          "path": "C07/C07_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "30911677a61f1495895ceb58e45b27e7738f262206807c6854a14e5e8c9ea889"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C08",
+      "name": "走路孩童",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C08/C08_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "963ccac1c66c99edeecb1e05534c89c7349b2300aa81e60119fe65e97ac39c1a"
+        },
+        {
+          "view": "front",
+          "path": "C08/C08_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "98a0d61588eae7268f6089bd92958663defac834b289c4a24e4aa079926d713d"
+        },
+        {
+          "view": "right",
+          "path": "C08/C08_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6660df6edd896c2faf5c28ecb75614adc6f09384045f683aaf0924ba112070dd"
+        },
+        {
+          "view": "top",
+          "path": "C08/C08_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c67858d2ecc0b49054701ff590ef2a85c5afcf918261d09d18edadb8d984c8f2"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C09",
+      "name": "街上行人",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C09/C09_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "c5b00e3f8a8ffda9c78ecf364c3c2298c8fec5905de2d390dba9e6d40f954f06"
+        },
+        {
+          "view": "front",
+          "path": "C09/C09_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "81df5ad22e318353a6e705895446dcb25a2e4954b55f54b207368c2afe12dbea"
+        },
+        {
+          "view": "right",
+          "path": "C09/C09_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4dabbd8322b82ee126d69cc729eb92192bc8ccdc3ea5432aaf1f333b4de82598"
+        },
+        {
+          "view": "top",
+          "path": "C09/C09_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d5f39e39590df7f737b2e07d734655921363dfb8dadacd900a94003d21ed2f53"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C10",
+      "name": "挑擔人",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C10/C10_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "953faddc70f190ec521d27d765a29eea0d609627c2ade283329ee2c892f4ae9f"
+        },
+        {
+          "view": "front",
+          "path": "C10/C10_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "43320cfbafa21b1ab37357d6f95bdb413f19f42e064bc8e296a1785baddb68a5"
+        },
+        {
+          "view": "right",
+          "path": "C10/C10_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a730720d3eb5510c72df585cc40e9780c5ddb6fba748af9d32ce2828a6984200"
+        },
+        {
+          "view": "top",
+          "path": "C10/C10_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "4cd66b17f882111fdba4f97477a87748d985f8e0566a097e1d21f0a721fb2618"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C11",
+      "name": "戴笠農人",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C11/C11_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a311c79dff9d6b88eb4a06bc95f2f306bc36f8510627eb017ede0fc6e48a97e8"
+        },
+        {
+          "view": "front",
+          "path": "C11/C11_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1cf0d7dbe8fd3b2cc2df1cd77f90d17e63e4adb4d77cb9353ebeb1d02b2617f2"
+        },
+        {
+          "view": "right",
+          "path": "C11/C11_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8913bd99ddfefc679a8e1a0fa8cb182cd45259021eafa30dae9dafb57ba7af70"
+        },
+        {
+          "view": "top",
+          "path": "C11/C11_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6904f8164ffb2c4809b7313e7ceb5e78d7656ac340f16e0951af900e9f0c28e8"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C12",
+      "name": "院內婦人",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C12/C12_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "11bfd7b4f464686820f244aaedc08c651f65149b85b38c6becac3443de319203"
+        },
+        {
+          "view": "front",
+          "path": "C12/C12_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d7be4f7aaeaa149fadd38440e7834deb5ce53ebfce144f03a6631667c18949de"
+        },
+        {
+          "view": "right",
+          "path": "C12/C12_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "7d9fc9c37ad5073b60e449a5d491a5fc3f02a9696c1438880a9fb113526fe429"
+        },
+        {
+          "view": "top",
+          "path": "C12/C12_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "d5a73a304c8bd40b9909bd85b31bda1aeff054de54888579ccec6deca9f14bbd"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C13",
+      "name": "練武者",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C13/C13_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3ccab33dfa418582b14d5fe52e17db2e8c5ced5262a9cdbf5d26aa0eb20850bd"
+        },
+        {
+          "view": "front",
+          "path": "C13/C13_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "f991038cd46934dd872e86b6346f015fe62eaa8a4c084c04471d76224b146b04"
+        },
+        {
+          "view": "right",
+          "path": "C13/C13_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "3c703374eee628fa0aeffd7192ceacd6e6a8526af24fd56ede28c33b50276a31"
+        },
+        {
+          "view": "top",
+          "path": "C13/C13_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a6d0dd230bdb6ee0fb1d8845e1fac0e0cbb9685d0064ff95366e85258ea8228c"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C14",
+      "name": "武場旁觀者",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C14/C14_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "bc1f8a1f92a7bcb53b56faae275b9b405222c91d9a31f203d76fe3176bd5f439"
+        },
+        {
+          "view": "front",
+          "path": "C14/C14_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a490b7046a4253decbbfee0b7ac58bae5c03c16df2365073c56c3363ea3b499f"
+        },
+        {
+          "view": "right",
+          "path": "C14/C14_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1c3568d4678c6f89b92de37f7efc532011cbdce560395a1d3a53680d845a046d"
+        },
+        {
+          "view": "top",
+          "path": "C14/C14_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "e8011e37d6fc227ed1064908d370578708aba9259b027162c2af00b1c6157858"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "C15",
+      "name": "家雞",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "C15/C15_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "74596727138cac7ec9e6373e57755bfd4b01987b182ce0af2a8ce279cadf3f5b"
+        },
+        {
+          "view": "front",
+          "path": "C15/C15_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "1e908576616b7a072c22c3a8fe3e980152679f8e70ed15b83f105e8ad3c21291"
+        },
+        {
+          "view": "right",
+          "path": "C15/C15_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "015278a1900ab03ea1fdb90cc14d0d45c358aa7501d38820b7e8c986792f79b1"
+        },
+        {
+          "view": "top",
+          "path": "C15/C15_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "886be5bdc4ad760ac471d4d5a6c2bf1cb3946951e325bf5cc06809cae06de776"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "P33",
+      "name": "門口石燈座",
+      "required": 4,
+      "generated": 4,
+      "files": [
+        {
+          "view": "oblique",
+          "path": "P33/P33_oblique.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "6f5fc1318e2fa6561735411b921141e5d6c19fb6f613e6ab1833061be57177a6"
+        },
+        {
+          "view": "front",
+          "path": "P33/P33_front.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "0ac2085ab2617476924d49e8c3c96780dca4f780c1d3d8d1f493862edee55b04"
+        },
+        {
+          "view": "right",
+          "path": "P33/P33_right.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "8ea63a384829fd08c51b5d024aa673ffe1208c73d5031bc1221192800af43e38"
+        },
+        {
+          "view": "top",
+          "path": "P33/P33_top.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "492f58e2055cb6b6c817ba8946dbcfc8a8a1dac0b2308ed736206e8f60bf5475"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "L01",
+      "name": "天際遠山",
+      "required": 1,
+      "generated": 1,
+      "files": [
+        {
+          "view": "ridge",
+          "path": "L01/L01_ridge.png",
+          "size": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "a4f2492f2da6444e9fa01ae3ca7d3521cca9e272f0a52fc9418f4fb29e3e75e3"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    },
+    {
+      "id": "G01",
+      "name": "全鎮地面底圖",
+      "required": 1,
+      "generated": 1,
+      "files": [
+        {
+          "view": "ground_top",
+          "path": "G01/G01_ground_top.png",
+          "size": [
+            2048,
+            1152
+          ],
+          "mode": "RGBA",
+          "alpha": [
+            0,
+            255
+          ],
+          "sha256": "34456708329040de2a16152be37697dce85c97bba60fe458bec8694350d538a0"
+        }
+      ],
+      "acceptance": "已產出／幾何與透明邊緣待驗收"
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "id": "B19",
+  "triangles_applied": 5230,
+  "limit": 6000,
+  "under_budget": true,
+  "dimensions_m": [
+    5.5,
+    4.153677463531494,
+    3.9949519634246826
+  ],
+  "parts": [
+    {
+      "name": "Single bay cottage masonry footing",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage floor",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.002",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.003",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.004",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.005",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.006",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.007",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front wall.008",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage back wall",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage back wall.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage back wall.002",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage back wall.003",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage rear window jamb",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage rear window jamb.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage rear window sill",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage rear window sill.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage rear window lattice upright",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage rear window lattice upright.001",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage rear window lattice upright.002",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage rear window lattice upright.003",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage rear window lattice rail",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage rear window lattice rail.001",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage rear window lattice rail.002",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage rear window lattice rail.003",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side wall section",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side wall section.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side wall section.002",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side wall section.003",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side window jamb",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side window jamb.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side window sill",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side window sill.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side lattice",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side lattice rail",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side lattice.001",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side lattice rail.001",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side lattice.002",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side lattice rail.002",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side lattice.003",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage side lattice rail.003",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage gable",
+      "tris": 8
+    },
+    {
+      "name": "Single bay cottage corner front timber",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage corner back timber",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage side wall",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage gable.001",
+      "tris": 8
+    },
+    {
+      "name": "Single bay cottage corner front timber.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage corner back timber.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage wall plate",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage wall plate.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window jamb",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window jamb.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window sill",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window sill.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window lattice upright",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice upright.001",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice upright.002",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice upright.003",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail.001",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail.002",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail.003",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window jamb.002",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window jamb.003",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window sill.002",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window sill.003",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage front window lattice upright.004",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice upright.005",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice upright.006",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice upright.007",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail.004",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail.005",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail.006",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage front window lattice rail.007",
+      "tris": 12
+    },
+    {
+      "name": "Single bay cottage door jamb",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage door jamb.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage door lintel",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage stone threshold",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage entry step",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage open door leaf",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage open door leaf.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage roof solid -1",
+      "tris": 34
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 0",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 1",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 2",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 3",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 4",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 5",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 6",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 7",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 8",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 9",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 10",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 11",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 12",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 13",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 14",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 15",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 16",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 17",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib -1 18",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage roof solid 1",
+      "tris": 34
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 0",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 1",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 2",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 3",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 4",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 5",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 6",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 7",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 8",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 9",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 10",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 11",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 12",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 13",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 14",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 15",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 16",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 17",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage barrel rib 1 18",
+      "tris": 43
+    },
+    {
+      "name": "Single bay cottage ridge cap",
+      "tris": 28
+    },
+    {
+      "name": "Single bay cottage curled ridge finial",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage verge",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.001",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.002",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.003",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.004",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.005",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.006",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.007",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage curled ridge finial.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage verge.008",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.009",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.010",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.011",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.012",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.013",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.014",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage verge.015",
+      "tris": 20
+    },
+    {
+      "name": "Single bay cottage interior table",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage table leg",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage table leg.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage table leg.002",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage table leg.003",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage stool seat",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage stool legs",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage stool legs.001",
+      "tris": 44
+    },
+    {
+      "name": "Single bay cottage hollow pottery jar",
+      "tris": 140
+    },
+    {
+      "name": "Single bay cottage rear shelf",
+      "tris": 44
+    }
+  ],
+  "duplicate_faces_exact_world": 0,
+  "degenerate_faces": 0,
+  "removed_internal_contact_faces": 40,
+  "uv_density_target_px_per_m": 256,
+  "source": "../../extracted/B19/B19_oblique.png",
+  "assumptions": "Dimensions, rear details and opening depths inferred from source artwork. Complete four-sided mesh.",
+  "visual_review": "pending rendered-image inspection"
+}

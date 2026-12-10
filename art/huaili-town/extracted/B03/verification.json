@@ -1,0 +1,54 @@
+[
+  {
+    "view": "oblique",
+    "size": [
+      1448,
+      1086
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "pending_scale_registration"
+  },
+  {
+    "view": "front",
+    "size": [
+      1448,
+      1086
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "pending_scale_registration"
+  },
+  {
+    "view": "right",
+    "size": [
+      1448,
+      1086
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "pending_scale_registration"
+  },
+  {
+    "view": "top",
+    "size": [
+      1448,
+      1086
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "status": "pending_scale_registration"
+  }
+]

@@ -1,0 +1,733 @@
+{
+  "id": "B14",
+  "reopened_blend": true,
+  "evaluated_tris": 3130,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 144,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "street_wing_foundation",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_interior_floor",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "street_wing_window_lower_panel",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.004",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.005",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.006",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.007",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "street_wing_window_lower_panel.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.008",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.009",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.010",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_deep_frame.011",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_vertical.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window_lattice_horizontal.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "street_wing_window_lower_panel.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wall_aperture_segment.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "street_wing_timber_column",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_column_shoe",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_timber_column.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_column_shoe.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_beam",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_beam.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_interior_back_rail",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "street_wing_curved_tile_slope",
+      "tris": 36,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.010",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.011",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.012",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.013",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.014",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.015",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.016",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.017",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.018",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.019",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.020",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.021",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.022",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.023",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.024",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.025",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.026",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.027",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.028",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.029",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_curved_tile_slope.001",
+      "tris": 36,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.010",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.011",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.012",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.013",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.014",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_cap.015",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.030",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.031",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.032",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.033",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.034",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.035",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.036",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.037",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.038",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.039",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.040",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.041",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.042",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.043",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.044",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.045",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.046",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.047",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.048",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.049",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.050",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.051",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.052",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.053",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.054",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.055",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.056",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.057",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.058",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_eave_tile_end.059",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_ridge",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "street_wing_ridge_finial",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_ridge_finial.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_fill",
+      "tris": 1,
+      "uv": true
+    },
+    {
+      "name": "street_wing_gable_fill.001",
+      "tris": 1,
+      "uv": true
+    },
+    {
+      "name": "street_wing_interior_shelf",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "street_wing_shelf_leg",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "street_wing_shelf_leg.001",
+      "tris": 12,
+      "uv": true
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "B09",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B09_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        308,
+        87,
+        1025,
+        1100
+      ],
+      "w": 717,
+      "h": 1013,
+      "native": [
+        1312,
+        1199
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        229,
+        112,
+        795,
+        911
+      ],
+      "scale": 0.7897334649555775
+    },
+    "front": {
+      "bbox": [
+        215,
+        83,
+        1010,
+        1209
+      ],
+      "w": 795,
+      "h": 1126,
+      "native": [
+        1199,
+        1312
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        230,
+        112,
+        794,
+        912
+      ],
+      "scale": 0.7104795737122558
+    },
+    "right": {
+      "bbox": [
+        208,
+        83,
+        974,
+        1238
+      ],
+      "w": 766,
+      "h": 1155,
+      "native": [
+        1199,
+        1312
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        247,
+        112,
+        777,
+        912
+      ],
+      "scale": 0.6926406926406926
+    },
+    "top": {
+      "bbox": [
+        231,
+        126,
+        1059,
+        1081
+      ],
+      "w": 828,
+      "h": 955,
+      "native": [
+        1312,
+        1199
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        230,
+        186,
+        794,
+        837
+      ],
+      "scale": 0.6821633588179268
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 0,
+    "front_right_height_px": 0,
+    "right_top_depth_px": 121,
+    "depth_relative_error": 0.186
+  },
+  "limitations": "四張已生成。正視仍有右側厚度，頂視仍露煙囪側壁，待修。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

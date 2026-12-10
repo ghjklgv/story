@@ -1,0 +1,89 @@
+{
+  "id": "S04",
+  "source": "../../shed-interior-hd2d-v2.png",
+  "scalePixelsPerMeter": 600,
+  "expectedLengthMeters": 1.3,
+  "status": "造型參考；獨立生成，等比配準；先重生遮住桌面的嚴格正視，再重生右視修正原版過寬端面；方腿與橫棖間保持真透明。背面桌腿及短側結構依母圖推定。",
+  "images": [
+    {
+      "file": "S04_game.png",
+      "bbox": [
+        122,
+        330,
+        902,
+        693
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25ed0-9606-7bb0-b797-336d31e722dc/exec-99dfb08b-9aeb-409b-8b51-dbebcf44d8e3.png",
+      "sourceSha256": "140bf5c976701e3965c53cbc103b07f86cfb3a535b685eaa6af31c3e0299fb48",
+      "ratio": 0.7558139534883721
+    },
+    {
+      "file": "S04_front.png",
+      "bbox": [
+        122,
+        385,
+        902,
+        639
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25f22-fbdc-7032-804a-bd3e1a60ca88/exec-3069e598-3ecf-4a0b-9e17-74dd65d1d01a.png",
+      "sourceSha256": "eedc2f24aa6331af2f6f89ba522023357ef189c254879481c53c49f92ec9af19",
+      "ratio": 0.8057851239669421
+    },
+    {
+      "file": "S04_right.png",
+      "bbox": [
+        405,
+        385,
+        618,
+        639
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25f22-fbdc-7032-804a-bd3e1a60ca88/exec-18d721a5-d3f3-4b95-8dc1-5420e22438a6.png",
+      "sourceSha256": "4fc45f0ca45fd4f21d32b3e8d2eae876ca6f3f1ae69c09280bbe114288415bbb",
+      "ratio": 0.6550645994832041
+    },
+    {
+      "file": "S04_top.png",
+      "bbox": [
+        122,
+        406,
+        902,
+        618
+      ],
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "nativeSource": "/Users/a00911621/.codex/generated_images/01a25f22-fbdc-7032-804a-bd3e1a60ca88/exec-777759db-641b-40f6-a4ee-3c64b820d012.png",
+      "sourceSha256": "d5c90e337883a9d92bdfcf5f4b32c0fb6523aed4884307aa6f2d543ca22dd2ae",
+      "ratio": 0.40082219938335045
+    }
+  ]
+}

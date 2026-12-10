@@ -1,0 +1,117 @@
+{
+  "id": "B05",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B05_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        55,
+        290,
+        1203,
+        990
+      ],
+      "w": 1148,
+      "h": 700,
+      "native": [
+        1254,
+        1254
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        268,
+        912,
+        755
+      ],
+      "scale": 0.6968641114982579
+    },
+    "front": {
+      "bbox": [
+        42,
+        340,
+        1212,
+        961
+      ],
+      "w": 1170,
+      "h": 621,
+      "native": [
+        1254,
+        1254
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        300,
+        911,
+        724
+      ],
+      "scale": 0.6837606837606838
+    },
+    "right": {
+      "bbox": [
+        157,
+        147,
+        1135,
+        1123
+      ],
+      "w": 978,
+      "h": 976,
+      "native": [
+        1254,
+        1254
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        299,
+        300,
+        724,
+        724
+      ],
+      "scale": 0.43505674653215637
+    },
+    "top": {
+      "bbox": [
+        85,
+        311,
+        1168,
+        1047
+      ],
+      "w": 1083,
+      "h": 736,
+      "native": [
+        1254,
+        1254
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        240,
+        912,
+        784
+      ],
+      "scale": 0.7386888273314867
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 1,
+    "front_right_height_px": 0,
+    "right_top_depth_px": 119,
+    "depth_relative_error": 0.219
+  },
+  "limitations": "斜視、正側視與重做頂視已目視核對。首頂視露出前門並有灰背景已棄用。待共同尺度配準；側面窗缺失及內部陳設屬推定。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

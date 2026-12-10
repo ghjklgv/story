@@ -1,0 +1,373 @@
+{
+  "id": "B12",
+  "reopened_blend": true,
+  "evaluated_tris": 1832,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 72,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Portal_stone_platform",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Portal_plinth",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Portal_red_column",
+      "tris": 36,
+      "uv": true
+    },
+    {
+      "name": "Portal_back_column",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Portal_open_door",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Portal_plinth.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Portal_red_column.001",
+      "tris": 36,
+      "uv": true
+    },
+    {
+      "name": "Portal_back_column.001",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Portal_open_door.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Portal_lintel",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Portal_plaque",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Plaque_characters",
+      "tris": 122,
+      "uv": true
+    },
+    {
+      "name": "portal_curved_tile_slope",
+      "tris": 36,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.010",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.011",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.012",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_curved_tile_slope.001",
+      "tris": 36,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.010",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.011",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.012",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.013",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.014",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_cap.015",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.013",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.014",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.015",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.016",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.017",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.018",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.019",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.020",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.021",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.022",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.023",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.024",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_eave_tile_end.025",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_ridge",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "portal_ridge_finial",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_ridge_finial.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_upturned_corner.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_fill",
+      "tris": 1,
+      "uv": true
+    },
+    {
+      "name": "portal_gable_fill.001",
+      "tris": 1,
+      "uv": true
+    },
+    {
+      "name": "Entry_step",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Entry_step.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Entry_step.002",
+      "tris": 44,
+      "uv": true
+    }
+  ]
+}

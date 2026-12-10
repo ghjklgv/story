@@ -1,0 +1,418 @@
+{
+  "id": "B22",
+  "reopened_blend": true,
+  "evaluated_tris": 2390,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 81,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Timber post",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone post foot",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Timber post.001",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone post foot.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Timber post.002",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone post foot.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Timber post.003",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Stone post foot.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Diagonal knee brace.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Upper long beam",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Upper long beam.001",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Side rail",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Side rail.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Side rail.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Side rail.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Rear rail",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Rear rail.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter roof solid -1",
+      "tris": 34,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 0",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 1",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 2",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 3",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 4",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 5",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 6",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 7",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 8",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 9",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 10",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 11",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter roof solid 1",
+      "tris": 34,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 0",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 1",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 2",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 3",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 4",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 5",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 6",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 7",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 8",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 9",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 10",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 11",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter ridge cap",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter ridge finial",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter ridge finial.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.010",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.011",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.012",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.013",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.014",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatched shelter verge.015",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Thatch ridge",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Roof tie",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Roof tie.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "STUDIO ground excluded from asset tris",
+      "tris": 2,
+      "uv": true
+    }
+  ]
+}

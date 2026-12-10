@@ -1,0 +1,41 @@
+{
+  "id": "B10",
+  "triangles": 1356,
+  "limit": 6000,
+  "mesh_objects": 59,
+  "dimensions_m": [
+    2.950000047683716,
+    2.079796075820923,
+    2.9600000381469727
+  ],
+  "modifiers_applied": true,
+  "texture_source": "art/huaili-town/supplement/tiles",
+  "uv_world_repeat_m": 4,
+  "interior_depth": true,
+  "inferred": "Back walls, wall thickness, interior furniture and scale inferred from front reference; standalone AI orthographic images have conflicting depth.",
+  "reopened_blend_triangle_count": 1356,
+  "budget_pass": true,
+  "all_meshes_have_uv": true,
+  "missing_uv": [],
+  "zero_area_faces": 0,
+  "exact_duplicate_world_faces": [],
+  "open_boundary_objects": [],
+  "packed_images": [
+    {
+      "name": "plaster.png",
+      "packed": true
+    },
+    {
+      "name": "roof.png",
+      "packed": true
+    },
+    {
+      "name": "stone.png",
+      "packed": true
+    },
+    {
+      "name": "wood.png",
+      "packed": true
+    }
+  ]
+}

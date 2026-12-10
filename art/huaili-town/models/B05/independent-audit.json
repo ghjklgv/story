@@ -1,0 +1,1678 @@
+{
+  "id": "B05",
+  "reopened_blend": true,
+  "evaluated_tris": 5284,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 333,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Stone plinth",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Interior floor",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Rear plaster wall",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Side plaster wall",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Side plaster wall.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Front wall window pier",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Front wall window pier.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window lower wall",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window upper wall",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window sill",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window lintel",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Front wall window pier.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Front wall window pier.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window lower wall.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window upper wall.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window sill.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window lintel.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door header wall",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Corner timber post",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Corner timber post.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Corner timber post.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Corner timber post.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Door post",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Door post.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Door lintel",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Open hinged door",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Door panel rail",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door panel rail.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door panel rail.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Open hinged door.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Door panel rail.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door panel rail.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door panel rail.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Door plank seam.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Interior rear shelf",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Interior storage box",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Interior storage box.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Interior storage box.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Front eave crossbeam",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Closed gable infill",
+      "tris": 24,
+      "uv": true
+    },
+    {
+      "name": "Closed gable infill.001",
+      "tris": 24,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.013",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.014",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.015",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.016",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.017",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.018",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.019",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.020",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.021",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.022",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.023",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.024",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.025",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.026",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.027",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.028",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.029",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.030",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.031",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.032",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.033",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.034",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.035",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.036",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.037",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.038",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.039",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.040",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.041",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.042",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.043",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.044",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.045",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.046",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.047",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof.001",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.048",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.049",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.050",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.051",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.052",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.053",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.054",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.055",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.056",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.057",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.058",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.059",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.060",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.061",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.062",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.063",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.064",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.065",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.066",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.067",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.068",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.069",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.070",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.071",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.072",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.073",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.074",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.075",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.076",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.077",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.078",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.079",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.080",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.081",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.082",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.083",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.084",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.085",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.086",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.087",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.088",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.089",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.090",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.091",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.092",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.093",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.094",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.095",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Roof ridge",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Upturned ridge finial",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Upturned eave",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Upturned eave.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Upturned ridge finial.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Upturned eave.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Upturned eave.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing base",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Wing rear",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing side",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing side.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing lower front",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing upper front",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing window side",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing window side.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window sill.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb.004",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb.005",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window lintel.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing corner timber",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing corner timber.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Closed gable infill.002",
+      "tris": 24,
+      "uv": true
+    },
+    {
+      "name": "Closed gable infill.003",
+      "tris": 24,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof.002",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.013",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.014",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.015",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.016",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.017",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.096",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.097",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.098",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.099",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.100",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.101",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.102",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.103",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.104",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.105",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.106",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.107",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.108",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.109",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.110",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof.003",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.018",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.019",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.020",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.021",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.022",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.023",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.111",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.112",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.113",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.114",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.115",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.116",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.117",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.118",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.119",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.120",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.121",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.122",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.123",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.124",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.125",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Roof ridge.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing base.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Wing rear.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing side.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing side.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing lower front.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing upper front.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing window side.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing window side.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window sill.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb.006",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window jamb.007",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window lintel.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.013",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.014",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window vertical lattice.015",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.013",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.014",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Window horizontal lattice.015",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing corner timber.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Wing corner timber.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Closed gable infill.004",
+      "tris": 24,
+      "uv": true
+    },
+    {
+      "name": "Closed gable infill.005",
+      "tris": 24,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof.004",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.024",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.025",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.026",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.027",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.028",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.029",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.126",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.127",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.128",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.129",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.130",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.131",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.132",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.133",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.134",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.135",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.136",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.137",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.138",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.139",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.140",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof.005",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.030",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.031",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.032",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.033",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.034",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.035",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.141",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.142",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.143",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.144",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.145",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.146",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.147",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.148",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.149",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.150",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.151",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.152",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.153",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.154",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.155",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Roof ridge.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Entry stone step",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Entry stone step.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Entry stone step.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Entry stone step.003",
+      "tris": 44,
+      "uv": true
+    }
+  ]
+}

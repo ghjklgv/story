@@ -1,0 +1,340 @@
+{
+  "id": "B22",
+  "triangles_applied": 2388,
+  "limit": 6000,
+  "under_budget": true,
+  "dimensions_m": [
+    3.4600000381469727,
+    2.927520751953125,
+    3.2200000286102295
+  ],
+  "parts": [
+    {
+      "name": "Timber post",
+      "tris": 28
+    },
+    {
+      "name": "Stone post foot",
+      "tris": 44
+    },
+    {
+      "name": "Diagonal knee brace",
+      "tris": 20
+    },
+    {
+      "name": "Diagonal knee brace.001",
+      "tris": 20
+    },
+    {
+      "name": "Timber post.001",
+      "tris": 28
+    },
+    {
+      "name": "Stone post foot.001",
+      "tris": 44
+    },
+    {
+      "name": "Diagonal knee brace.002",
+      "tris": 20
+    },
+    {
+      "name": "Diagonal knee brace.003",
+      "tris": 20
+    },
+    {
+      "name": "Timber post.002",
+      "tris": 28
+    },
+    {
+      "name": "Stone post foot.002",
+      "tris": 44
+    },
+    {
+      "name": "Diagonal knee brace.004",
+      "tris": 20
+    },
+    {
+      "name": "Diagonal knee brace.005",
+      "tris": 20
+    },
+    {
+      "name": "Timber post.003",
+      "tris": 28
+    },
+    {
+      "name": "Stone post foot.003",
+      "tris": 44
+    },
+    {
+      "name": "Diagonal knee brace.006",
+      "tris": 20
+    },
+    {
+      "name": "Diagonal knee brace.007",
+      "tris": 20
+    },
+    {
+      "name": "Upper long beam",
+      "tris": 28
+    },
+    {
+      "name": "Upper long beam.001",
+      "tris": 28
+    },
+    {
+      "name": "Side rail",
+      "tris": 20
+    },
+    {
+      "name": "Side rail.001",
+      "tris": 20
+    },
+    {
+      "name": "Side rail.002",
+      "tris": 20
+    },
+    {
+      "name": "Side rail.003",
+      "tris": 20
+    },
+    {
+      "name": "Rear rail",
+      "tris": 20
+    },
+    {
+      "name": "Rear rail.001",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter roof solid -1",
+      "tris": 34
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 0",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 1",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 2",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 3",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 4",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 5",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 6",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 7",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 8",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 9",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 10",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib -1 11",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter roof solid 1",
+      "tris": 34
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 0",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 1",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 2",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 3",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 4",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 5",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 6",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 7",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 8",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 9",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 10",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter barrel rib 1 11",
+      "tris": 43
+    },
+    {
+      "name": "Thatched shelter ridge cap",
+      "tris": 28
+    },
+    {
+      "name": "Thatched shelter ridge finial",
+      "tris": 44
+    },
+    {
+      "name": "Thatched shelter verge",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.001",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.002",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.003",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.004",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.005",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.006",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.007",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter ridge finial.001",
+      "tris": 44
+    },
+    {
+      "name": "Thatched shelter verge.008",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.009",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.010",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.011",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.012",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.013",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.014",
+      "tris": 20
+    },
+    {
+      "name": "Thatched shelter verge.015",
+      "tris": 20
+    },
+    {
+      "name": "Thatch ridge",
+      "tris": 28
+    },
+    {
+      "name": "Roof tie",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.001",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.002",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.003",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.004",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.005",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.006",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.007",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.008",
+      "tris": 20
+    },
+    {
+      "name": "Roof tie.009",
+      "tris": 20
+    }
+  ],
+  "duplicate_faces_exact_world": 0,
+  "degenerate_faces": 0,
+  "removed_internal_contact_faces": 26,
+  "uv_density_target_px_per_m": 256,
+  "source": "../../extracted/B22/B22_oblique.png",
+  "assumptions": "Dimensions, rear details and opening depths inferred from source artwork. Complete four-sided mesh.",
+  "visual_review": "pending rendered-image inspection"
+}

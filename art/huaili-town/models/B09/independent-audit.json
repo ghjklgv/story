@@ -1,0 +1,458 @@
+{
+  "id": "B09",
+  "reopened_blend": true,
+  "evaluated_tris": 2156,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 89,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Furnace base",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Firebox pier",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Firebox pier.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Firebox floor",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Firebox back",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Side chamber wall",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Side chamber wall.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Continuous stone arch",
+      "tris": 76,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.013",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.014",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.015",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.016",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.017",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Curved tile roof.001",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Eave fascia.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Gable verge.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.018",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.019",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.020",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.021",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.022",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.023",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.024",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.025",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.026",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.027",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.028",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.029",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.030",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.031",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.032",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.033",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.034",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Tile ridge rib.035",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Roof ridge",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.004",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.005",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.006",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.007",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.008",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.009",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.010",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.011",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.012",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.013",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.014",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.015",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.016",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.017",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.018",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.019",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.020",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.021",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.022",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Chimney masonry.023",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Flue coping",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Flue coping.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Flue coping.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Flue coping.003",
+      "tris": 44,
+      "uv": true
+    }
+  ]
+}

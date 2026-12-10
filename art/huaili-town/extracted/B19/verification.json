@@ -1,0 +1,117 @@
+{
+  "id": "B19",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B19_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        190,
+        139,
+        1261,
+        949
+      ],
+      "w": 1071,
+      "h": 810,
+      "native": [
+        1448,
+        1086
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        113,
+        209,
+        911,
+        814
+      ],
+      "scale": 0.7469654528478058
+    },
+    "front": {
+      "bbox": [
+        150,
+        114,
+        1390,
+        919
+      ],
+      "w": 1240,
+      "h": 805,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        252,
+        911,
+        771
+      ],
+      "scale": 0.6451612903225806
+    },
+    "right": {
+      "bbox": [
+        165,
+        100,
+        1148,
+        1092
+      ],
+      "w": 983,
+      "h": 992,
+      "native": [
+        1312,
+        1199
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        254,
+        252,
+        769,
+        771
+      ],
+      "scale": 0.5235431841831426
+    },
+    "top": {
+      "bbox": [
+        213,
+        197,
+        1235,
+        923
+      ],
+      "w": 1022,
+      "h": 726,
+      "native": [
+        1448,
+        1086
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        113,
+        227,
+        912,
+        796
+      ],
+      "scale": 0.7827788649706457
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 0,
+    "front_right_height_px": 0,
+    "right_top_depth_px": 54,
+    "depth_relative_error": 0.095
+  },
+  "limitations": "四視方向已目視核對，待明暗合成及尺度配準。右側背坡及室內推定。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

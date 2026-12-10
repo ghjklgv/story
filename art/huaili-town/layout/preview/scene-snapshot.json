@@ -1,0 +1,478 @@
+{
+  "schema": "generate2dmap.scene_snapshot.v1",
+  "runtime": {
+    "name": "map-runtime",
+    "version": "1.1.2"
+  },
+  "world": {
+    "width": 200,
+    "height": 128,
+    "actorRadius": 0.8,
+    "ySquash": 1,
+    "cell": 1,
+    "tickHz": 60,
+    "solids": 53,
+    "portals": 0,
+    "oneWay": false
+  },
+  "actor": {
+    "x": 108.8,
+    "y": 27,
+    "valid": true,
+    "facing": [
+      0,
+      -1
+    ],
+    "latched": [],
+    "travelled": 8,
+    "pathLength": 0
+  },
+  "ready": true,
+  "error": null,
+  "tick": 59,
+  "title": "槐里鎮",
+  "source": {
+    "file": "map-bundle.json",
+    "sha256": "237e0318b107dde8b8aea03ec8f56a1f7197fcd96bbc124406710187be7ed2c0",
+    "schema": "generate2dmap.map_bundle.v2"
+  },
+  "start": "gate",
+  "speed": 10,
+  "zoom": 4,
+  "debug": false,
+  "assets": {
+    "total": 1,
+    "loaded": 1,
+    "failed": []
+  },
+  "drawOrder": [],
+  "exitsFired": [],
+  "interactionsReached": [
+    "entry"
+  ],
+  "events": [
+    {
+      "tick": 0,
+      "type": "arrive",
+      "id": "gate"
+    },
+    {
+      "tick": 0,
+      "type": "arrive",
+      "id": "gate"
+    },
+    {
+      "tick": 1,
+      "type": "reach",
+      "id": "entry"
+    },
+    {
+      "tick": 12,
+      "type": "arrive",
+      "id": "gate"
+    },
+    {
+      "tick": 24,
+      "type": "arrive",
+      "id": "gate"
+    },
+    {
+      "tick": 36,
+      "type": "arrive",
+      "id": "gate"
+    },
+    {
+      "tick": 48,
+      "type": "arrive",
+      "id": "gate"
+    },
+    {
+      "tick": 48,
+      "type": "routes",
+      "ok": true,
+      "failing": 0
+    },
+    {
+      "tick": 54,
+      "type": "arrive",
+      "id": "gate"
+    }
+  ],
+  "routes": {
+    "ok": true,
+    "speed": 10,
+    "budget": 0.167,
+    "tickHz": 60,
+    "cell": 1,
+    "spawns": [
+      {
+        "id": "gate",
+        "valid": true,
+        "reachableCells": 18650
+      }
+    ],
+    "results": [
+      {
+        "target": "entry",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 12,
+        "distance": 1.985,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          107.5,
+          25.5
+        ]
+      },
+      {
+        "target": "fork",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 65,
+        "distance": 10.749,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          106.5,
+          16.5
+        ]
+      },
+      {
+        "target": "tree",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 64,
+        "distance": 10.542,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          100.5,
+          20.5
+        ]
+      },
+      {
+        "target": "shrine",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 119,
+        "distance": 19.818,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          99.5,
+          9.5
+        ]
+      },
+      {
+        "target": "north",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 136,
+        "distance": 22.538,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          107.5,
+          4.5
+        ]
+      },
+      {
+        "target": "east",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 535,
+        "distance": 89.072,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          194.5,
+          11.5
+        ]
+      },
+      {
+        "target": "school",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 453,
+        "distance": 75.347,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          33.5,
+          29.5
+        ]
+      },
+      {
+        "target": "smith",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 400,
+        "distance": 66.514,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          170.5,
+          30.5
+        ]
+      },
+      {
+        "target": "tea",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 661,
+        "distance": 110.085,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          28.5,
+          66.5
+        ]
+      },
+      {
+        "target": "well",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 299,
+        "distance": 49.698,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          144.5,
+          59.5
+        ]
+      },
+      {
+        "target": "flower",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 201,
+        "distance": 33.452,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          96.5,
+          54.5
+        ]
+      },
+      {
+        "target": "market",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 409,
+        "distance": 68.063,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          86.5,
+          90.5
+        ]
+      },
+      {
+        "target": "shi",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 771,
+        "distance": 128.354,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          34.5,
+          104.5
+        ]
+      },
+      {
+        "target": "zheng",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 749,
+        "distance": 124.713,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          159.5,
+          114.5
+        ]
+      },
+      {
+        "target": "practice",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 703,
+        "distance": 117.031,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          163.5,
+          98.5
+        ]
+      },
+      {
+        "target": "shed",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 739,
+        "distance": 123.093,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          183.5,
+          94.5
+        ]
+      },
+      {
+        "target": "inn",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 388,
+        "distance": 64.565,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          104.5,
+          84.5
+        ]
+      },
+      {
+        "target": "herb",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 289,
+        "distance": 48.027,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          129.5,
+          68.5
+        ]
+      },
+      {
+        "target": "grain",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 503,
+        "distance": 83.708,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          128.5,
+          101.5
+        ]
+      },
+      {
+        "target": "south",
+        "kind": "interaction",
+        "from": "gate",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 589,
+        "distance": 98.088,
+        "maxStep": 0.167,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          86.5,
+          122.5
+        ]
+      }
+    ],
+    "portals": []
+  }
+}

@@ -1,0 +1,546 @@
+[
+  {
+    "file": "S01/S01_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      353,
+      599
+    ],
+    "sha256": "694062e4b8bac2d0d6602accec4649abc87243e4e4cda5030e1027515577f5d0"
+  },
+  {
+    "file": "S01/S01_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      293,
+      689
+    ],
+    "sha256": "c342f6d935c2c49ebfdae19501c4e35652c280fae690747024994243e443d744"
+  },
+  {
+    "file": "S01/S01_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      288,
+      688
+    ],
+    "sha256": "49db10476b7d7913683dac04f5421a021532c5d2626e66457f4a5d5578750187"
+  },
+  {
+    "file": "S01/S01_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      295,
+      286
+    ],
+    "sha256": "230fcd4818aeb049c202ae73fa0b092ba00cd027c9fa9c7264ba0c8079ffc663"
+  },
+  {
+    "file": "S02/S02_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      399,
+      538
+    ],
+    "sha256": "69e4fd56ff59dd720ae7063870427b7b9277d8f7b6778d76ddb8d3be108f0979"
+  },
+  {
+    "file": "S02/S02_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      402,
+      538
+    ],
+    "sha256": "41a06aa9e69a728cdf816faf528cdfe44836f2e33db3d5b3cb640d779fcc2e39"
+  },
+  {
+    "file": "S02/S02_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      462,
+      538
+    ],
+    "sha256": "82161351d29d211926e79c3015cf8f1c723dd515b53ac1f3424064ef7018faa0"
+  },
+  {
+    "file": "S02/S02_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      402,
+      453
+    ],
+    "sha256": "25f39f6e2ffe3259dd20523f7b63ea7a0f4808343613d0fa0f70017b41dfb969"
+  },
+  {
+    "file": "S03/S03_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      229,
+      132
+    ],
+    "sha256": "a87e9e3f520ce425fcd4b88345a63294f6f43d2c19bd155101deadbc3fba8244"
+  },
+  {
+    "file": "S03/S03_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      252,
+      27
+    ],
+    "sha256": "7fb549cb10f2c2b45f96697706b12bb5c27f0a29f5ec220aaba97bfbf2e04b9d"
+  },
+  {
+    "file": "S03/S03_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      21,
+      27
+    ],
+    "sha256": "0dc389ed65c7801212c72ba966623350160fd1bb1225a948e68cd699d98a1a94"
+  },
+  {
+    "file": "S03/S03_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      252,
+      21
+    ],
+    "sha256": "1e7c3fe5e974cf21f91c318556d46b45a475690ffa174f0b9f1dc64148aeabd2"
+  },
+  {
+    "file": "S04/S04_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      780,
+      363
+    ],
+    "sha256": "00dc96a5244409d03e2b061bd2b11b325161c134a4fddf6cd4b2f87dea455e16"
+  },
+  {
+    "file": "S04/S04_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      780,
+      254
+    ],
+    "sha256": "b85d6b78c2206f0a45b86f3b37ff198c4b50db77f0426a4b5d6fea73bb413f19"
+  },
+  {
+    "file": "S04/S04_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      213,
+      254
+    ],
+    "sha256": "dc65a3bdcdaf92a6fb1cfa16f6adfba6a56483a53f2ea0e81f54e452378ae3e8"
+  },
+  {
+    "file": "S04/S04_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      780,
+      212
+    ],
+    "sha256": "097cd448e38651e454270bca9c6184c36d01dbed15361bf1f4ffaca8108329ba"
+  },
+  {
+    "file": "S05/S05_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      276,
+      309
+    ],
+    "sha256": "1990ab281e360f2df0ef0e18b06278f4c4608c3e4c96e6691dc235495ec81e3a"
+  },
+  {
+    "file": "S05/S05_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      276,
+      216
+    ],
+    "sha256": "64791a29f90988dd75716dc68fe292bcbad169a12848953167406e3668afbc20"
+  },
+  {
+    "file": "S05/S05_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      215,
+      216
+    ],
+    "sha256": "21b20a9cffad51e2d48bfe682a38de8b3272731a4cc9f27e6a9fe0b890b0e99a"
+  },
+  {
+    "file": "S05/S05_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      276,
+      215
+    ],
+    "sha256": "3ba604236d62a53a63fb3b7a589966a4330f0d1deedf8332d1cd1509fb9acca5"
+  },
+  {
+    "file": "S06/S06_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      108,
+      88
+    ],
+    "sha256": "d8953c92dfbef3a6128ac7c170b7317d875ba6c6cbba0707b9c9384d3d2d3601"
+  },
+  {
+    "file": "S06/S06_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      108,
+      61
+    ],
+    "sha256": "9c7c6fed29fff033bf8267bb68165d5c255d903526474cd14ae9376e452b74bc"
+  },
+  {
+    "file": "S06/S06_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      108,
+      62
+    ],
+    "sha256": "49b762a5533c1dcfcf5e1403ca9b62a859e22bc75990971a7ea8d8bfdf8f03df"
+  },
+  {
+    "file": "S06/S06_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      108,
+      110
+    ],
+    "sha256": "0aca2fd4e03a6f3398e86f79459b96809816284d5f883d41ac4bc8c22b93e7fc"
+  },
+  {
+    "file": "S07/S07_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      114,
+      145
+    ],
+    "sha256": "35e1075cfad284869980aa8ebaafcf638a531229fc228dba3a61c2c8ef5d9497"
+  },
+  {
+    "file": "S07/S07_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      116,
+      144
+    ],
+    "sha256": "caf97c3f3074f943fab45048d74e8a7116688279b2c4e32a35db1f4e8f3d7016"
+  },
+  {
+    "file": "S07/S07_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      100,
+      144
+    ],
+    "sha256": "222d2a49c13f8dcc13da886fe2a444fd13178b09789b6c2c09184c40d13f9cb6"
+  },
+  {
+    "file": "S07/S07_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      115,
+      97
+    ],
+    "sha256": "9123d6b7b315f112ecb92ae54f4ff9c0ac42b71033023188bf09903d18a92356"
+  },
+  {
+    "file": "S08/S08_game.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      183,
+      448
+    ],
+    "sha256": "84017c832b4d1079cd3958b2b213983ccb157cb5d66dd3b18d63b46fe1c8c3b7"
+  },
+  {
+    "file": "S08/S08_front.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      123,
+      448
+    ],
+    "sha256": "4f4e50fd6af5f19b96d0f3ff96d92c525c3e92c122db6a16e943cea98936f7c9"
+  },
+  {
+    "file": "S08/S08_right.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      123,
+      448
+    ],
+    "sha256": "ca34129bad5861ac5dd44d2a4db8d48812e904eb63e503ea93e84b1101955101"
+  },
+  {
+    "file": "S08/S08_top.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      122,
+      122
+    ],
+    "sha256": "251c7c9d2c0a3280dfd87a1aaeac2d54777c4349634368cb2862222ef8c9d378"
+  },
+  {
+    "file": "G01/G01_top.png",
+    "size": [
+      512,
+      512
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "solid_bbox": [
+      512,
+      512
+    ],
+    "sha256": "c04385d616af0e18c8f1871335f8c91c397be5b050bac964bc8d4505eb1a7531"
+  },
+  {
+    "file": "G02/G02_top.png",
+    "size": [
+      512,
+      512
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "solid_bbox": [
+      420,
+      245
+    ],
+    "sha256": "fe260b5843110f385ca9dfe1b5a3aefe0774e2987fcc01a4a8143541306cd6cc"
+  }
+]

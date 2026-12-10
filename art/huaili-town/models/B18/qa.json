@@ -1,0 +1,108 @@
+{
+  "id": "B18",
+  "triangles_applied": 968,
+  "limit": 6000,
+  "under_budget": true,
+  "dimensions_m": [
+    5.386000156402588,
+    0.4849456548690796,
+    1.2300000190734863
+  ],
+  "parts": [
+    {
+      "name": "Irregular dressed stone",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.001",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.002",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.003",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.004",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.005",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.006",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.007",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.008",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.009",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.010",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.011",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.012",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.013",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.014",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.015",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.016",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.017",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.018",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.019",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.020",
+      "tris": 44
+    },
+    {
+      "name": "Irregular dressed stone.021",
+      "tris": 44
+    }
+  ],
+  "duplicate_faces_exact_world": 0,
+  "degenerate_faces": 0,
+  "removed_internal_contact_faces": 0,
+  "uv_density_target_px_per_m": 256,
+  "source": "../../extracted/B18/B18_oblique.png",
+  "assumptions": "Dimensions, rear details and opening depths inferred from source artwork. Complete four-sided mesh.",
+  "visual_review": "pending rendered-image inspection"
+}

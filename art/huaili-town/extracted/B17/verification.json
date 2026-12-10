@@ -1,0 +1,117 @@
+{
+  "id": "B17",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B17_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        190,
+        111,
+        1315,
+        879
+      ],
+      "w": 1125,
+      "h": 768,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        239,
+        912,
+        785
+      ],
+      "scale": 0.7111111111111111
+    },
+    "front": {
+      "bbox": [
+        138,
+        91,
+        1636,
+        776
+      ],
+      "w": 1498,
+      "h": 685,
+      "native": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        113,
+        329,
+        912,
+        695
+      ],
+      "scale": 0.5340453938584779
+    },
+    "right": {
+      "bbox": [
+        214,
+        228,
+        673,
+        1551
+      ],
+      "w": 459,
+      "h": 1323,
+      "native": [
+        887,
+        1774
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        448,
+        329,
+        575,
+        695
+      ],
+      "scale": 0.2765087640159164
+    },
+    "top": {
+      "bbox": [
+        202,
+        192,
+        1993,
+        534
+      ],
+      "w": 1791,
+      "h": 342,
+      "native": [
+        2172,
+        724
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "final_bbox": [
+        112,
+        436,
+        912,
+        588
+      ],
+      "scale": 0.44667783361250696
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 1,
+    "front_right_height_px": 0,
+    "right_top_depth_px": 25,
+    "depth_relative_error": 0.164
+  },
+  "limitations": "四視方向已目視核對，待共同尺度與明暗底驗證。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

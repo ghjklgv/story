@@ -1,0 +1,117 @@
+{
+  "id": "B12",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B12_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        235,
+        78,
+        1300,
+        965
+      ],
+      "w": 1065,
+      "h": 887,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        113,
+        179,
+        912,
+        844
+      ],
+      "scale": 0.7511737089201878
+    },
+    "front": {
+      "bbox": [
+        224,
+        32,
+        1312,
+        984
+      ],
+      "w": 1088,
+      "h": 952,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        162,
+        911,
+        862
+      ],
+      "scale": 0.7352941176470589
+    },
+    "right": {
+      "bbox": [
+        414,
+        43,
+        1122,
+        982
+      ],
+      "w": 708,
+      "h": 939,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        248,
+        163,
+        776,
+        861
+      ],
+      "scale": 0.7454739084132055
+    },
+    "top": {
+      "bbox": [
+        235,
+        111,
+        1292,
+        915
+      ],
+      "w": 1057,
+      "h": 804,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        113,
+        207,
+        911,
+        816
+      ],
+      "scale": 0.7568590350047304
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 1,
+    "front_right_height_px": 2,
+    "right_top_depth_px": 81,
+    "depth_relative_error": 0.133
+  },
+  "limitations": "四視已產，待明暗合成與共同尺度驗證。側面木板及背坡為推定。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

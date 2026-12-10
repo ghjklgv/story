@@ -1,0 +1,373 @@
+{
+  "id": "B17",
+  "reopened_blend": true,
+  "evaluated_tris": 2660,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 72,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Plastered wall",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Brick footing",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "End stone block",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "End stone block.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Wall cap roof solid -1",
+      "tris": 34,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 0",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 1",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 2",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 3",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 4",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 5",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 6",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 7",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 8",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 9",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 10",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 11",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 12",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 13",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 14",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 15",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 16",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 17",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 18",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 19",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 20",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 21",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib -1 22",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap roof solid 1",
+      "tris": 34,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 0",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 1",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 2",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 3",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 4",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 5",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 6",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 7",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 8",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 9",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 10",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 11",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 12",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 13",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 14",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 15",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 16",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 17",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 18",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 19",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 20",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 21",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap barrel rib 1 22",
+      "tris": 43,
+      "uv": true
+    },
+    {
+      "name": "Wall cap ridge cap",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Wall cap ridge finial",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.001",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.002",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.003",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.004",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.005",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.006",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.007",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap ridge finial.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.008",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.009",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.010",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.011",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.012",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.013",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.014",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "Wall cap verge.015",
+      "tris": 20,
+      "uv": true
+    },
+    {
+      "name": "STUDIO ground excluded from asset tris",
+      "tris": 2,
+      "uv": true
+    }
+  ]
+}

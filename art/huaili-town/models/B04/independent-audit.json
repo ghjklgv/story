@@ -1,0 +1,294 @@
+{
+  "id": "B04",
+  "reopened_blend": true,
+  "evaluated_tris": 1556,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 53,
+  "ray_tests": [
+    {
+      "origin": [
+        0.65,
+        -10,
+        2.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "hit": true,
+      "hit_y": 0.7900007963180542,
+      "object": "Sanctum rear"
+    }
+  ],
+  "components": [
+    {
+      "name": "Raised shrine platform",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Stone access step",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Stone access step.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Stone access step.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Stone access step.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Sanctum rear",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Side wall",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Stone column shoe",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Vermilion column",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Side wall.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Stone column shoe.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Vermilion column.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Lintel",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Offering altar",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Altar slab",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Statue pedestal",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Seated deity robe",
+      "tris": 100,
+      "uv": true
+    },
+    {
+      "name": "Deity head",
+      "tris": 100,
+      "uv": true
+    },
+    {
+      "name": "Deity pointed beard",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Deity ceremonial hat",
+      "tris": 28,
+      "uv": true
+    },
+    {
+      "name": "Deity eyes",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Deity eyes.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Deity arms",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Deity arms.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Deity staff",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Candle holder",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Candle",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Candle holder.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Candle.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof",
+      "tris": 84,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof ridge",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.001",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.002",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.003",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.004",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.005",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.006",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.007",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.008",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.009",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.010",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.011",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.012",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.013",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.014",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.015",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.016",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.017",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.018",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof hip trim.019",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof eave",
+      "tris": 12,
+      "uv": true
+    },
+    {
+      "name": "Shrine roof eave.001",
+      "tris": 12,
+      "uv": true
+    }
+  ]
+}

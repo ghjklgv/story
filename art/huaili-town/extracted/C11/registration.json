@@ -1,0 +1,32 @@
+{
+  "id": "C11",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "uniform_scaling_only": true,
+  "registered_dimensions": {
+    "oblique": [
+      631,
+      800
+    ],
+    "front": [
+      570,
+      800
+    ],
+    "right": [
+      593,
+      800
+    ],
+    "top": [
+      570,
+      724
+    ]
+  },
+  "projection_differences": {
+    "front_top_width_pct": 0.0,
+    "front_right_height_pct": 0.0,
+    "right_top_depth_pct": 18.09
+  },
+  "status": "尺度待修正"
+}

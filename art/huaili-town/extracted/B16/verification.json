@@ -1,0 +1,117 @@
+{
+  "id": "B16",
+  "status": "generated_with_geometry_limitations",
+  "source": "huaili-town-exploration-mockup.png",
+  "master": "native/B16_oblique.png",
+  "method": "內建 ImageGen；每視單獨生成，三視皆附同一母圖及全鎮圖。原生副本保留 native，等比例縮放加透明padding至1024。",
+  "measurements": {
+    "oblique": {
+      "bbox": [
+        173,
+        69,
+        1395,
+        948
+      ],
+      "w": 1222,
+      "h": 879,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        224,
+        911,
+        799
+      ],
+      "scale": 0.6546644844517185
+    },
+    "front": {
+      "bbox": [
+        78,
+        28,
+        1458,
+        984
+      ],
+      "w": 1380,
+      "h": 956,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        111,
+        234,
+        912,
+        789
+      ],
+      "scale": 0.5797101449275363
+    },
+    "right": {
+      "bbox": [
+        288,
+        44,
+        1137,
+        968
+      ],
+      "w": 849,
+      "h": 924,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        257,
+        235,
+        766,
+        788
+      ],
+      "scale": 0.5997866867432085
+    },
+    "top": {
+      "bbox": [
+        139,
+        168,
+        1399,
+        922
+      ],
+      "w": 1260,
+      "h": 754,
+      "native": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "final_bbox": [
+        112,
+        273,
+        911,
+        751
+      ],
+      "scale": 0.6349206349206349
+    }
+  },
+  "correspondence_errors": {
+    "front_top_width_px": 2,
+    "front_right_height_px": 2,
+    "right_top_depth_px": 31,
+    "depth_relative_error": 0.061
+  },
+  "limitations": "母圖改版俯角可見右側；右視仍有主門側向透視，需修正。其他待尺度配準。",
+  "geometry_note": "等比配準保留幾何差異，未用非等比拉伸使誤差歸零。"
+}

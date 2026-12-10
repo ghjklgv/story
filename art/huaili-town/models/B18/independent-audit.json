@@ -1,0 +1,128 @@
+{
+  "id": "B18",
+  "reopened_blend": true,
+  "evaluated_tris": 970,
+  "within_6000": true,
+  "zero_area_triangles": 0,
+  "duplicate_world_triangles": 0,
+  "all_meshes_have_uv": true,
+  "mesh_count": 23,
+  "ray_tests": [],
+  "components": [
+    {
+      "name": "Irregular dressed stone",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.001",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.002",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.003",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.004",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.005",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.006",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.007",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.008",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.009",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.010",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.011",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.012",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.013",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.014",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.015",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.016",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.017",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.018",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.019",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.020",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "Irregular dressed stone.021",
+      "tris": 44,
+      "uv": true
+    },
+    {
+      "name": "STUDIO ground excluded from asset tris",
+      "tris": 2,
+      "uv": true
+    }
+  ]
+}
