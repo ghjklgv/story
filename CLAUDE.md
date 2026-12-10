@@ -45,6 +45,7 @@
 
 | 任務 | 必讀 |
 |---|---|
+| 生成、續作、補件或重製美術素材 | 每次開工前讀完[素材生成規範](design/asset-generation.md)，再核對本批原圖、劇本、庫存與交付規格。 |
 | 寫事件 | `dialogue_spec/cheatsheet.md`、`events/action-templates.md`、設計總綱第 1、2、8 章、`events/_template.md`、相關角色卡、`bible/world-timeline.md`、`tracking/world-state.md` |
 | 寫劇本正文 | `dialogue_spec/cheatsheet.md`、事件檔、出場角色卡、`characters/_generic-npcs.md`、`dialogue_spec/format.md`、`tracking/flags.md` |
 | 建角色 | 設計總綱第 3～5 章、`characters/_template.md`、所屬勢力、`bible/martial-arts.md` |
