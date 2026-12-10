@@ -1,6 +1,6 @@
 extends Node3D
 
-const Arena = preload("res://arena.gd")
+const LOCATION := preload("res://scenery/huaili-old-locust.tscn")
 const PUSH := preload("res://assets/pixel-duel/zheng-push.png")
 const BLOCK := preload("res://assets/pixel-duel/shitou-block.png")
 const TIMING := preload("res://assets/pixel-duel/timing.json")
@@ -13,10 +13,9 @@ var frame_index := 0
 var elapsed_ms := 0.0
 
 func _ready() -> void:
-	var square := Arena.new()
-	square.spawn_fighters = false
+	var square := LOCATION.instantiate()
 	add_child(square)
-	square.camera.fov = 25
+	square.get_node("ClearingView").make_current()
 	var ui := CanvasLayer.new()
 	add_child(ui)
 	for entry in [[PUSH,405],[BLOCK,540]]:

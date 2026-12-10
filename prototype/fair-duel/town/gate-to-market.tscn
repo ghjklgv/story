@@ -1,0 +1,364 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenery/GardenWall.scn" id="Wall"]
+
+[ext_resource type="PackedScene" path="res://scenery/ShrineOfferings.scn" id="Altar"]
+
+[ext_resource type="PackedScene" path="res://scenery/ClosingBaskets.scn" id="Baskets"]
+
+[ext_resource type="PackedScene" path="res://scenery/MarketStall.scn" id="Canopy"]
+
+[ext_resource type="PackedScene" path="res://assets/ringside-bench.glb" id="Bench"]
+
+[ext_resource type="PackedScene" path="res://assets/bamboo-steamers.glb" id="Steam"]
+
+[ext_resource type="PackedScene" path="res://assets/pennant-line.glb" id="Flags"]
+
+[ext_resource type="PackedScene" path="res://assets/village-house.glb" id="Home"]
+
+[ext_resource type="PackedScene" path="res://town/lane-curb.tscn" id="Curb"]
+
+[ext_resource type="PackedScene" path="res://scenery/OldLocust.scn" id="Grove"]
+
+[sub_resource type="StandardMaterial3D" id="BankMaterial"]
+albedo_color = Color(0.12,0.17,0.095,1)
+
+[sub_resource type="BoxMesh" id="Bank"]
+size = Vector3(76,0.35,22)
+material = SubResource("BankMaterial")
+
+[sub_resource type="BoxShape3D" id="ShrineWallShape"]
+size = Vector3(9.54000, 1.42000, 0.27000)
+
+[sub_resource type="BoxShape3D" id="RootsideBenchShape"]
+size = Vector3(1.24000, 0.42000, 0.33000)
+
+[sub_resource type="BoxShape3D" id="BunCounterShape"]
+size = Vector3(2.35000, 2.04000, 1.22000)
+
+[sub_resource type="BoxShape3D" id="ClosingBasketsShape"]
+size = Vector3(1.08000, 0.92000, 0.58000)
+
+[sub_resource type="BoxShape3D" id="BannerPostAShape"]
+size = Vector3(0.12000, 2.50000, 0.13000)
+
+[sub_resource type="BoxShape3D" id="BannerPostBShape"]
+size = Vector3(0.12000, 2.50000, 0.13000)
+
+[sub_resource type="BoxShape3D" id="WestCourtCounterShape"]
+size = Vector3(2.26000, 1.96000, 1.18000)
+
+[sub_resource type="BoxShape3D" id="EastHome1Shape"]
+size = Vector3(5.49000, 4.27000, 4.27000)
+
+[sub_resource type="BoxShape3D" id="EastHome1WoodshedShape"]
+size = Vector3(1.83000, 2.80600, 3.41600)
+
+[sub_resource type="BoxShape3D" id="WestHome2Shape"]
+size = Vector3(4.50000, 3.50000, 3.50000)
+
+[sub_resource type="BoxShape3D" id="WestHome2WoodshedShape"]
+size = Vector3(1.50000, 2.30000, 2.80000)
+
+[sub_resource type="BoxShape3D" id="EastHome7Shape"]
+size = Vector3(4.77000, 3.71000, 3.71000)
+
+[sub_resource type="BoxShape3D" id="EastHome7WoodshedShape"]
+size = Vector3(1.59000, 2.43800, 2.96800)
+
+[sub_resource type="BoxShape3D" id="BackHomeShape"]
+size = Vector3(4.05000, 3.15000, 3.15000)
+
+[sub_resource type="BoxShape3D" id="BackHomeWoodshedShape"]
+size = Vector3(1.35000, 2.07000, 2.52000)
+
+[sub_resource type="BoxShape3D" id="StallWestShape"]
+size = Vector3(2.70250, 2.30000, 1.41450)
+
+[sub_resource type="BoxShape3D" id="StallEastShape"]
+size = Vector3(2.63200, 2.24000, 1.37760)
+
+[sub_resource type="BoxShape3D" id="MarketBasketsShape"]
+size = Vector3(1.15000, 1.25000, 0.68000)
+
+[sub_resource type="BoxShape3D" id="LaneFlagPostWShape"]
+size = Vector3(0.12000, 2.50000, 0.13000)
+
+[sub_resource type="BoxShape3D" id="LaneFlagPostEShape"]
+size = Vector3(0.12000, 2.50000, 0.13000)
+
+[node name="GateToMarket" type="Node3D"]
+
+[node name="NorthernBank" type="MeshInstance3D" parent="."]
+position = Vector3(51,-0.20,-11)
+mesh = SubResource("Bank")
+
+[node name="NorthernGrove1" parent="." instance=ExtResource("Grove")]
+position = Vector3(34.00000, 0.00000, -4.00000)
+rotation = Vector3(0.00000, -1.20000, 0.00000)
+scale = Vector3(0.95000, 0.95000, 0.95000)
+
+[node name="NorthernGrove2" parent="." instance=ExtResource("Grove")]
+position = Vector3(41.00000, 0.00000, -6.00000)
+rotation = Vector3(0.00000, 1.45000, 0.00000)
+scale = Vector3(1.20000, 1.20000, 1.20000)
+
+[node name="NorthernGrove3" parent="." instance=ExtResource("Grove")]
+position = Vector3(48.00000, 0.00000, -4.00000)
+rotation = Vector3(0.00000, 0.70000, 0.00000)
+scale = Vector3(0.95000, 0.95000, 0.95000)
+
+[node name="NorthernGrove4" parent="." instance=ExtResource("Grove")]
+position = Vector3(64.00000, 0.00000, -4.00000)
+rotation = Vector3(0.00000, 2.00000, 0.00000)
+scale = Vector3(1.03000, 1.03000, 1.03000)
+
+[node name="NorthernGrove5" parent="." instance=ExtResource("Grove")]
+position = Vector3(72.00000, 0.00000, -7.00000)
+rotation = Vector3(0.00000, -1.00000, 0.00000)
+scale = Vector3(1.12000, 1.12000, 1.12000)
+
+[node name="NorthernGrove6" parent="." instance=ExtResource("Grove")]
+position = Vector3(37.00000, 0.00000, -12.00000)
+rotation = Vector3(0.00000, 0.30000, 0.00000)
+scale = Vector3(1.17000, 1.17000, 1.17000)
+
+[node name="NorthernGrove7" parent="." instance=ExtResource("Grove")]
+position = Vector3(46.00000, 0.00000, -14.00000)
+rotation = Vector3(0.00000, 0.20000, 0.00000)
+scale = Vector3(1.25000, 1.25000, 1.25000)
+
+[node name="NorthernGrove8" parent="." instance=ExtResource("Grove")]
+position = Vector3(68.00000, 0.00000, -14.00000)
+rotation = Vector3(0.00000, 0.40000, 0.00000)
+scale = Vector3(1.24000, 1.24000, 1.24000)
+
+[node name="ShrineCourtWall" parent="." instance=ExtResource("Wall")]
+position = Vector3(49.03000, 0.00000, 0.85000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.86000, 0.86000, 0.86000)
+
+[node name="ShrineWallBody" type="StaticBody3D" parent="."]
+position = Vector3(48.62000, 0.71000, 0.85000)
+
+[node name="Shape" type="CollisionShape3D" parent="ShrineWallBody"]
+shape = SubResource("ShrineWallShape")
+
+[node name="OfferingsAndLanterns" parent="." instance=ExtResource("Altar")]
+position = Vector3(49.05000, 0.00000, 2.38000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="RootsideBench" parent="." instance=ExtResource("Bench")]
+position = Vector3(46.40000, 0.00000, 7.20000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.92000, 0.92000, 0.92000)
+
+[node name="RootsideBenchBody" type="StaticBody3D" parent="."]
+position = Vector3(46.40000, 0.21000, 7.20000)
+
+[node name="Shape" type="CollisionShape3D" parent="RootsideBenchBody"]
+shape = SubResource("RootsideBenchShape")
+
+[node name="BunCounter" parent="." instance=ExtResource("Canopy")]
+position = Vector3(56.60000, 0.00000, 5.55000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="BunCounterBody" type="StaticBody3D" parent="."]
+position = Vector3(56.60000, 1.02000, 5.55000)
+
+[node name="Shape" type="CollisionShape3D" parent="BunCounterBody"]
+shape = SubResource("BunCounterShape")
+
+[node name="HotSteamers" parent="." instance=ExtResource("Steam")]
+position = Vector3(57.22000, 0.79500, 5.59000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.75000, 0.75000, 0.75000)
+
+[node name="ClosingBaskets" parent="." instance=ExtResource("Baskets")]
+position = Vector3(58.75000, 0.00000, 5.50000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.85000, 0.85000, 0.85000)
+
+[node name="ClosingBasketsBody" type="StaticBody3D" parent="."]
+position = Vector3(58.86000, 0.46000, 5.57000)
+
+[node name="Shape" type="CollisionShape3D" parent="ClosingBasketsBody"]
+shape = SubResource("ClosingBasketsShape")
+
+[node name="FairBanner" parent="." instance=ExtResource("Flags")]
+position = Vector3(57.90000, 0.00000, 9.65000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="BannerPostABody" type="StaticBody3D" parent="."]
+position = Vector3(57.90000, 1.25000, 7.15000)
+
+[node name="Shape" type="CollisionShape3D" parent="BannerPostABody"]
+shape = SubResource("BannerPostAShape")
+
+[node name="BannerPostBBody" type="StaticBody3D" parent="."]
+position = Vector3(57.90000, 1.25000, 12.15000)
+
+[node name="Shape" type="CollisionShape3D" parent="BannerPostBBody"]
+shape = SubResource("BannerPostBShape")
+
+[node name="WestCourtCounter" parent="." instance=ExtResource("Canopy")]
+position = Vector3(43.20000, 0.00000, 4.05000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.96000, 0.96000, 0.96000)
+
+[node name="WestCourtCounterBody" type="StaticBody3D" parent="."]
+position = Vector3(43.20000, 0.98000, 4.05000)
+
+[node name="Shape" type="CollisionShape3D" parent="WestCourtCounterBody"]
+shape = SubResource("WestCourtCounterShape")
+
+[node name="EastHome1" parent="." instance=ExtResource("Home")]
+position = Vector3(59.20700, 0.00000, 14.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.22000, 1.22000, 1.22000)
+
+[node name="EastHome1Body" type="StaticBody3D" parent="."]
+position = Vector3(59.20700, 2.13500, 14.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="EastHome1Body"]
+shape = SubResource("EastHome1Shape")
+
+[node name="EastHome1WoodshedBody" type="StaticBody3D" parent="."]
+position = Vector3(62.84260, 1.40300, 14.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="EastHome1WoodshedBody"]
+shape = SubResource("EastHome1WoodshedShape")
+
+[node name="WestHome2" parent="." instance=ExtResource("Home")]
+position = Vector3(33.35000, 0.00000, 18.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="WestHome2Body" type="StaticBody3D" parent="."]
+position = Vector3(33.35000, 1.75000, 18.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="WestHome2Body"]
+shape = SubResource("WestHome2Shape")
+
+[node name="WestHome2WoodshedBody" type="StaticBody3D" parent="."]
+position = Vector3(36.33000, 1.15000, 18.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="WestHome2WoodshedBody"]
+shape = SubResource("WestHome2WoodshedShape")
+
+[node name="EastHome7" parent="." instance=ExtResource("Home")]
+position = Vector3(58.31100, 0.00000, 27.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.06000, 1.06000, 1.06000)
+
+[node name="EastHome7Body" type="StaticBody3D" parent="."]
+position = Vector3(58.31100, 1.85500, 27.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="EastHome7Body"]
+shape = SubResource("EastHome7Shape")
+
+[node name="EastHome7WoodshedBody" type="StaticBody3D" parent="."]
+position = Vector3(61.46980, 1.21900, 27.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="EastHome7WoodshedBody"]
+shape = SubResource("EastHome7WoodshedShape")
+
+[node name="BackHome" parent="." instance=ExtResource("Home")]
+position = Vector3(55.41500, 0.00000, 48.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.90000, 0.90000, 0.90000)
+
+[node name="BackHomeBody" type="StaticBody3D" parent="."]
+position = Vector3(55.41500, 1.57500, 48.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="BackHomeBody"]
+shape = SubResource("BackHomeShape")
+
+[node name="BackHomeWoodshedBody" type="StaticBody3D" parent="."]
+position = Vector3(58.09700, 1.03500, 48.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="BackHomeWoodshedBody"]
+shape = SubResource("BackHomeWoodshedShape")
+
+[node name="StallWest" parent="." instance=ExtResource("Canopy")]
+position = Vector3(37.00000, 0.00000, 43.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.15000, 1.15000, 1.15000)
+
+[node name="StallWestBody" type="StaticBody3D" parent="."]
+position = Vector3(37.00000, 1.15000, 43.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="StallWestBody"]
+shape = SubResource("StallWestShape")
+
+[node name="StallEast" parent="." instance=ExtResource("Canopy")]
+position = Vector3(48.00000, 0.00000, 48.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.12000, 1.12000, 1.12000)
+
+[node name="StallEastBody" type="StaticBody3D" parent="."]
+position = Vector3(48.00000, 1.12000, 48.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="StallEastBody"]
+shape = SubResource("StallEastShape")
+
+[node name="MarketBaskets" parent="." instance=ExtResource("Baskets")]
+position = Vector3(39.25000, 0.00000, 42.60000)
+rotation = Vector3(0.00000, 0.20000, 0.00000)
+scale = Vector3(0.85000, 0.85000, 0.85000)
+
+[node name="MarketBasketsBody" type="StaticBody3D" parent="."]
+position = Vector3(39.35000, 0.62500, 42.65000)
+
+[node name="Shape" type="CollisionShape3D" parent="MarketBasketsBody"]
+shape = SubResource("MarketBasketsShape")
+
+[node name="MarketFlags" parent="." instance=ExtResource("Flags")]
+position = Vector3(42.40000, 0.00000, 42.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="LaneFlagPostWBody" type="StaticBody3D" parent="."]
+position = Vector3(39.90000, 1.25000, 42.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="LaneFlagPostWBody"]
+shape = SubResource("LaneFlagPostWShape")
+
+[node name="LaneFlagPostEBody" type="StaticBody3D" parent="."]
+position = Vector3(44.90000, 1.25000, 42.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="LaneFlagPostEBody"]
+shape = SubResource("LaneFlagPostEShape")
+
+[node name="MarketSteamers" parent="." instance=ExtResource("Steam")]
+position = Vector3(48.63000, 0.89040, 48.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.88000, 0.88000, 0.88000)
+
+[node name="RoadEdge1" parent="." instance=ExtResource("Curb")]
+position = Vector3(45.15000, 0.00000, 27.70000)
+rotation = Vector3(0.00000, -0.85000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="RoadEdge2" parent="." instance=ExtResource("Curb")]
+position = Vector3(46.45000, 0.00000, 29.20000)
+rotation = Vector3(0.00000, -0.85000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="RoadEdge3" parent="." instance=ExtResource("Curb")]
+position = Vector3(50.20000, 0.00000, 28.30000)
+rotation = Vector3(0.00000, 0.40000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="RoadEdge4" parent="." instance=ExtResource("Curb")]
+position = Vector3(37.80000, 0.00000, 39.70000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="RoadEdge5" parent="." instance=ExtResource("Curb")]
+position = Vector3(39.80000, 0.00000, 39.70000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.00000, 1.00000, 1.00000)

@@ -1,0 +1,2842 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://town/flower-market/flower-island.glb" id="FlowerIsland"]
+[ext_resource type="PackedScene" path="res://town/flower-market/blue-stall.scn" id="BlueStall"]
+
+[ext_resource type="Script" path="res://town/town.gd" id="control"]
+
+[ext_resource type="PackedScene" path="res://scenery/OldLocust.scn" id="OldLocust"]
+
+[ext_resource type="PackedScene" path="res://assets/earth-god-shrine.glb" id="EarthGodShrine"]
+
+[ext_resource type="PackedScene" path="res://town/gate-to-market.tscn" id="GateToMarket"]
+[ext_resource type="Shader" path="res://town/lane-ground.gdshader" id="LaneGround"]
+[ext_resource type="Texture2D" path="res://assets/earth-tile.png" id="Earth"]
+[ext_resource type="Texture2D" path="res://assets/flagstone-tile.png" id="Stone"]
+[ext_resource type="Texture2D" path="res://scenery/grass-tile.png" id="Grass"]
+
+[sub_resource type="ShaderMaterial" id="field"]
+shader = ExtResource("LaneGround")
+shader_parameter/blockout = Color(0.1668722718907655,0.215764399609395,0.14198029068573553,1)
+shader_parameter/is_road = false
+shader_parameter/grass = ExtResource("Grass")
+shader_parameter/earth = ExtResource("Earth")
+shader_parameter/paving = ExtResource("Stone")
+
+[sub_resource type="ShaderMaterial" id="road"]
+shader = ExtResource("LaneGround")
+shader_parameter/blockout = Color(0.7011695015314021,0.5924380303208466,0.41514809165590655,1)
+shader_parameter/is_road = true
+shader_parameter/grass = ExtResource("Grass")
+shader_parameter/earth = ExtResource("Earth")
+shader_parameter/paving = ExtResource("Stone")
+
+[sub_resource type="StandardMaterial3D" id="house"]
+albedo_color = Color(0.5174013674966733,0.4368127538003594,0.3586539059261989,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="roof"]
+albedo_color = Color(0.17677432164090326,0.173439036332135,0.15415226081216518,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="well"]
+albedo_color = Color(0.1904628788224093,0.25084023643640047,0.2631747163984916,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="wall"]
+albedo_color = Color(0.267358060183772,0.2549158565663851,0.20471011883667684,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="stall"]
+albedo_color = Color(0.4478708418004099,0.3203815487918104,0.18354899846495082,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="garden"]
+albedo_color = Color(0.2271365255051489,0.3066347662031576,0.14497212559723088,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="tree"]
+albedo_color = Color(0.11129941482466024,0.1332085131842997,0.08464151072542946,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="shrine"]
+albedo_color = Color(0.3066347662031576,0.25902733248960613,0.19397216704809314,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="marker"]
+albedo_color = Color(0.7592995506950911,0.49361620131107364,0.14198029068573553,1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="player"]
+albedo_color = Color(0.005028203456855535,0.20109572962134564,0.25084023643640047,1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="GroundMesh"]
+size = Vector3(100.00000, 0.32000, 64.00000)
+material = SubResource("field")
+
+[sub_resource type="BoxShape3D" id="GroundShape"]
+size = Vector3(100.00000, 0.32000, 64.00000)
+
+[sub_resource type="BoxMesh" id="NorthMesh"]
+size = Vector3(102.00000, 0.70000, 1.00000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="NorthShape"]
+size = Vector3(102.00000, 0.70000, 1.00000)
+
+[sub_resource type="BoxMesh" id="SouthMesh"]
+size = Vector3(102.00000, 0.70000, 1.00000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="SouthShape"]
+size = Vector3(102.00000, 0.70000, 1.00000)
+
+[sub_resource type="BoxMesh" id="WestMesh"]
+size = Vector3(1.00000, 0.70000, 64.00000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="WestShape"]
+size = Vector3(1.00000, 0.70000, 64.00000)
+
+[sub_resource type="BoxMesh" id="EastMesh"]
+size = Vector3(1.00000, 0.70000, 64.00000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="EastShape"]
+size = Vector3(1.00000, 0.70000, 64.00000)
+
+[sub_resource type="BoxMesh" id="Road_main_0"]
+size = Vector3(3.60000, 0.01500, 8.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_1"]
+size = Vector3(3.60000, 0.01500, 8.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_2"]
+size = Vector3(3.60000, 0.01500, 9.27539)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_3"]
+size = Vector3(3.60000, 0.01500, 11.03665)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_4"]
+size = Vector3(3.60000, 0.01500, 4.34311)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_5"]
+size = Vector3(3.60000, 0.01500, 3.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_6"]
+size = Vector3(3.60000, 0.01500, 6.30276)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_7"]
+size = Vector3(3.60000, 0.01500, 10.64161)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_8"]
+size = Vector3(3.60000, 0.01500, 6.35922)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_main_9"]
+size = Vector3(3.60000, 0.01500, 6.28712)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_0"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_1"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_2"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_3"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_4"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_5"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_6"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_7"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_8"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_9"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_main_10"]
+top_radius = 1.8
+bottom_radius = 1.8
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_court_0"]
+size = Vector3(2.00000, 0.01500, 4.85276)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_court_1"]
+size = Vector3(2.00000, 0.01500, 6.27516)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_court_0"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_court_1"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_court_2"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_field_0"]
+size = Vector3(2.50000, 0.01500, 7.13809)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_field_1"]
+size = Vector3(2.50000, 0.01500, 11.40034)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_field_2"]
+size = Vector3(2.50000, 0.01500, 27.22000)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_field_0"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_field_1"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_field_2"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_field_3"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_forge_0"]
+size = Vector3(2.80000, 0.01500, 11.03665)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_forge_1"]
+size = Vector3(2.80000, 0.01500, 9.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_forge_2"]
+size = Vector3(2.80000, 0.01500, 8.28226)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_forge_3"]
+size = Vector3(2.80000, 0.01500, 8.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_forge_4"]
+size = Vector3(2.80000, 0.01500, 11.40034)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_forge_5"]
+size = Vector3(2.80000, 0.01500, 11.26536)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_forge_0"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_forge_1"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_forge_2"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_forge_3"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_forge_4"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_forge_5"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_forge_6"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_school_0"]
+size = Vector3(2.80000, 0.01500, 7.83577)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_school_1"]
+size = Vector3(2.80000, 0.01500, 22.22000)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_school_0"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_school_1"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_school_2"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_0"]
+size = Vector3(3.00000, 0.01500, 7.83577)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_1"]
+size = Vector3(3.00000, 0.01500, 9.43954)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_2"]
+size = Vector3(3.00000, 0.01500, 9.27539)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_3"]
+size = Vector3(3.00000, 0.01500, 6.54456)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_4"]
+size = Vector3(3.00000, 0.01500, 5.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_5"]
+size = Vector3(3.00000, 0.01500, 7.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_6"]
+size = Vector3(3.00000, 0.01500, 5.87685)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_7"]
+size = Vector3(3.00000, 0.01500, 5.31902)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_8"]
+size = Vector3(3.00000, 0.01500, 9.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_9"]
+size = Vector3(3.00000, 0.01500, 8.28226)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_10"]
+size = Vector3(3.00000, 0.01500, 6.62312)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_west_11"]
+size = Vector3(3.00000, 0.01500, 12.38553)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_0"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_1"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_2"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_3"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_4"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_5"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_6"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_7"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_8"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_9"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_10"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_11"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_west_12"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_tea_lane_0"]
+size = Vector3(2.50000, 0.01500, 10.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_tea_lane_1"]
+size = Vector3(2.50000, 0.01500, 11.26536)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_tea_lane_2"]
+size = Vector3(2.50000, 0.01500, 7.29107)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_tea_lane_3"]
+size = Vector3(2.50000, 0.01500, 7.43110)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_tea_lane_0"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_tea_lane_1"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_tea_lane_2"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_tea_lane_3"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_tea_lane_4"]
+top_radius = 1.25
+bottom_radius = 1.25
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_flower_ring_0"]
+size = Vector3(2.60000, 0.01500, 3.38228)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_flower_ring_1"]
+size = Vector3(2.60000, 0.01500, 2.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_flower_ring_2"]
+size = Vector3(2.60000, 0.01500, 4.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_flower_ring_3"]
+size = Vector3(2.60000, 0.01500, 4.46264)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_flower_ring_4"]
+size = Vector3(2.60000, 0.01500, 2.45607)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_flower_ring_5"]
+size = Vector3(2.60000, 0.01500, 5.60516)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_flower_ring_0"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_flower_ring_1"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_flower_ring_2"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_flower_ring_3"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_flower_ring_4"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_flower_ring_5"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_flower_ring_6"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_well_lane_0"]
+size = Vector3(3.00000, 0.01500, 8.28226)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_well_lane_1"]
+size = Vector3(3.00000, 0.01500, 8.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_well_lane_2"]
+size = Vector3(3.00000, 0.01500, 10.41804)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_well_lane_3"]
+size = Vector3(3.00000, 0.01500, 3.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_well_lane_4"]
+size = Vector3(3.00000, 0.01500, 4.69214)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_well_lane_5"]
+size = Vector3(3.00000, 0.01500, 6.54456)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_well_lane_6"]
+size = Vector3(3.00000, 0.01500, 6.05095)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_0"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_1"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_2"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_3"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_4"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_5"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_6"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_well_lane_7"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_backstreet_0"]
+size = Vector3(2.70000, 0.01500, 9.70683)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_backstreet_1"]
+size = Vector3(2.70000, 0.01500, 4.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_backstreet_2"]
+size = Vector3(2.70000, 0.01500, 4.46264)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_backstreet_3"]
+size = Vector3(2.70000, 0.01500, 5.60516)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_backstreet_4"]
+size = Vector3(2.70000, 0.01500, 4.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_backstreet_5"]
+size = Vector3(2.70000, 0.01500, 9.65398)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_backstreet_0"]
+top_radius = 1.35
+bottom_radius = 1.35
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_backstreet_1"]
+top_radius = 1.35
+bottom_radius = 1.35
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_backstreet_2"]
+top_radius = 1.35
+bottom_radius = 1.35
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_backstreet_3"]
+top_radius = 1.35
+bottom_radius = 1.35
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_backstreet_4"]
+top_radius = 1.35
+bottom_radius = 1.35
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_backstreet_5"]
+top_radius = 1.35
+bottom_radius = 1.35
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_backstreet_6"]
+top_radius = 1.35
+bottom_radius = 1.35
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_shi_0"]
+size = Vector3(2.60000, 0.01500, 12.26159)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_shi_1"]
+size = Vector3(2.60000, 0.01500, 6.62312)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_shi_2"]
+size = Vector3(2.60000, 0.01500, 3.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_shi_3"]
+size = Vector3(2.60000, 0.01500, 6.54456)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_shi_0"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_shi_1"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_shi_2"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_shi_3"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_shi_4"]
+top_radius = 1.3
+bottom_radius = 1.3
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_southern_0"]
+size = Vector3(3.20000, 0.01500, 15.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_southern_1"]
+size = Vector3(3.20000, 0.01500, 11.40034)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_southern_2"]
+size = Vector3(3.20000, 0.01500, 11.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_southern_3"]
+size = Vector3(3.20000, 0.01500, 3.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_southern_4"]
+size = Vector3(3.20000, 0.01500, 8.46621)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_southern_5"]
+size = Vector3(3.20000, 0.01500, 10.41804)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_southern_0"]
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_southern_1"]
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_southern_2"]
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_southern_3"]
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_southern_4"]
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_southern_5"]
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_southern_6"]
+top_radius = 1.6
+bottom_radius = 1.6
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_warehouse_0"]
+size = Vector3(2.40000, 0.01500, 5.60516)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_warehouse_1"]
+size = Vector3(2.40000, 0.01500, 6.05095)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_warehouse_2"]
+size = Vector3(2.40000, 0.01500, 4.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_warehouse_3"]
+size = Vector3(2.40000, 0.01500, 6.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_warehouse_4"]
+size = Vector3(2.40000, 0.01500, 2.22000)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_warehouse_5"]
+size = Vector3(2.40000, 0.01500, 5.60516)
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="Road_warehouse_6"]
+size = Vector3(2.40000, 0.01500, 4.46264)
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_0"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_1"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_2"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_3"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_4"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_5"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_6"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="CylinderMesh" id="Joint_warehouse_7"]
+top_radius = 1.2
+bottom_radius = 1.2
+height = 0.02
+material = SubResource("road")
+
+[sub_resource type="BoxMesh" id="SchoolMesh"]
+size = Vector3(15.00000, 3.40000, 7.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="SchoolShape"]
+size = Vector3(15.00000, 3.40000, 7.00000)
+
+[sub_resource type="PrismMesh" id="SchoolRoofMesh"]
+size = Vector3(15.40000, 0.90000, 7.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="TeaMesh"]
+size = Vector3(13.00000, 3.20000, 7.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="TeaShape"]
+size = Vector3(13.00000, 3.20000, 7.00000)
+
+[sub_resource type="PrismMesh" id="TeaRoofMesh"]
+size = Vector3(13.40000, 0.90000, 7.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="SmithMesh"]
+size = Vector3(13.00000, 3.40000, 7.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="SmithShape"]
+size = Vector3(13.00000, 3.40000, 7.00000)
+
+[sub_resource type="PrismMesh" id="SmithRoofMesh"]
+size = Vector3(13.40000, 0.90000, 7.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="ShiMesh"]
+size = Vector3(12.00000, 2.70000, 6.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="ShiShape"]
+size = Vector3(12.00000, 2.70000, 6.00000)
+
+[sub_resource type="PrismMesh" id="ShiRoofMesh"]
+size = Vector3(12.40000, 0.90000, 6.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="ZhengHallMesh"]
+size = Vector3(12.00000, 4.00000, 6.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="ZhengHallShape"]
+size = Vector3(12.00000, 4.00000, 6.00000)
+
+[sub_resource type="PrismMesh" id="ZhengHallRoofMesh"]
+size = Vector3(12.40000, 0.90000, 6.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="WoodshedMesh"]
+size = Vector3(6.00000, 2.40000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="WoodshedShape"]
+size = Vector3(6.00000, 2.40000, 5.00000)
+
+[sub_resource type="PrismMesh" id="WoodshedRoofMesh"]
+size = Vector3(6.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="GranaryMesh"]
+size = Vector3(7.00000, 3.60000, 4.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="GranaryShape"]
+size = Vector3(7.00000, 3.60000, 4.00000)
+
+[sub_resource type="PrismMesh" id="GranaryRoofMesh"]
+size = Vector3(7.40000, 0.90000, 4.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="InnMesh"]
+size = Vector3(6.00000, 3.60000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="InnShape"]
+size = Vector3(6.00000, 3.60000, 5.00000)
+
+[sub_resource type="PrismMesh" id="InnRoofMesh"]
+size = Vector3(6.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="HerbalistMesh"]
+size = Vector3(6.00000, 2.80000, 3.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="HerbalistShape"]
+size = Vector3(6.00000, 2.80000, 3.00000)
+
+[sub_resource type="PrismMesh" id="HerbalistRoofMesh"]
+size = Vector3(6.40000, 0.90000, 3.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="SchoolWingMesh"]
+size = Vector3(4.00000, 2.40000, 6.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="SchoolWingShape"]
+size = Vector3(4.00000, 2.40000, 6.00000)
+
+[sub_resource type="PrismMesh" id="SchoolWingRoofMesh"]
+size = Vector3(4.40000, 0.90000, 6.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="WestHome1Mesh"]
+size = Vector3(7.00000, 2.90000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="WestHome1Shape"]
+size = Vector3(7.00000, 2.90000, 5.00000)
+
+[sub_resource type="PrismMesh" id="WestHome1RoofMesh"]
+size = Vector3(7.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="WestHome3Mesh"]
+size = Vector3(9.00000, 3.00000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="WestHome3Shape"]
+size = Vector3(9.00000, 3.00000, 5.00000)
+
+[sub_resource type="PrismMesh" id="WestHome3RoofMesh"]
+size = Vector3(9.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="WestHome4Mesh"]
+size = Vector3(6.00000, 2.70000, 4.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="WestHome4Shape"]
+size = Vector3(6.00000, 2.70000, 4.00000)
+
+[sub_resource type="PrismMesh" id="WestHome4RoofMesh"]
+size = Vector3(6.40000, 0.90000, 4.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="WestHome5Mesh"]
+size = Vector3(7.00000, 3.00000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="WestHome5Shape"]
+size = Vector3(7.00000, 3.00000, 5.00000)
+
+[sub_resource type="PrismMesh" id="WestHome5RoofMesh"]
+size = Vector3(7.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="WestHome6Mesh"]
+size = Vector3(7.00000, 2.50000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="WestHome6Shape"]
+size = Vector3(7.00000, 2.50000, 5.00000)
+
+[sub_resource type="PrismMesh" id="WestHome6RoofMesh"]
+size = Vector3(7.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="EastHome2Mesh"]
+size = Vector3(5.00000, 2.60000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="EastHome2Shape"]
+size = Vector3(5.00000, 2.60000, 5.00000)
+
+[sub_resource type="PrismMesh" id="EastHome2RoofMesh"]
+size = Vector3(5.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="EastHome3Mesh"]
+size = Vector3(8.00000, 3.00000, 6.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="EastHome3Shape"]
+size = Vector3(8.00000, 3.00000, 6.00000)
+
+[sub_resource type="PrismMesh" id="EastHome3RoofMesh"]
+size = Vector3(8.40000, 0.90000, 6.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="EastHome4Mesh"]
+size = Vector3(7.00000, 2.70000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="EastHome4Shape"]
+size = Vector3(7.00000, 2.70000, 5.00000)
+
+[sub_resource type="PrismMesh" id="EastHome4RoofMesh"]
+size = Vector3(7.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="EastHome5Mesh"]
+size = Vector3(6.00000, 3.00000, 6.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="EastHome5Shape"]
+size = Vector3(6.00000, 3.00000, 6.00000)
+
+[sub_resource type="PrismMesh" id="EastHome5RoofMesh"]
+size = Vector3(6.40000, 0.90000, 6.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="EastHome6Mesh"]
+size = Vector3(7.00000, 2.80000, 5.00000)
+material = SubResource("house")
+
+[sub_resource type="BoxShape3D" id="EastHome6Shape"]
+size = Vector3(7.00000, 2.80000, 5.00000)
+
+[sub_resource type="PrismMesh" id="EastHome6RoofMesh"]
+size = Vector3(7.40000, 0.90000, 5.40000)
+material = SubResource("roof")
+
+[sub_resource type="BoxMesh" id="VegetablesMesh"]
+size = Vector3(7.00000, 0.55000, 3.00000)
+material = SubResource("garden")
+
+[sub_resource type="BoxShape3D" id="VegetablesShape"]
+size = Vector3(7.00000, 0.55000, 3.00000)
+
+[sub_resource type="ConvexPolygonShape3D" id="FlowerStoneShape"]
+points = PackedVector3Array(2.45, 0, 0.0, 2.3665, 0, 0.3856, 2.1218, 0, 0.745, 1.7324, 0, 1.0536, 1.225, 0, 1.2904, 0.6341, 0, 1.4392, 0.0, 0, 1.49, -0.6341, 0, 1.4392, -1.225, 0, 1.2904, -1.7324, 0, 1.0536, -2.1218, 0, 0.745, -2.3665, 0, 0.3856, -2.45, 0, 0.0, -2.3665, 0, -0.3856, -2.1218, 0, -0.745, -1.7324, 0, -1.0536, -1.225, 0, -1.2904, -0.6341, 0, -1.4392, -0.0, 0, -1.49, 0.6341, 0, -1.4392, 1.225, 0, -1.2904, 1.7324, 0, -1.0536, 2.1218, 0, -0.745, 2.3665, 0, -0.3856, 2.45, 0.7, 0.0, 2.3665, 0.7, 0.3856, 2.1218, 0.7, 0.745, 1.7324, 0.7, 1.0536, 1.225, 0.7, 1.2904, 0.6341, 0.7, 1.4392, 0.0, 0.7, 1.49, -0.6341, 0.7, 1.4392, -1.225, 0.7, 1.2904, -1.7324, 0.7, 1.0536, -2.1218, 0.7, 0.745, -2.3665, 0.7, 0.3856, -2.45, 0.7, 0.0, -2.3665, 0.7, -0.3856, -2.1218, 0.7, -0.745, -1.7324, 0.7, -1.0536, -1.225, 0.7, -1.2904, -0.6341, 0.7, -1.4392, -0.0, 0.7, -1.49, 0.6341, 0.7, -1.4392, 1.225, 0.7, -1.2904, 1.7324, 0.7, -1.0536, 2.1218, 0.7, -0.745, 2.3665, 0.7, -0.3856)
+
+[sub_resource type="BoxMesh" id="WellMesh"]
+size = Vector3(1.90000, 1.20000, 1.90000)
+material = SubResource("well")
+
+[sub_resource type="BoxShape3D" id="WellShape"]
+size = Vector3(1.90000, 1.20000, 1.90000)
+
+[sub_resource type="BoxShape3D" id="StallNorthShape"]
+size = Vector3(2.82, 2.45, 1.476)
+
+[sub_resource type="BoxShape3D" id="ProduceCratesShape"]
+size = Vector3(2.616, 0.54, 0.69)
+
+[sub_resource type="BoxMesh" id="ShiWallMesh"]
+size = Vector3(20.00000, 1.00000, 0.60000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="ShiWallShape"]
+size = Vector3(20.00000, 1.00000, 0.60000)
+
+[sub_resource type="BoxMesh" id="ShiSideMesh"]
+size = Vector3(0.60000, 1.00000, 12.00000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="ShiSideShape"]
+size = Vector3(0.60000, 1.00000, 12.00000)
+
+[sub_resource type="BoxMesh" id="CourtWestMesh"]
+size = Vector3(0.70000, 1.40000, 16.00000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="CourtWestShape"]
+size = Vector3(0.70000, 1.40000, 16.00000)
+
+[sub_resource type="BoxMesh" id="CourtEastMesh"]
+size = Vector3(0.70000, 1.40000, 17.00000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="CourtEastShape"]
+size = Vector3(0.70000, 1.40000, 17.00000)
+
+[sub_resource type="BoxMesh" id="CourtGateLMesh"]
+size = Vector3(5.00000, 1.40000, 0.70000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="CourtGateLShape"]
+size = Vector3(5.00000, 1.40000, 0.70000)
+
+[sub_resource type="BoxMesh" id="CourtGateRMesh"]
+size = Vector3(14.00000, 1.40000, 0.70000)
+material = SubResource("wall")
+
+[sub_resource type="BoxShape3D" id="CourtGateRShape"]
+size = Vector3(14.00000, 1.40000, 0.70000)
+
+[sub_resource type="BoxShape3D" id="TreeTrunkShape"]
+size = Vector3(1.60000, 3.00000, 1.60000)
+
+[sub_resource type="BoxShape3D" id="ShrineShape"]
+size = Vector3(2.60000, 2.00000, 2.00000)
+
+[sub_resource type="CylinderMesh" id="Stop_entry"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_fork"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_tree"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_shrine"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_north"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_east"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_school"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_smith"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_tea"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_well"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_flower"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_market"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_shi"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_zheng"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_practice"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_shed"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_inn"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_herb"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_grain"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CylinderMesh" id="Stop_south"]
+top_radius = 0.45
+bottom_radius = 0.45
+height = 0.04
+material = SubResource("marker")
+
+[sub_resource type="CapsuleShape3D" id="ActorShape"]
+radius = 0.4
+height = 1.4
+
+[sub_resource type="CapsuleMesh" id="ActorMesh"]
+radius = 0.4
+height = 1.4
+material = SubResource("player")
+
+[sub_resource type="Environment" id="Day"]
+background_mode = 1
+background_color = Color(0.77,0.82,0.79,1)
+ambient_light_source = 2
+ambient_light_color = Color(0.91,0.91,0.88,1)
+ambient_light_energy = 0.53
+
+[node name="HuailiTown" type="Node3D"]
+script = ExtResource("control")
+
+[node name="Ground" type="StaticBody3D" parent="."]
+position = Vector3(50.00000, -0.16000, 32.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Ground"]
+mesh = SubResource("GroundMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Ground"]
+shape = SubResource("GroundShape")
+
+[node name="TownLimits" type="Node3D" parent="."]
+
+
+[node name="North" type="StaticBody3D" parent="TownLimits"]
+position = Vector3(50.00000, 0.35000, -0.50000)
+
+[node name="Volume" type="MeshInstance3D" parent="TownLimits/North"]
+mesh = SubResource("NorthMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="TownLimits/North"]
+shape = SubResource("NorthShape")
+
+[node name="South" type="StaticBody3D" parent="TownLimits"]
+position = Vector3(50.00000, 0.35000, 64.50000)
+
+[node name="Volume" type="MeshInstance3D" parent="TownLimits/South"]
+mesh = SubResource("SouthMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="TownLimits/South"]
+shape = SubResource("SouthShape")
+
+[node name="West" type="StaticBody3D" parent="TownLimits"]
+position = Vector3(-0.50000, 0.35000, 32.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="TownLimits/West"]
+mesh = SubResource("WestMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="TownLimits/West"]
+shape = SubResource("WestShape")
+
+[node name="East" type="StaticBody3D" parent="TownLimits"]
+position = Vector3(100.50000, 0.35000, 32.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="TownLimits/East"]
+mesh = SubResource("EastMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="TownLimits/East"]
+shape = SubResource("EastShape")
+
+[node name="Roads" type="Node3D" parent="."]
+
+
+[node name="main" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(43.00000, 0.01200, 58.00000)
+rotation = Vector3(0.00000, 3.14159, 0.00000)
+mesh = SubResource("Road_main_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(43.00000, 0.01200, 50.00000)
+rotation = Vector3(0.00000, 3.14159, 0.00000)
+mesh = SubResource("Road_main_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(42.50000, 0.01200, 41.50000)
+rotation = Vector3(0.00000, -3.03094, 0.00000)
+mesh = SubResource("Road_main_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(45.00000, 0.01200, 32.50000)
+rotation = Vector3(0.00000, 2.55359, 0.00000)
+mesh = SubResource("Road_main_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(46.00000, 0.01200, 27.50000)
+rotation = Vector3(0.00000, -1.81577, 0.00000)
+mesh = SubResource("Road_main_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(44.00000, 0.01200, 25.50000)
+rotation = Vector3(0.00000, 3.14159, 0.00000)
+mesh = SubResource("Road_main_5")
+
+[node name="6" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(44.50000, 0.01200, 21.00000)
+rotation = Vector3(0.00000, 2.97644, 0.00000)
+mesh = SubResource("Road_main_6")
+
+[node name="7" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(49.70000, 0.01200, 15.75000)
+rotation = Vector3(0.00000, 2.01728, 0.00000)
+mesh = SubResource("Road_main_7")
+
+[node name="8" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(53.75000, 0.01200, 10.50000)
+rotation = Vector3(0.00000, -2.92822, 0.00000)
+mesh = SubResource("Road_main_8")
+
+[node name="9" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(53.55000, 0.01200, 4.50000)
+rotation = Vector3(0.00000, 2.99270, 0.00000)
+mesh = SubResource("Road_main_9")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(43.00000, 0.01300, 62.00000)
+mesh = SubResource("Joint_main_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(43.00000, 0.01300, 54.00000)
+mesh = SubResource("Joint_main_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(43.00000, 0.01300, 46.00000)
+mesh = SubResource("Joint_main_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(42.00000, 0.01300, 37.00000)
+mesh = SubResource("Joint_main_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(48.00000, 0.01300, 28.00000)
+mesh = SubResource("Joint_main_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(44.00000, 0.01300, 27.00000)
+mesh = SubResource("Joint_main_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(44.00000, 0.01300, 24.00000)
+mesh = SubResource("Joint_main_6")
+
+[node name="Joint7" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(45.00000, 0.01300, 18.00000)
+mesh = SubResource("Joint_main_7")
+
+[node name="Joint8" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(54.40000, 0.01300, 13.50000)
+mesh = SubResource("Joint_main_8")
+
+[node name="Joint9" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(53.10000, 0.01300, 7.50000)
+mesh = SubResource("Joint_main_9")
+
+[node name="Joint10" type="MeshInstance3D" parent="Roads/main"]
+position = Vector3(54.00000, 0.01300, 1.50000)
+mesh = SubResource("Joint_main_10")
+
+[node name="court" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/court"]
+position = Vector3(51.20000, 0.01200, 8.82500)
+rotation = Vector3(0.00000, -0.96184, 0.00000)
+mesh = SubResource("Road_court_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/court"]
+position = Vector3(49.17500, 0.01200, 7.12500)
+rotation = Vector3(0.00000, -3.10029, 0.00000)
+mesh = SubResource("Road_court_1")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/court"]
+position = Vector3(53.10000, 0.01300, 7.50000)
+mesh = SubResource("Joint_court_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/court"]
+position = Vector3(49.30000, 0.01300, 10.15000)
+mesh = SubResource("Joint_court_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/court"]
+position = Vector3(49.05000, 0.01300, 4.10000)
+mesh = SubResource("Joint_court_2")
+
+[node name="field" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/field"]
+position = Vector3(56.55000, 0.01200, 7.75000)
+rotation = Vector3(0.00000, 1.49846, 0.00000)
+mesh = SubResource("Road_field_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/field"]
+position = Vector3(65.50000, 0.01200, 7.00000)
+rotation = Vector3(0.00000, 1.75065, 0.00000)
+mesh = SubResource("Road_field_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/field"]
+position = Vector3(84.50000, 0.01200, 6.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_field_2")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/field"]
+position = Vector3(53.10000, 0.01300, 7.50000)
+mesh = SubResource("Joint_field_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/field"]
+position = Vector3(60.00000, 0.01300, 8.00000)
+mesh = SubResource("Joint_field_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/field"]
+position = Vector3(71.00000, 0.01300, 6.00000)
+mesh = SubResource("Joint_field_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/field"]
+position = Vector3(98.00000, 0.01300, 6.00000)
+mesh = SubResource("Joint_field_3")
+
+[node name="forge" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(74.00000, 0.01200, 10.50000)
+rotation = Vector3(0.00000, 0.58800, 0.00000)
+mesh = SubResource("Road_forge_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(81.50000, 0.01200, 15.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_forge_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(90.00000, 0.01200, 15.50000)
+rotation = Vector3(0.00000, 1.44644, 0.00000)
+mesh = SubResource("Road_forge_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(94.00000, 0.01200, 20.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+mesh = SubResource("Road_forge_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(89.00000, 0.01200, 26.50000)
+rotation = Vector3(0.00000, -1.10715, 0.00000)
+mesh = SubResource("Road_forge_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(78.50000, 0.01200, 29.50000)
+rotation = Vector3(0.00000, -1.48014, 0.00000)
+mesh = SubResource("Road_forge_5")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(71.00000, 0.01300, 6.00000)
+mesh = SubResource("Joint_forge_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(77.00000, 0.01300, 15.00000)
+mesh = SubResource("Joint_forge_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(86.00000, 0.01300, 15.00000)
+mesh = SubResource("Joint_forge_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(94.00000, 0.01300, 16.00000)
+mesh = SubResource("Joint_forge_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(94.00000, 0.01300, 24.00000)
+mesh = SubResource("Joint_forge_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(84.00000, 0.01300, 29.00000)
+mesh = SubResource("Joint_forge_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/forge"]
+position = Vector3(73.00000, 0.01300, 30.00000)
+mesh = SubResource("Joint_forge_6")
+
+[node name="school" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/school"]
+position = Vector3(41.50000, 0.01200, 16.50000)
+rotation = Vector3(0.00000, -1.97569, 0.00000)
+mesh = SubResource("Road_school_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/school"]
+position = Vector3(27.00000, 0.01200, 15.00000)
+rotation = Vector3(0.00000, -1.57080, 0.00000)
+mesh = SubResource("Road_school_1")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/school"]
+position = Vector3(45.00000, 0.01300, 18.00000)
+mesh = SubResource("Joint_school_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/school"]
+position = Vector3(38.00000, 0.01300, 15.00000)
+mesh = SubResource("Joint_school_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/school"]
+position = Vector3(16.00000, 0.01300, 15.00000)
+mesh = SubResource("Joint_school_2")
+
+[node name="west" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(39.50000, 0.01200, 18.50000)
+rotation = Vector3(0.00000, 0.40489, 0.00000)
+mesh = SubResource("Road_west_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(36.50000, 0.01200, 23.00000)
+rotation = Vector3(0.00000, -1.35213, 0.00000)
+mesh = SubResource("Road_west_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(27.50000, 0.01200, 23.50000)
+rotation = Vector3(0.00000, -1.68145, 0.00000)
+mesh = SubResource("Road_west_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(22.00000, 0.01200, 26.00000)
+rotation = Vector3(0.00000, -0.32175, 0.00000)
+mesh = SubResource("Road_west_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(21.00000, 0.01200, 31.50000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+mesh = SubResource("Road_west_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(17.50000, 0.01200, 34.00000)
+rotation = Vector3(0.00000, -1.57080, 0.00000)
+mesh = SubResource("Road_west_5")
+
+[node name="6" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(12.00000, 0.01200, 36.00000)
+rotation = Vector3(0.00000, -0.78540, 0.00000)
+mesh = SubResource("Road_west_6")
+
+[node name="7" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(9.50000, 0.01200, 40.50000)
+rotation = Vector3(0.00000, -0.19740, 0.00000)
+mesh = SubResource("Road_west_7")
+
+[node name="8" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(13.50000, 0.01200, 43.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_west_8")
+
+[node name="9" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(22.00000, 0.01200, 43.50000)
+rotation = Vector3(0.00000, 1.44644, 0.00000)
+mesh = SubResource("Road_west_9")
+
+[node name="10" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(28.50000, 0.01200, 46.00000)
+rotation = Vector3(0.00000, 0.89606, 0.00000)
+mesh = SubResource("Road_west_10")
+
+[node name="11" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(37.00000, 0.01200, 47.00000)
+rotation = Vector3(0.00000, 1.73595, 0.00000)
+mesh = SubResource("Road_west_11")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(38.00000, 0.01300, 15.00000)
+mesh = SubResource("Joint_west_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(41.00000, 0.01300, 22.00000)
+mesh = SubResource("Joint_west_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(32.00000, 0.01300, 24.00000)
+mesh = SubResource("Joint_west_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(23.00000, 0.01300, 23.00000)
+mesh = SubResource("Joint_west_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(21.00000, 0.01300, 29.00000)
+mesh = SubResource("Joint_west_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(21.00000, 0.01300, 34.00000)
+mesh = SubResource("Joint_west_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(14.00000, 0.01300, 34.00000)
+mesh = SubResource("Joint_west_6")
+
+[node name="Joint7" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(10.00000, 0.01300, 38.00000)
+mesh = SubResource("Joint_west_7")
+
+[node name="Joint8" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(9.00000, 0.01300, 43.00000)
+mesh = SubResource("Joint_west_8")
+
+[node name="Joint9" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(18.00000, 0.01300, 43.00000)
+mesh = SubResource("Joint_west_9")
+
+[node name="Joint10" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(26.00000, 0.01300, 44.00000)
+mesh = SubResource("Joint_west_10")
+
+[node name="Joint11" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(31.00000, 0.01300, 48.00000)
+mesh = SubResource("Joint_west_11")
+
+[node name="Joint12" type="MeshInstance3D" parent="Roads/west"]
+position = Vector3(43.00000, 0.01300, 46.00000)
+mesh = SubResource("Joint_west_12")
+
+[node name="tea-lane" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(19.00000, 0.01200, 34.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_tea_lane_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(29.50000, 0.01200, 33.50000)
+rotation = Vector3(0.00000, 1.66146, 0.00000)
+mesh = SubResource("Road_tea_lane_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(38.50000, 0.01200, 32.50000)
+rotation = Vector3(0.00000, 1.71269, 0.00000)
+mesh = SubResource("Road_tea_lane_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(45.00000, 0.01200, 30.00000)
+rotation = Vector3(0.00000, 2.15880, 0.00000)
+mesh = SubResource("Road_tea_lane_3")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(14.00000, 0.01300, 34.00000)
+mesh = SubResource("Joint_tea_lane_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(24.00000, 0.01300, 34.00000)
+mesh = SubResource("Joint_tea_lane_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(35.00000, 0.01300, 33.00000)
+mesh = SubResource("Joint_tea_lane_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(42.00000, 0.01300, 32.00000)
+mesh = SubResource("Joint_tea_lane_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/tea-lane"]
+position = Vector3(48.00000, 0.01300, 28.00000)
+mesh = SubResource("Joint_tea_lane_4")
+
+[node name="flower-ring" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(44.50000, 0.01200, 22.50000)
+rotation = Vector3(0.00000, 2.81984, 0.00000)
+mesh = SubResource("Road_flower_ring_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(46.00000, 0.01200, 21.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_flower_ring_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(49.00000, 0.01200, 21.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_flower_ring_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(52.50000, 0.01200, 22.50000)
+rotation = Vector3(0.00000, 0.78540, 0.00000)
+mesh = SubResource("Road_flower_ring_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(53.50000, 0.01200, 25.00000)
+rotation = Vector3(0.00000, -0.46365, 0.00000)
+mesh = SubResource("Road_flower_ring_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(50.50000, 0.01200, 27.00000)
+rotation = Vector3(0.00000, -1.19029, 0.00000)
+mesh = SubResource("Road_flower_ring_5")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(44.00000, 0.01300, 24.00000)
+mesh = SubResource("Joint_flower_ring_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(45.00000, 0.01300, 21.00000)
+mesh = SubResource("Joint_flower_ring_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(47.00000, 0.01300, 21.00000)
+mesh = SubResource("Joint_flower_ring_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(51.00000, 0.01300, 21.00000)
+mesh = SubResource("Joint_flower_ring_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(54.00000, 0.01300, 24.00000)
+mesh = SubResource("Joint_flower_ring_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(53.00000, 0.01300, 26.00000)
+mesh = SubResource("Joint_flower_ring_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/flower-ring"]
+position = Vector3(48.00000, 0.01300, 28.00000)
+mesh = SubResource("Joint_flower_ring_6")
+
+[node name="well-lane" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(51.50000, 0.01200, 30.00000)
+rotation = Vector3(0.00000, 1.05165, 0.00000)
+mesh = SubResource("Road_well_lane_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(59.00000, 0.01200, 32.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_well_lane_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(68.00000, 0.01200, 31.00000)
+rotation = Vector3(0.00000, 1.76819, 0.00000)
+mesh = SubResource("Road_well_lane_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(74.50000, 0.01200, 30.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_well_lane_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(77.00000, 0.01200, 28.00000)
+rotation = Vector3(0.00000, 2.67795, 0.00000)
+mesh = SubResource("Road_well_lane_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(79.00000, 0.01200, 23.00000)
+rotation = Vector3(0.00000, 2.81984, 0.00000)
+mesh = SubResource("Road_well_lane_5")
+
+[node name="6" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(78.50000, 0.01200, 17.50000)
+rotation = Vector3(0.00000, -2.60117, 0.00000)
+mesh = SubResource("Road_well_lane_6")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(48.00000, 0.01300, 28.00000)
+mesh = SubResource("Joint_well_lane_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(55.00000, 0.01300, 32.00000)
+mesh = SubResource("Joint_well_lane_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(63.00000, 0.01300, 32.00000)
+mesh = SubResource("Joint_well_lane_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(73.00000, 0.01300, 30.00000)
+mesh = SubResource("Joint_well_lane_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(76.00000, 0.01300, 30.00000)
+mesh = SubResource("Joint_well_lane_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(78.00000, 0.01300, 26.00000)
+mesh = SubResource("Joint_well_lane_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(80.00000, 0.01300, 20.00000)
+mesh = SubResource("Joint_well_lane_6")
+
+[node name="Joint7" type="MeshInstance3D" parent="Roads/well-lane"]
+position = Vector3(77.00000, 0.01300, 15.00000)
+mesh = SubResource("Joint_well_lane_7")
+
+[node name="backstreet" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(47.50000, 0.01200, 44.50000)
+rotation = Vector3(0.00000, 1.89255, 0.00000)
+mesh = SubResource("Road_backstreet_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(54.00000, 0.01200, 43.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_backstreet_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(57.50000, 0.01200, 41.50000)
+rotation = Vector3(0.00000, 2.35619, 0.00000)
+mesh = SubResource("Road_backstreet_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(60.00000, 0.01200, 37.50000)
+rotation = Vector3(0.00000, 2.76109, 0.00000)
+mesh = SubResource("Road_backstreet_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(63.00000, 0.01200, 35.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_backstreet_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(69.00000, 0.01200, 32.50000)
+rotation = Vector3(0.00000, 2.12940, 0.00000)
+mesh = SubResource("Road_backstreet_5")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(43.00000, 0.01300, 46.00000)
+mesh = SubResource("Joint_backstreet_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(52.00000, 0.01300, 43.00000)
+mesh = SubResource("Joint_backstreet_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(56.00000, 0.01300, 43.00000)
+mesh = SubResource("Joint_backstreet_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(59.00000, 0.01300, 40.00000)
+mesh = SubResource("Joint_backstreet_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(61.00000, 0.01300, 35.00000)
+mesh = SubResource("Joint_backstreet_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(65.00000, 0.01300, 35.00000)
+mesh = SubResource("Joint_backstreet_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/backstreet"]
+position = Vector3(73.00000, 0.01300, 30.00000)
+mesh = SubResource("Joint_backstreet_6")
+
+[node name="shi" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(37.00000, 0.01200, 54.50000)
+rotation = Vector3(0.00000, -1.48766, 0.00000)
+mesh = SubResource("Road_shi_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(28.50000, 0.01200, 53.00000)
+rotation = Vector3(0.00000, -2.24554, 0.00000)
+mesh = SubResource("Road_shi_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(24.50000, 0.01200, 51.00000)
+rotation = Vector3(0.00000, -1.57080, 0.00000)
+mesh = SubResource("Road_shi_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(20.00000, 0.01200, 52.00000)
+rotation = Vector3(0.00000, -1.24905, 0.00000)
+mesh = SubResource("Road_shi_3")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(43.00000, 0.01300, 54.00000)
+mesh = SubResource("Joint_shi_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(31.00000, 0.01300, 55.00000)
+mesh = SubResource("Joint_shi_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(26.00000, 0.01300, 51.00000)
+mesh = SubResource("Joint_shi_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(23.00000, 0.01300, 51.00000)
+mesh = SubResource("Joint_shi_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/shi"]
+position = Vector3(17.00000, 0.01300, 53.00000)
+mesh = SubResource("Joint_shi_4")
+
+[node name="southern" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(50.50000, 0.01200, 59.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_southern_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(63.50000, 0.01200, 60.00000)
+rotation = Vector3(0.00000, 1.39094, 0.00000)
+mesh = SubResource("Road_southern_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(74.50000, 0.01200, 61.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_southern_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(80.00000, 0.01200, 59.50000)
+rotation = Vector3(0.00000, 3.14159, 0.00000)
+mesh = SubResource("Road_southern_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(81.00000, 0.01200, 54.00000)
+rotation = Vector3(0.00000, 2.89661, 0.00000)
+mesh = SubResource("Road_southern_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(87.00000, 0.01200, 49.00000)
+rotation = Vector3(0.00000, 1.76819, 0.00000)
+mesh = SubResource("Road_southern_5")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(43.00000, 0.01300, 59.00000)
+mesh = SubResource("Joint_southern_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(58.00000, 0.01300, 59.00000)
+mesh = SubResource("Joint_southern_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(69.00000, 0.01300, 61.00000)
+mesh = SubResource("Joint_southern_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(80.00000, 0.01300, 61.00000)
+mesh = SubResource("Joint_southern_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(80.00000, 0.01300, 58.00000)
+mesh = SubResource("Joint_southern_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(82.00000, 0.01300, 50.00000)
+mesh = SubResource("Joint_southern_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/southern"]
+position = Vector3(92.00000, 0.01300, 48.00000)
+mesh = SubResource("Joint_southern_6")
+
+[node name="warehouse" type="Node3D" parent="Roads"]
+
+
+[node name="0" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(59.00000, 0.01200, 56.50000)
+rotation = Vector3(0.00000, 2.76109, 0.00000)
+mesh = SubResource("Road_warehouse_0")
+
+[node name="1" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(62.50000, 0.01200, 52.50000)
+rotation = Vector3(0.00000, 2.11122, 0.00000)
+mesh = SubResource("Road_warehouse_1")
+
+[node name="2" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(67.00000, 0.01200, 51.00000)
+rotation = Vector3(0.00000, 1.57080, 0.00000)
+mesh = SubResource("Road_warehouse_2")
+
+[node name="3" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(69.00000, 0.01200, 48.00000)
+rotation = Vector3(0.00000, 3.14159, 0.00000)
+mesh = SubResource("Road_warehouse_3")
+
+[node name="4" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(68.00000, 0.01200, 45.00000)
+rotation = Vector3(0.00000, -1.57080, 0.00000)
+mesh = SubResource("Road_warehouse_4")
+
+[node name="5" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(64.50000, 0.01200, 44.00000)
+rotation = Vector3(0.00000, -1.95130, 0.00000)
+mesh = SubResource("Road_warehouse_5")
+
+[node name="6" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(60.50000, 0.01200, 41.50000)
+rotation = Vector3(0.00000, -2.35619, 0.00000)
+mesh = SubResource("Road_warehouse_6")
+
+[node name="Joint0" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(58.00000, 0.01300, 59.00000)
+mesh = SubResource("Joint_warehouse_0")
+
+[node name="Joint1" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(60.00000, 0.01300, 54.00000)
+mesh = SubResource("Joint_warehouse_1")
+
+[node name="Joint2" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(65.00000, 0.01300, 51.00000)
+mesh = SubResource("Joint_warehouse_2")
+
+[node name="Joint3" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(69.00000, 0.01300, 51.00000)
+mesh = SubResource("Joint_warehouse_3")
+
+[node name="Joint4" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(69.00000, 0.01300, 45.00000)
+mesh = SubResource("Joint_warehouse_4")
+
+[node name="Joint5" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(67.00000, 0.01300, 45.00000)
+mesh = SubResource("Joint_warehouse_5")
+
+[node name="Joint6" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(62.00000, 0.01300, 43.00000)
+mesh = SubResource("Joint_warehouse_6")
+
+[node name="Joint7" type="MeshInstance3D" parent="Roads/warehouse"]
+position = Vector3(59.00000, 0.01300, 40.00000)
+mesh = SubResource("Joint_warehouse_7")
+
+[node name="Buildings" type="Node3D" parent="."]
+
+
+[node name="School" type="StaticBody3D" parent="Buildings"]
+position = Vector3(15.00000, 1.70000, 10.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/School"]
+mesh = SubResource("SchoolMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/School"]
+shape = SubResource("SchoolShape")
+
+[node name="SchoolRoof" type="Node3D" parent="Buildings"]
+position = Vector3(15.00000, 3.83000, 10.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/SchoolRoof"]
+mesh = SubResource("SchoolRoofMesh")
+
+[node name="Tea" type="StaticBody3D" parent="Buildings"]
+position = Vector3(13.00000, 1.60000, 29.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Tea"]
+mesh = SubResource("TeaMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Tea"]
+shape = SubResource("TeaShape")
+
+[node name="TeaRoof" type="Node3D" parent="Buildings"]
+position = Vector3(13.00000, 3.63000, 29.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/TeaRoof"]
+mesh = SubResource("TeaRoofMesh")
+
+[node name="Smith" type="StaticBody3D" parent="Buildings"]
+position = Vector3(86.00000, 1.70000, 10.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Smith"]
+mesh = SubResource("SmithMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Smith"]
+shape = SubResource("SmithShape")
+
+[node name="SmithRoof" type="Node3D" parent="Buildings"]
+position = Vector3(86.00000, 3.83000, 10.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/SmithRoof"]
+mesh = SubResource("SmithRoofMesh")
+
+[node name="Shi" type="StaticBody3D" parent="Buildings"]
+position = Vector3(15.00000, 1.35000, 48.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Shi"]
+mesh = SubResource("ShiMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Shi"]
+shape = SubResource("ShiShape")
+
+[node name="ShiRoof" type="Node3D" parent="Buildings"]
+position = Vector3(15.00000, 3.13000, 48.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/ShiRoof"]
+mesh = SubResource("ShiRoofMesh")
+
+[node name="ZhengHall" type="StaticBody3D" parent="Buildings"]
+position = Vector3(82.00000, 2.00000, 44.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/ZhengHall"]
+mesh = SubResource("ZhengHallMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/ZhengHall"]
+shape = SubResource("ZhengHallShape")
+
+[node name="ZhengHallRoof" type="Node3D" parent="Buildings"]
+position = Vector3(82.00000, 4.43000, 44.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/ZhengHallRoof"]
+mesh = SubResource("ZhengHallRoofMesh")
+
+[node name="Woodshed" type="StaticBody3D" parent="Buildings"]
+position = Vector3(93.00000, 1.20000, 44.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Woodshed"]
+mesh = SubResource("WoodshedMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Woodshed"]
+shape = SubResource("WoodshedShape")
+
+[node name="WoodshedRoof" type="Node3D" parent="Buildings"]
+position = Vector3(93.00000, 2.83000, 44.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WoodshedRoof"]
+mesh = SubResource("WoodshedRoofMesh")
+
+[node name="Granary" type="StaticBody3D" parent="Buildings"]
+position = Vector3(64.00000, 1.80000, 48.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Granary"]
+mesh = SubResource("GranaryMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Granary"]
+shape = SubResource("GranaryShape")
+
+[node name="GranaryRoof" type="Node3D" parent="Buildings"]
+position = Vector3(64.00000, 4.03000, 48.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/GranaryRoof"]
+mesh = SubResource("GranaryRoofMesh")
+
+[node name="Inn" type="StaticBody3D" parent="Buildings"]
+position = Vector3(52.00000, 1.80000, 39.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Inn"]
+mesh = SubResource("InnMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Inn"]
+shape = SubResource("InnShape")
+
+[node name="InnRoof" type="Node3D" parent="Buildings"]
+position = Vector3(52.00000, 4.03000, 39.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/InnRoof"]
+mesh = SubResource("InnRoofMesh")
+
+[node name="Herbalist" type="StaticBody3D" parent="Buildings"]
+position = Vector3(66.00000, 1.40000, 37.50000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Herbalist"]
+mesh = SubResource("HerbalistMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Herbalist"]
+shape = SubResource("HerbalistShape")
+
+[node name="HerbalistRoof" type="Node3D" parent="Buildings"]
+position = Vector3(66.00000, 3.23000, 37.50000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/HerbalistRoof"]
+mesh = SubResource("HerbalistRoofMesh")
+
+[node name="SchoolWing" type="StaticBody3D" parent="Buildings"]
+position = Vector3(6.00000, 1.20000, 11.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/SchoolWing"]
+mesh = SubResource("SchoolWingMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/SchoolWing"]
+shape = SubResource("SchoolWingShape")
+
+[node name="SchoolWingRoof" type="Node3D" parent="Buildings"]
+position = Vector3(6.00000, 2.83000, 11.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/SchoolWingRoof"]
+mesh = SubResource("SchoolWingRoofMesh")
+
+[node name="WestHome1" type="StaticBody3D" parent="Buildings"]
+position = Vector3(29.00000, 1.45000, 10.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome1"]
+mesh = SubResource("WestHome1Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/WestHome1"]
+shape = SubResource("WestHome1Shape")
+
+[node name="WestHome1Roof" type="Node3D" parent="Buildings"]
+position = Vector3(29.00000, 3.33000, 10.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome1Roof"]
+mesh = SubResource("WestHome1RoofMesh")
+
+[node name="WestHome2" type="StaticBody3D" parent="Buildings"]
+position = Vector3(34.00000, 1.40000, 18.00000)
+
+[node name="WestHome2Roof" type="Node3D" parent="Buildings"]
+position = Vector3(34.00000, 3.23000, 18.00000)
+
+[node name="WestHome3" type="StaticBody3D" parent="Buildings"]
+position = Vector3(12.00000, 1.50000, 20.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome3"]
+mesh = SubResource("WestHome3Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/WestHome3"]
+shape = SubResource("WestHome3Shape")
+
+[node name="WestHome3Roof" type="Node3D" parent="Buildings"]
+position = Vector3(12.00000, 3.43000, 20.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome3Roof"]
+mesh = SubResource("WestHome3RoofMesh")
+
+[node name="WestHome4" type="StaticBody3D" parent="Buildings"]
+position = Vector3(24.00000, 1.35000, 19.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome4"]
+mesh = SubResource("WestHome4Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/WestHome4"]
+shape = SubResource("WestHome4Shape")
+
+[node name="WestHome4Roof" type="Node3D" parent="Buildings"]
+position = Vector3(24.00000, 3.13000, 19.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome4Roof"]
+mesh = SubResource("WestHome4RoofMesh")
+
+[node name="WestHome5" type="StaticBody3D" parent="Buildings"]
+position = Vector3(30.00000, 1.50000, 29.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome5"]
+mesh = SubResource("WestHome5Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/WestHome5"]
+shape = SubResource("WestHome5Shape")
+
+[node name="WestHome5Roof" type="Node3D" parent="Buildings"]
+position = Vector3(30.00000, 3.43000, 29.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome5Roof"]
+mesh = SubResource("WestHome5RoofMesh")
+
+[node name="WestHome6" type="StaticBody3D" parent="Buildings"]
+position = Vector3(21.00000, 1.25000, 39.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome6"]
+mesh = SubResource("WestHome6Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/WestHome6"]
+shape = SubResource("WestHome6Shape")
+
+[node name="WestHome6Roof" type="Node3D" parent="Buildings"]
+position = Vector3(21.00000, 2.93000, 39.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/WestHome6Roof"]
+mesh = SubResource("WestHome6RoofMesh")
+
+[node name="EastHome1" type="StaticBody3D" parent="Buildings"]
+position = Vector3(60.00000, 1.50000, 14.00000)
+
+[node name="EastHome1Roof" type="Node3D" parent="Buildings"]
+position = Vector3(60.00000, 3.43000, 14.00000)
+
+[node name="EastHome2" type="StaticBody3D" parent="Buildings"]
+position = Vector3(70.00000, 1.30000, 12.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome2"]
+mesh = SubResource("EastHome2Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/EastHome2"]
+shape = SubResource("EastHome2Shape")
+
+[node name="EastHome2Roof" type="Node3D" parent="Buildings"]
+position = Vector3(70.00000, 3.03000, 12.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome2Roof"]
+mesh = SubResource("EastHome2RoofMesh")
+
+[node name="EastHome3" type="StaticBody3D" parent="Buildings"]
+position = Vector3(68.00000, 1.50000, 22.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome3"]
+mesh = SubResource("EastHome3Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/EastHome3"]
+shape = SubResource("EastHome3Shape")
+
+[node name="EastHome3Roof" type="Node3D" parent="Buildings"]
+position = Vector3(68.00000, 3.43000, 22.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome3Roof"]
+mesh = SubResource("EastHome3RoofMesh")
+
+[node name="EastHome4" type="StaticBody3D" parent="Buildings"]
+position = Vector3(87.00000, 1.35000, 22.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome4"]
+mesh = SubResource("EastHome4Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/EastHome4"]
+shape = SubResource("EastHome4Shape")
+
+[node name="EastHome4Roof" type="Node3D" parent="Buildings"]
+position = Vector3(87.00000, 3.13000, 22.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome4Roof"]
+mesh = SubResource("EastHome4RoofMesh")
+
+[node name="EastHome5" type="StaticBody3D" parent="Buildings"]
+position = Vector3(95.00000, 1.50000, 33.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome5"]
+mesh = SubResource("EastHome5Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/EastHome5"]
+shape = SubResource("EastHome5Shape")
+
+[node name="EastHome5Roof" type="Node3D" parent="Buildings"]
+position = Vector3(95.00000, 3.43000, 33.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome5Roof"]
+mesh = SubResource("EastHome5RoofMesh")
+
+[node name="EastHome6" type="StaticBody3D" parent="Buildings"]
+position = Vector3(80.00000, 1.40000, 36.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome6"]
+mesh = SubResource("EastHome6Mesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/EastHome6"]
+shape = SubResource("EastHome6Shape")
+
+[node name="EastHome6Roof" type="Node3D" parent="Buildings"]
+position = Vector3(80.00000, 3.23000, 36.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/EastHome6Roof"]
+mesh = SubResource("EastHome6RoofMesh")
+
+[node name="EastHome7" type="StaticBody3D" parent="Buildings"]
+position = Vector3(59.00000, 1.40000, 27.00000)
+
+[node name="EastHome7Roof" type="Node3D" parent="Buildings"]
+position = Vector3(59.00000, 3.23000, 27.00000)
+
+[node name="BackHome" type="StaticBody3D" parent="Buildings"]
+position = Vector3(56.00000, 1.25000, 48.00000)
+
+[node name="BackHomeRoof" type="Node3D" parent="Buildings"]
+position = Vector3(56.00000, 2.93000, 48.00000)
+
+[node name="Vegetables" type="StaticBody3D" parent="Buildings"]
+position = Vector3(12.00000, 0.27500, 55.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Vegetables"]
+mesh = SubResource("VegetablesMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Vegetables"]
+shape = SubResource("VegetablesShape")
+
+[node name="FlowerStone" type="StaticBody3D" parent="Buildings"]
+position = Vector3(48.5, 0, 24)
+
+[node name="PlantedIsland" parent="Buildings/FlowerStone" instance=ExtResource("FlowerIsland")]
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/FlowerStone"]
+shape = SubResource("FlowerStoneShape")
+
+[node name="Well" type="StaticBody3D" parent="Buildings"]
+position = Vector3(73.00000, 0.60000, 28.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/Well"]
+mesh = SubResource("WellMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Well"]
+shape = SubResource("WellShape")
+
+[node name="StallWest" type="StaticBody3D" parent="Buildings"]
+position = Vector3(37.00000, 1.20000, 43.00000)
+
+[node name="StallWestRoof" type="Node3D" parent="Buildings"]
+position = Vector3(37.00000, 2.83000, 43.00000)
+
+[node name="StallEast" type="StaticBody3D" parent="Buildings"]
+position = Vector3(48.00000, 1.20000, 48.00000)
+
+[node name="StallEastRoof" type="Node3D" parent="Buildings"]
+position = Vector3(48.00000, 2.83000, 48.00000)
+
+[node name="StallNorth" type="StaticBody3D" parent="Buildings"]
+position = Vector3(36, 0, 38)
+
+[node name="VegetableStall" parent="Buildings/StallNorth" instance=ExtResource("BlueStall")]
+scale = Vector3(1.2, 1.2, 1.2)
+
+[node name="CounterShape" type="CollisionShape3D" parent="Buildings/StallNorth"]
+position = Vector3(0, 1.225, 0)
+shape = SubResource("StallNorthShape")
+
+[node name="CratesShape" type="CollisionShape3D" parent="Buildings/StallNorth"]
+position = Vector3(0, 0.27, 1.152)
+shape = SubResource("ProduceCratesShape")
+
+[node name="ShiWall" type="StaticBody3D" parent="Buildings"]
+position = Vector3(15.00000, 0.50000, 58.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/ShiWall"]
+mesh = SubResource("ShiWallMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/ShiWall"]
+shape = SubResource("ShiWallShape")
+
+[node name="ShiSide" type="StaticBody3D" parent="Buildings"]
+position = Vector3(4.00000, 0.50000, 52.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/ShiSide"]
+mesh = SubResource("ShiSideMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/ShiSide"]
+shape = SubResource("ShiSideShape")
+
+[node name="CourtWest" type="StaticBody3D" parent="Buildings"]
+position = Vector3(73.00000, 0.70000, 49.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/CourtWest"]
+mesh = SubResource("CourtWestMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/CourtWest"]
+shape = SubResource("CourtWestShape")
+
+[node name="CourtEast" type="StaticBody3D" parent="Buildings"]
+position = Vector3(97.00000, 0.70000, 49.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/CourtEast"]
+mesh = SubResource("CourtEastMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/CourtEast"]
+shape = SubResource("CourtEastShape")
+
+[node name="CourtGateL" type="StaticBody3D" parent="Buildings"]
+position = Vector3(75.50000, 0.70000, 58.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/CourtGateL"]
+mesh = SubResource("CourtGateLMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/CourtGateL"]
+shape = SubResource("CourtGateLShape")
+
+[node name="CourtGateR" type="StaticBody3D" parent="Buildings"]
+position = Vector3(90.00000, 0.70000, 58.00000)
+
+[node name="Volume" type="MeshInstance3D" parent="Buildings/CourtGateR"]
+mesh = SubResource("CourtGateRMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/CourtGateR"]
+shape = SubResource("CourtGateRShape")
+
+[node name="ShrineWall" type="StaticBody3D" parent="Buildings"]
+position = Vector3(48.60000, 0.65000, 0.80000)
+
+[node name="TreeTrunk" type="StaticBody3D" parent="Buildings"]
+position = Vector3(46.35000, 1.50000, 9.15000)
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/TreeTrunk"]
+shape = SubResource("TreeTrunkShape")
+
+[node name="Shrine" type="StaticBody3D" parent="Buildings"]
+position = Vector3(49.05000, 1.00000, 2.60000)
+
+[node name="Shape" type="CollisionShape3D" parent="Buildings/Shrine"]
+shape = SubResource("ShrineShape")
+
+[node name="GateLandmarks" type="Node3D" parent="."]
+position = Vector3(50.00000, 0.00000, 10.00000)
+
+[node name="OldLocust" parent="GateLandmarks" instance=ExtResource("OldLocust")]
+position = Vector3(-3.65,0,-0.85)
+rotation = Vector3(0,0.58,0)
+scale = Vector3(1.32,1.32,1.32)
+
+[node name="EarthGodShrine" parent="GateLandmarks" instance=ExtResource("EarthGodShrine")]
+position = Vector3(-0.95,0,-7.4)
+rotation = Vector3(0,0,0)
+scale = Vector3(1.25,1.25,1.25)
+
+[node name="GateToMarket" parent="." instance=ExtResource("GateToMarket")]
+
+[node name="Stops" type="Node3D" parent="."]
+
+
+[node name="entry" type="Marker3D" parent="Stops"]
+position = Vector3(54.40000, 0.00000, 13.50000)
+metadata/title = "廟會入口"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/entry"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_entry")
+
+[node name="fork" type="Marker3D" parent="Stops"]
+position = Vector3(53.10000, 0.00000, 7.50000)
+metadata/title = "槐下岔口"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/fork"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_fork")
+
+[node name="tree" type="Marker3D" parent="Stops"]
+position = Vector3(49.30000, 0.00000, 10.15000)
+metadata/title = "老槐空地"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/tree"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_tree")
+
+[node name="shrine" type="Marker3D" parent="Stops"]
+position = Vector3(49.05000, 0.00000, 4.10000)
+metadata/title = "土地祠前"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/shrine"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_shrine")
+
+[node name="north" type="Marker3D" parent="Stops"]
+position = Vector3(54.00000, 0.00000, 1.50000)
+metadata/title = "北路"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/north"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_north")
+
+[node name="east" type="Marker3D" parent="Stops"]
+position = Vector3(98.00000, 0.00000, 6.00000)
+metadata/title = "東田埂"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/east"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_east")
+
+[node name="school" type="Marker3D" parent="Stops"]
+position = Vector3(16.00000, 0.00000, 15.00000)
+metadata/title = "顏先生私塾"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/school"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_school")
+
+[node name="smith" type="Marker3D" parent="Stops"]
+position = Vector3(86.00000, 0.00000, 15.00000)
+metadata/title = "老韓鐵匠鋪"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/smith"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_smith")
+
+[node name="tea" type="Marker3D" parent="Stops"]
+position = Vector3(14.00000, 0.00000, 34.00000)
+metadata/title = "西街茶館"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/tea"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_tea")
+
+[node name="well" type="Marker3D" parent="Stops"]
+position = Vector3(73.00000, 0.00000, 30.00000)
+metadata/title = "公井"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/well"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_well")
+
+[node name="flower" type="Marker3D" parent="Stops"]
+position = Vector3(48.00000, 0.00000, 28.00000)
+metadata/title = "花石岔路"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/flower"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_flower")
+
+[node name="market" type="Marker3D" parent="Stops"]
+position = Vector3(43.00000, 0.00000, 46.00000)
+metadata/title = "市集"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/market"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_market")
+
+[node name="shi" type="Marker3D" parent="Stops"]
+position = Vector3(17.00000, 0.00000, 53.00000)
+metadata/title = "石家菜院"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/shi"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_shi")
+
+[node name="zheng" type="Marker3D" parent="Stops"]
+position = Vector3(80.00000, 0.00000, 58.00000)
+metadata/title = "鄭家院門"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/zheng"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_zheng")
+
+[node name="practice" type="Marker3D" parent="Stops"]
+position = Vector3(82.00000, 0.00000, 50.00000)
+metadata/title = "練武場"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/practice"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_practice")
+
+[node name="shed" type="Marker3D" parent="Stops"]
+position = Vector3(92.00000, 0.00000, 48.00000)
+metadata/title = "後院柴房"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/shed"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_shed")
+
+[node name="inn" type="Marker3D" parent="Stops"]
+position = Vector3(52.00000, 0.00000, 43.00000)
+metadata/title = "槐里客棧＊"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/inn"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_inn")
+
+[node name="herb" type="Marker3D" parent="Stops"]
+position = Vector3(65.00000, 0.00000, 35.00000)
+metadata/title = "鎮上藥鋪＊"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/herb"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_herb")
+
+[node name="grain" type="Marker3D" parent="Stops"]
+position = Vector3(65.00000, 0.00000, 51.00000)
+metadata/title = "鄭家糧倉"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/grain"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_grain")
+
+[node name="south" type="Marker3D" parent="Stops"]
+position = Vector3(43.00000, 0.00000, 62.00000)
+metadata/title = "南街口"
+
+[node name="Threshold" type="MeshInstance3D" parent="Stops/south"]
+position = Vector3(0.00000, 0.04000, 0.00000)
+mesh = SubResource("Stop_south")
+
+[node name="Player" type="CharacterBody3D" parent="."]
+position = Vector3(54.40000, 0.02000, 13.50000)
+
+[node name="Feet" type="CollisionShape3D" parent="Player"]
+position = Vector3(0.00000, 0.70000, 0.00000)
+shape = SubResource("ActorShape")
+
+[node name="Walker" type="MeshInstance3D" parent="Player"]
+position = Vector3(0.00000, 0.70000, 0.00000)
+mesh = SubResource("ActorMesh")
+
+[node name="Camera" type="Camera3D" parent="."]
+fov = 30
+current = true
+far = 300
+
+[node name="Daylight" type="WorldEnvironment" parent="."]
+environment = SubResource("Day")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.94,-0.65,0)
+light_energy = 0.68
+shadow_enabled = true
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+
+[node name="Panel" type="PanelContainer" parent="HUD"]
+offset_left = 18.0
+offset_top = 16.0
+
+[node name="Info" type="Label" parent="HUD/Panel"]
+theme_override_font_sizes/font_size = 18

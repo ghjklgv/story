@@ -1,0 +1,181 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenery/scene-view.gd" id="controls"]
+[ext_resource type="Shader" path="res://scenery/path.gdshader" id="path"]
+[ext_resource type="Texture2D" path="res://assets/earth-tile.png" id="soil"]
+[ext_resource type="Texture2D" path="res://assets/flagstone-tile.png" id="paving"]
+[ext_resource type="Texture2D" path="res://scenery/grass-tile.png" id="turf"]
+[ext_resource type="PackedScene" path="res://scenery/OldLocust.scn" id="OldLocust"]
+[ext_resource type="PackedScene" path="res://scenery/GardenWall.scn" id="GardenWall"]
+[ext_resource type="PackedScene" path="res://scenery/ShrineOfferings.scn" id="ShrineOfferings"]
+[ext_resource type="PackedScene" path="res://scenery/ClothStall.scn" id="ClothStall"]
+[ext_resource type="PackedScene" path="res://scenery/MarketStall.scn" id="MarketStall"]
+[ext_resource type="PackedScene" path="res://assets/earth-god-shrine.glb" id="earth-god-shrine"]
+[ext_resource type="PackedScene" path="res://assets/village-house.glb" id="village-house"]
+[ext_resource type="PackedScene" path="res://assets/pennant-line.glb" id="pennant-line"]
+[ext_resource type="PackedScene" path="res://assets/bamboo-steamers.glb" id="bamboo-steamers"]
+[ext_resource type="PackedScene" path="res://assets/ringside-bench.glb" id="ringside-bench"]
+
+[ext_resource type="PackedScene" path="res://scenery/ClosingBaskets.scn" id="baskets"]
+
+[sub_resource type="ShaderMaterial" id="Road"]
+shader = ExtResource("path")
+shader_parameter/soil = ExtResource("soil")
+shader_parameter/paving = ExtResource("paving")
+shader_parameter/turf = ExtResource("turf")
+
+[sub_resource type="PlaneMesh" id="Terrain"]
+size = Vector2(80, 80)
+material = SubResource("Road")
+
+[sub_resource type="Environment" id="Dusk"]
+background_mode = 1
+background_color = Color(0.51, 0.57, 0.59, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.65, 0.75, 0.78, 1)
+ambient_light_energy = 0.54
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.52, 0.6, 0.62, 1)
+fog_depth_begin = 19
+fog_depth_end = 55
+
+[node name="HuailiOldLocust" type="Node3D"]
+script = ExtResource("controls")
+
+[node name="Evening" type="WorldEnvironment" parent="."]
+environment = SubResource("Dusk")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.76,-0.82,-0.08)
+light_color = Color(1,0.85,0.66,1)
+light_energy = 0.58
+shadow_enabled = true
+
+[node name="Paths" type="MeshInstance3D" parent="."]
+position = Vector3(0,-0.025,0)
+mesh = SubResource("Terrain")
+
+
+[node name="Clearing" type="Node3D" parent="."]
+
+[node name="OldLocust" parent="Clearing" instance=ExtResource("OldLocust")]
+position = Vector3(-3.65,0,-0.85)
+rotation = Vector3(0,0.58,0)
+scale = Vector3(1.32,1.32,1.32)
+
+[node name="RootsideBench" parent="Clearing" instance=ExtResource("ringside-bench")]
+position = Vector3(-3.52,0,-2.69)
+rotation = Vector3(0,-0.5,0)
+scale = Vector3(0.88,0.88,0.88)
+
+[node name="ShrineCourt" type="Node3D" parent="."]
+
+[node name="EarthGodShrine" parent="ShrineCourt" instance=ExtResource("earth-god-shrine")]
+position = Vector3(-0.95,0,-7.4)
+rotation = Vector3(0,0,0)
+scale = Vector3(1.25,1.25,1.25)
+
+[node name="AltarAndLanterns" parent="ShrineCourt" instance=ExtResource("ShrineOfferings")]
+position = Vector3(-0.95,0,-7.4)
+rotation = Vector3(0,0,0)
+scale = Vector3(1,1,1)
+
+[node name="BoundaryWall" parent="ShrineCourt" instance=ExtResource("GardenWall")]
+position = Vector3(-1.4,0,-9.82)
+rotation = Vector3(0,0,0)
+scale = Vector3(1,1,1)
+
+[node name="MarketLane" type="Node3D" parent="."]
+
+[node name="SteamerStall" parent="MarketLane" instance=ExtResource("MarketStall")]
+position = Vector3(5.55,0,-4.38)
+rotation = Vector3(0,-0.45,0)
+scale = Vector3(1,1,1)
+
+[node name="Steamers" parent="MarketLane" instance=ExtResource("bamboo-steamers")]
+position = Vector3(6.16,0.8,-4.07)
+rotation = Vector3(0,-0.45,0)
+scale = Vector3(0.68,0.68,0.68)
+
+[node name="FruitStall" parent="MarketLane" instance=ExtResource("ClothStall")]
+position = Vector3(-5.9,0,-6.7)
+rotation = Vector3(0,0.55,0)
+scale = Vector3(1,1,1)
+
+[node name="Pennants" parent="MarketLane" instance=ExtResource("pennant-line")]
+position = Vector3(3.7,0,-6.9)
+rotation = Vector3(0,-0.54,0)
+scale = Vector3(1,1,1)
+
+[node name="TownEdge" type="Node3D" parent="."]
+
+[node name="House1" parent="TownEdge" instance=ExtResource("village-house")]
+position = Vector3(-6.5,0,-14.8)
+rotation = Vector3(0,0.25,0)
+scale = Vector3(0.87,0.87,0.87)
+
+[node name="House2" parent="TownEdge" instance=ExtResource("village-house")]
+position = Vector3(4.5,0,-13.4)
+rotation = Vector3(0,-0.42,0)
+scale = Vector3(0.9,0.9,0.9)
+
+[node name="House3" parent="TownEdge" instance=ExtResource("village-house")]
+position = Vector3(11,0,-14)
+rotation = Vector3(0,0.14,0)
+scale = Vector3(1,1,1)
+
+[node name="House4" parent="TownEdge" instance=ExtResource("village-house")]
+position = Vector3(-13,0,-13)
+rotation = Vector3(0,0.5,0)
+scale = Vector3(1,1,1)
+
+[node name="Grove1" parent="TownEdge" instance=ExtResource("OldLocust")]
+position = Vector3(-8,0,-9)
+rotation = Vector3(0,-0.9,0)
+scale = Vector3(0.87,0.87,0.87)
+
+[node name="Grove2" parent="TownEdge" instance=ExtResource("OldLocust")]
+position = Vector3(10,0,-8.5)
+rotation = Vector3(0,0.7,0)
+scale = Vector3(1.3,1.3,1.3)
+
+[node name="Grove3" parent="TownEdge" instance=ExtResource("OldLocust")]
+position = Vector3(-0.3,0,-18)
+rotation = Vector3(0,-2,0)
+scale = Vector3(1.4,1.4,1.4)
+
+[node name="Grove4" parent="TownEdge" instance=ExtResource("OldLocust")]
+position = Vector3(8,0,3)
+rotation = Vector3(0,2,0)
+scale = Vector3(0.85,0.85,0.85)
+
+[node name="Blocking" type="Node3D" parent="."]
+
+[node name="FairEntrance" type="Marker3D" parent="Blocking"]
+position = Vector3(4.4,0,3.5)
+
+[node name="LaneJunction" type="Marker3D" parent="Blocking"]
+position = Vector3(3.1,0,-2.5)
+
+[node name="TreeClearing" type="Marker3D" parent="Blocking"]
+position = Vector3(-0.7,0,0.15)
+
+[node name="ShrineThreshold" type="Marker3D" parent="Blocking"]
+position = Vector3(-0.95,0,-5.9)
+
+[node name="Overview" type="Camera3D" parent="."]
+position = Vector3(4.2,11.3,15.2)
+rotation = Vector3(-0.55850536,0.22689280275926285,0)
+fov = 35
+current = true
+
+[node name="ClearingView" type="Camera3D" parent="."]
+position = Vector3(0,4.9,10.45)
+rotation = Vector3(-0.4026474584350918,0.0,0)
+fov = 25
+current = false
+
+[node name="ClosingBaskets" parent="MarketLane" instance=ExtResource("baskets")]
+position = Vector3(4.1,0,-4.62)
+rotation = Vector3(0,-0.5,0)

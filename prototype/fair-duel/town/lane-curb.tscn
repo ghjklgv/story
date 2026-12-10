@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://town/curb-straight.glb" id="Curb"]
+
+[sub_resource type="StandardMaterial3D" id="WeatheredStone"]
+albedo_color = Color(0.25, 0.22, 0.17, 1)
+roughness = 0.96
+
+[node name="RoadEdge" instance=ExtResource("Curb")]
+
+[node name="straight" parent="." index="0"]
+material_override = SubResource("WeatheredStone")

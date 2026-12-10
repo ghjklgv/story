@@ -1,5 +1,7 @@
 # 槐里槐樹下試玩
 
+鎮口老槐樹的獨立場景在 [huaili-old-locust.tscn](scenery/huaili-old-locust.tscn)。雙擊 [play-scenery.command](play-scenery.command) 預覽，Tab 在全景與樹下鏡頭間切換。場景樹的 Clearing、ShrineCourt、MarketLane、TownEdge 分組可調整佈景，Blocking 下四個標記是入口、岔路、樹下空地及廟前的位置。
+
 像素推擋 demo 可雙擊 [play-pixel.command](play-pixel.command)。進場會播放一次，點「推一把」、按 1 或空白鍵可重播。兩名孩子各使用 12 格透明分幀，背景由 Godot 即時渲染。[實機接觸畫面](../artifacts/fair-duel/pixel-duel-demo.png)
 
 完整戰鬥試玩在 macOS 可雙擊同目錄的 [play.command](play.command)，或用 Godot 4.7 開啟 [project.godot](project.godot) 後按 F6 執行 duel.tscn（F5 執行主場景）。本段獨立試玩以第二年入夏的土地廟會為背景，結算停留在試玩內。
