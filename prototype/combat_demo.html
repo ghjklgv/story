@@ -1,0 +1,2503 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>江湖戰鬥系統原型 Demo（v1）</title>
+<style>
+  :root {
+    --bg-deep: #131210;
+    --bg-panel: #1c1916;
+    --bg-card: #25211d;
+    --bg-card-hover: #2f2a24;
+    --border-subtle: #3d352d;
+    --border-gold: #b89252;
+    --text-main: #efe7d8;
+    --text-muted: #a69986;
+    --text-dim: #756a5b;
+    --yang: #e07a3b;
+    --yang-soft: rgba(224, 122, 59, 0.18);
+    --yin: #5ea6d8;
+    --yin-soft: rgba(94, 166, 216, 0.18);
+    --outer: #b8a894;
+    --hp: #c4453d;
+    --hp-bg: #3b1c19;
+    --mp: #417da8;
+    --mp-bg: #172b3a;
+    --stagger: #d9a441;
+    --stagger-bg: #3a2d14;
+    --break: #e65c4f;
+    --momentum: #e5b95c;
+    --green: #69a672;
+    --purple: #a774d4;
+    --cinnabar: #b5382e;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "PingFang TC", "Noto Serif TC", "Songti TC", "Microsoft JhengHei", serif;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(184, 146, 82, 0.09), transparent 55%),
+      radial-gradient(circle at 15% 80%, rgba(94, 166, 216, 0.06), transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(224, 122, 59, 0.06), transparent 40%),
+      var(--bg-deep);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    user-select: none;
+  }
+
+  /* Top Header & Controls */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: rgba(20, 18, 15, 0.92);
+    border-bottom: 1px solid var(--border-subtle);
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .seal {
+    width: 30px;
+    height: 30px;
+    background: var(--cinnabar);
+    color: #fff6e8;
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    font-size: 16px;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25);
+    letter-spacing: 0;
+  }
+
+  .brand h1 {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #f4ead6;
+  }
+
+  .brand span {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+  }
+
+  .top-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .btn-pill {
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12.5px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: inherit;
+  }
+
+  .btn-pill:hover { border-color: var(--border-gold); background: var(--bg-card-hover); }
+  .btn-pill.active {
+    background: rgba(184, 146, 82, 0.22);
+    border-color: var(--border-gold);
+    color: #f9dfb0;
+    font-weight: 600;
+  }
+
+  /* Timeline Bar */
+  .timeline-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 20px;
+    background: rgba(28, 25, 22, 0.85);
+    border-bottom: 1px solid var(--border-subtle);
+    overflow-x: auto;
+  }
+
+  .timeline-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 2px;
+    white-space: nowrap;
+    border-right: 1px solid var(--border-subtle);
+    padding-right: 12px;
+  }
+
+  .timeline-nodes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+  }
+
+  .t-node {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-card);
+    white-space: nowrap;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+
+  .t-node.ally { border-left: 3px solid var(--green); }
+  .t-node.enemy { border-left: 3px solid var(--cinnabar); }
+  .t-node.current {
+    border-color: var(--border-gold);
+    background: rgba(184, 146, 82, 0.2);
+    transform: scale(1.05);
+    font-weight: 700;
+    box-shadow: 0 0 12px rgba(229, 185, 92, 0.25);
+  }
+  .t-node.momentum-node {
+    border-color: var(--momentum);
+    background: rgba(229, 185, 92, 0.28);
+    color: #ffe7ad;
+  }
+
+  .turn-badge {
+    font-size: 12px;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  /* Main Arena Layout */
+  .main-grid {
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 14px;
+    padding: 14px 20px;
+    flex: 1;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 1020px) {
+    .main-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Battlefield Stage */
+  .stage-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .stage {
+    position: relative;
+    background:
+      linear-gradient(180deg, rgba(38, 33, 27, 0.7) 0%, rgba(20, 18, 15, 0.92) 100%);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 16px 18px 18px;
+    min-height: 370px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+
+  /* Subtle ink mountain horizon */
+  .stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 50% 45%, rgba(184, 146, 82, 0.06), transparent 65%);
+    pointer-events: none;
+  }
+
+  .stage-banner {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+
+  .formation-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 99px;
+    background: rgba(181, 56, 46, 0.16);
+    border: 1px solid rgba(181, 56, 46, 0.5);
+    color: #f5b4ad;
+  }
+
+  .formation-pill.broken {
+    background: rgba(105, 166, 114, 0.15);
+    border-color: rgba(105, 166, 114, 0.5);
+    color: #a9e3b2;
+  }
+
+  .momentum-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    padding: 4px 12px;
+    border-radius: 99px;
+    background: rgba(229, 185, 92, 0.2);
+    border: 1px solid var(--momentum);
+    color: #ffe3a3;
+    font-weight: 700;
+    animation: pulseGold 1.4s infinite;
+  }
+
+  @keyframes pulseGold {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(229, 185, 92, 0.35); }
+    50% { box-shadow: 0 0 14px 2px rgba(229, 185, 92, 0.45); }
+  }
+
+  /* Duel Distance Track */
+  .duel-track {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding: 8px 14px;
+    background: rgba(19, 17, 14, 0.72);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+  }
+
+  .dist-step {
+    padding: 5px 14px;
+    border-radius: 6px;
+    font-size: 12.5px;
+    color: var(--text-dim);
+    border: 1px solid transparent;
+    text-align: center;
+  }
+
+  .dist-step small { display: block; font-size: 10.5px; opacity: 0.8; }
+
+  .dist-step.active {
+    color: #ffe4a8;
+    border-color: var(--border-gold);
+    background: rgba(184, 146, 82, 0.18);
+    font-weight: 700;
+  }
+
+  /* Combatant Columns (Team Mode: Ally Back | Ally Front || Enemy Front | Enemy Back) */
+  .arena-rows {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr 24px 1fr 1fr;
+    gap: 10px;
+    align-items: stretch;
+    flex: 1;
+  }
+
+  .arena-rows.duel-layout {
+    grid-template-columns: 1fr 80px 1fr;
+    max-width: 760px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .row-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .row-header {
+    text-align: center;
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 2px;
+    padding-bottom: 4px;
+    border-bottom: 1px dashed rgba(166, 153, 134, 0.18);
+  }
+
+  .center-divider {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-dim);
+    font-size: 11px;
+  }
+
+  .center-divider::before,
+  .center-divider::after {
+    content: "";
+    width: 1px;
+    flex: 1;
+    background: linear-gradient(180deg, transparent, rgba(184, 146, 82, 0.35), transparent);
+  }
+
+  /* Unit Card */
+  .unit-card {
+    position: relative;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: 10px 11px;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    cursor: default;
+  }
+
+  .unit-card.acting {
+    border-color: var(--border-gold);
+    box-shadow: 0 0 18px rgba(184, 146, 82, 0.32);
+    transform: translateY(-2px);
+  }
+
+  .unit-card.targetable {
+    cursor: pointer;
+    border-color: rgba(230, 92, 79, 0.75);
+    box-shadow: 0 0 14px rgba(230, 92, 79, 0.25);
+  }
+
+  .unit-card.targetable:hover {
+    transform: translateY(-3px) scale(1.02);
+    border-color: #ff7a6e;
+    background: #312522;
+  }
+
+  .unit-card.baton-target {
+    cursor: pointer;
+    border-color: var(--momentum);
+    box-shadow: 0 0 16px rgba(229, 185, 92, 0.38);
+  }
+
+  .unit-card.baton-target:hover {
+    transform: translateY(-3px) scale(1.02);
+    background: #312b1f;
+  }
+
+  .unit-card.broken {
+    border-color: var(--break);
+    background: linear-gradient(135deg, #2f1e1c, #241b19);
+  }
+
+  .unit-card.dead {
+    opacity: 0.34;
+    filter: grayscale(0.8);
+    pointer-events: none;
+  }
+
+  .unit-card.shake {
+    animation: hitShake 0.32s ease;
+  }
+
+  @keyframes hitShake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-7px); }
+    45% { transform: translateX(7px); }
+    70% { transform: translateX(-4px); }
+  }
+
+  .unit-card.lunge-right { animation: lungeR 0.28s ease; }
+  .unit-card.lunge-left { animation: lungeL 0.28s ease; }
+  @keyframes lungeR { 0%,100%{transform:translateX(0)} 45%{transform:translateX(16px)} }
+  @keyframes lungeL { 0%,100%{transform:translateX(0)} 45%{transform:translateX(-16px)} }
+
+  .unit-top {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 8px;
+  }
+
+  /* Abstract geometric avatar (no project character art) */
+  .avatar-glyph {
+    width: 38px;
+    height: 38px;
+    border-radius: 7px;
+    display: grid;
+    place-items: center;
+    font-size: 16px;
+    font-weight: 800;
+    flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.12);
+    position: relative;
+  }
+
+  .avatar-glyph.yang { background: var(--yang-soft); color: var(--yang); border-color: rgba(224, 122, 59, 0.45); }
+  .avatar-glyph.yin { background: var(--yin-soft); color: var(--yin); border-color: rgba(94, 166, 216, 0.45); }
+  .avatar-glyph.enemy-glyph { background: rgba(181, 56, 46, 0.2); color: #f08b82; border-color: rgba(181, 56, 46, 0.5); }
+
+  .unit-meta {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .unit-name-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .unit-name {
+    font-size: 13.5px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .elem-tag {
+    font-size: 10.5px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  .elem-tag.yang { background: var(--yang-soft); color: #f5a06c; }
+  .elem-tag.yin { background: var(--yin-soft); color: #8ec8f2; }
+  .elem-tag.outer { background: rgba(184, 168, 148, 0.16); color: var(--outer); }
+
+  .unit-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 1px;
+  }
+
+  /* Intent Badge on Enemies */
+  .intent-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    margin-bottom: 7px;
+    background: rgba(15, 13, 11, 0.65);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .intent-box.charge { border-color: #e07a3b; color: #ffb382; background: rgba(224, 122, 59, 0.14); }
+  .intent-box.counter { border-color: #d9a441; color: #ffe099; background: rgba(217, 164, 65, 0.14); }
+  .intent-box.poison { border-color: #9b6bc7; color: #dab7fa; background: rgba(155, 107, 199, 0.15); }
+  .intent-box.backdive { border-color: #e65c4f; color: #ffaaa2; background: rgba(230, 92, 79, 0.14); }
+  .intent-box.hidden-intent { border-color: #7d7366; color: #d1c7b8; border-style: dashed; }
+
+  /* Bars */
+  .bar-row {
+    margin-bottom: 5px;
+  }
+
+  .bar-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5px;
+    color: var(--text-muted);
+    margin-bottom: 2px;
+  }
+
+  .bar-track {
+    height: 6px;
+    border-radius: 99px;
+    background: #141210;
+    overflow: hidden;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 99px;
+    transition: width 0.25s ease;
+  }
+
+  .bar-fill.hp { background: linear-gradient(90deg, #a8322a, #db584f); }
+  .bar-fill.mp { background: linear-gradient(90deg, #2d628a, #5aa2d6); }
+  .bar-fill.stagger { background: linear-gradient(90deg, #b88428, #f0c259); }
+  .bar-fill.break-fill { background: linear-gradient(90deg, #c9382e, #ff7a6b); }
+  .bar-fill.mom { background: linear-gradient(90deg, #b58932, #f2cf72); }
+
+  /* Weakness & Status chips */
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 6px;
+  }
+
+  .chip {
+    font-size: 10.5px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: var(--text-muted);
+  }
+
+  .chip.weak { border-color: rgba(229, 185, 92, 0.5); color: #f7d686; background: rgba(229, 185, 92, 0.12); }
+  .chip.break-chip { border-color: #ff6e61; color: #ffd4d0; background: rgba(230, 92, 79, 0.32); font-weight: 700; }
+  .chip.buff { border-color: rgba(105, 166, 114, 0.5); color: #a7e3b0; background: rgba(105, 166, 114, 0.14); }
+  .chip.debuff { border-color: rgba(167, 116, 212, 0.5); color: #dcb8fa; background: rgba(167, 116, 212, 0.16); }
+  .chip.eye { border-color: #e07a3b; color: #ffba8c; background: rgba(224, 122, 59, 0.2); font-weight: 700; }
+
+  /* Floating Combat Callout */
+  .float-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 20;
+    overflow: hidden;
+  }
+
+  .float-text {
+    position: absolute;
+    font-weight: 800;
+    font-size: 16px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.9);
+    animation: floatUp 1.15s ease-out forwards;
+    white-space: nowrap;
+  }
+
+  @keyframes floatUp {
+    0% { opacity: 0; transform: translate(-50%, 6px) scale(0.85); }
+    18% { opacity: 1; transform: translate(-50%, -6px) scale(1.08); }
+    100% { opacity: 0; transform: translate(-50%, -44px) scale(0.98); }
+  }
+
+  .banner-flash {
+    position: absolute;
+    left: 50%;
+    top: 44%;
+    transform: translate(-50%, -50%);
+    z-index: 25;
+    padding: 10px 26px;
+    border-radius: 6px;
+    background: rgba(16, 14, 12, 0.92);
+    border: 1px solid var(--border-gold);
+    color: #ffe7ad;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    pointer-events: none;
+    animation: bannerPop 1.35s ease forwards;
+    text-align: center;
+  }
+
+  .banner-flash small {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #d9ccb6;
+    margin-top: 3px;
+  }
+
+  @keyframes bannerPop {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(0.82); }
+    15% { opacity: 1; transform: translate(-50%, -50%) scale(1.03); }
+    78% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    100% { opacity: 0; transform: translate(-50%, -58%) scale(0.98); }
+  }
+
+  /* Command Deck */
+  .command-deck {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 13px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .deck-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .actor-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #f6e7c8;
+  }
+
+  .hint-text {
+    font-size: 12.5px;
+    color: var(--momentum);
+  }
+
+  .action-tabs {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+
+  .act-btn {
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    padding: 7px 12px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.14s ease;
+  }
+
+  .act-btn:hover:not(:disabled) { border-color: var(--border-gold); background: var(--bg-card-hover); }
+  .act-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+  .act-btn.special {
+    background: linear-gradient(135deg, rgba(181, 56, 46, 0.38), rgba(229, 185, 92, 0.25));
+    border-color: var(--momentum);
+    color: #ffe9b5;
+    font-weight: 700;
+  }
+  .act-btn.negotiate {
+    background: rgba(94, 166, 216, 0.16);
+    border-color: var(--yin);
+    color: #b7dffc;
+    font-weight: 600;
+  }
+
+  /* Skill Cards Grid */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    gap: 9px;
+  }
+
+  .skill-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 7px;
+    padding: 9px 11px;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    color: var(--text-main);
+    transition: all 0.14s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .skill-card:hover:not(:disabled) {
+    border-color: var(--border-gold);
+    background: var(--bg-card-hover);
+    transform: translateY(-1px);
+  }
+
+  .skill-card.selected {
+    border-color: var(--momentum);
+    background: rgba(184, 146, 82, 0.18);
+    box-shadow: 0 0 12px rgba(229, 185, 92, 0.2);
+  }
+
+  .skill-card:disabled { opacity: 0.38; cursor: not-allowed; }
+
+  .skill-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .skill-name { font-size: 13.5px; font-weight: 700; }
+
+  .tier-badge {
+    font-size: 10.5px;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-weight: 700;
+  }
+  .tier-黃 { background: rgba(184, 168, 148, 0.2); color: #d8ccb8; }
+  .tier-玄 { background: rgba(94, 166, 216, 0.22); color: #9ad2fa; }
+  .tier-地 { background: rgba(167, 116, 212, 0.25); color: #dfbaff; }
+  .tier-天 { background: rgba(229, 185, 92, 0.28); color: #ffe399; border: 1px solid rgba(229, 185, 92, 0.55); }
+
+  .skill-costs {
+    font-size: 11px;
+    color: var(--text-muted);
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .skill-desc {
+    font-size: 11.5px;
+    color: #cfc4b2;
+    line-height: 1.4;
+  }
+
+  .skill-tag-counter {
+    color: #9be3a8;
+    font-weight: 600;
+  }
+
+  /* Right Sidebar: Combat Log & Quick Reference */
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .side-box {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .side-title {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #e6d6bc;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .log-list {
+    height: 330px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.45;
+    padding-right: 4px;
+  }
+
+  .log-entry {
+    padding: 5px 8px;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.025);
+    border-left: 2px solid var(--border-subtle);
+    color: #d7ccb9;
+  }
+
+  .log-entry.counter { border-left-color: var(--green); background: rgba(105, 166, 114, 0.08); }
+  .log-entry.break { border-left-color: var(--break); background: rgba(230, 92, 79, 0.1); }
+  .log-entry.yinyang { border-left-color: var(--purple); background: rgba(167, 116, 212, 0.12); color: #ebd6ff; }
+  .log-entry.enemy { border-left-color: var(--cinnabar); }
+  .log-entry.system { border-left-color: var(--border-gold); color: #f2dfb8; }
+
+  .guide-list {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .guide-list b { color: var(--text-main); }
+
+  /* Modal Overlay for Negotiate / Finish / Victory */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 9, 8, 0.78);
+    display: none;
+    place-items: center;
+    z-index: 50;
+    padding: 16px;
+  }
+
+  .modal-backdrop.open { display: grid; }
+
+  .modal-card {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-gold);
+    border-radius: 10px;
+    padding: 20px 22px;
+    max-width: 460px;
+    width: 100%;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.75);
+  }
+
+  .modal-card h2 {
+    font-size: 18px;
+    color: #f7e3ba;
+    margin-bottom: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .modal-card p {
+    font-size: 13px;
+    color: #d4c8b5;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+
+  .modal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .modal-btn {
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    padding: 10px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.14s ease;
+  }
+
+  .modal-btn:hover { border-color: var(--border-gold); background: var(--bg-card-hover); }
+  .modal-btn small { display: block; color: var(--text-muted); font-size: 11.5px; margin-top: 2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="seal">武</div>
+    <div>
+      <h1>戰鬥系統原型 Demo</h1>
+      <span>依 design/combat.md 核心循環建構・無立繪抽象原型</span>
+    </div>
+  </div>
+  <div class="top-controls">
+    <button class="btn-pill active" id="btnModeTeam" onclick="initBattle('team')">隊伍戰（3v3 前後排＋破陣）</button>
+    <button class="btn-pill" id="btnModeDuel" onclick="initBattle('duel')">決鬥（1v1 三段身位）</button>
+    <button class="btn-pill" id="btnAllyAI" onclick="toggleAllyAI()">隊友：全手動</button>
+    <button class="btn-pill" id="btnSpeed" onclick="toggleSpeed()">速度：1x</button>
+    <button class="btn-pill" onclick="initBattle(state.mode)">↺ 重新開戰</button>
+  </div>
+</header>
+
+<div class="timeline-bar">
+  <div class="timeline-label">行動順序軸</div>
+  <div class="timeline-nodes" id="timelineNodes"></div>
+  <div class="turn-badge" id="turnCounter">第 1 回合</div>
+</div>
+
+<div class="main-grid">
+  <div class="stage-wrap">
+    <div class="stage" id="stage">
+      <div class="stage-banner" id="stageBanner"></div>
+      <div class="duel-track" id="duelTrack" style="display:none;"></div>
+      <div class="arena-rows" id="arenaRows"></div>
+      <div class="float-layer" id="floatLayer"></div>
+    </div>
+
+    <div class="command-deck" id="commandDeck">
+      <div class="deck-header">
+        <div class="actor-title" id="actorTitle">準備中…</div>
+        <div class="hint-text" id="actionHint"></div>
+      </div>
+      <div class="action-tabs" id="actionTabs"></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </div>
+
+  <div class="sidebar">
+    <div class="side-box">
+      <div class="side-title">
+        <span>戰報紀錄</span>
+        <span style="font-size:11px; color:var(--text-dim); font-weight:400;" id="potionsLabel">金創丹 ×3</span>
+      </div>
+      <div class="log-list" id="logList"></div>
+    </div>
+
+    <div class="side-box">
+      <div class="side-title">核心循環速查</div>
+      <div class="guide-list">
+        <div><b>1. 看破意圖：</b>敵人頭頂顯示下動意圖；「？」可用<b>窺心劍</b>識破。</div>
+        <div><b>2. 見招拆招：</b>蓄力→打斷或架招；架招反擊→破防技；切後排→大悲救苦掌替擋；施毒→羅網掌打斷。</div>
+        <div><b>3. 破綻疊倍：</b>動搖滿進入<b>破綻</b>，每挨一擊倍率 +0.3x，留<b>地／天品</b>收割！</div>
+        <div><b>4. 乘勢＆陰陽震盪：</b>破綻或擊倒得<b>乘勢</b>；接力時<b>陽→陰</b>或<b>陰→陽</b>擊中破綻敵人，觸發<b>陰陽震盪</b>（內傷＋延後行動軸）。</div>
+        <div><b>5. 破陣＆逼降：</b>打崩<b>陣眼</b>直接破陣；全體破綻可<b>全隊圍攻</b>或<b>逼降談判</b>。</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+
+<script>
+// ============================================================
+//  核心狀態與資料定義（依 design/combat.md & bible/martial-arts.md）
+// ============================================================
+const state = {
+  mode: 'team', // 'team' | 'duel'
+  turnCount: 1,
+  speedMult: 1,
+  allyAutoAI: false,
+  potions: 3,
+  units: [],
+  activeUnitId: null,
+  selectedSkillId: null,
+  phase: 'IDLE', // 'PLAYER_TURN' | 'BATON_PASS' | 'ENEMY_TURN' | 'OVER'
+  momentum: {
+    active: false,
+    chainCount: 0,
+    lastElement: null, // 'yang' | 'yin' | null
+    lastSkillId: null,
+    targetId: null,
+    bonusDmgPct: 0,
+    duelDouble: false
+  },
+  duelDistance: 1, // 0: 貼身, 1: 中距, 2: 遠距
+  formationBroken: false,
+  usedUltimates: {},
+  pendingFinishEnemyId: null
+};
+
+const DIST_NAMES = ['貼身（拳掌指優勢）', '中距（刀劍腿優勢）', '遠距（槍棍暗器優勢）'];
+const DIST_SHORT = ['貼身', '中距', '遠距'];
+const WEAPON_BEST_DIST = {
+  '拳': 0, '掌': 0, '指': 0,
+  '刀': 1, '劍': 1, '腿': 1,
+  '槍': 2, '棍': 2, '暗器': 2
+};
+
+// 武學資料（取材自 bible/martial-arts.md）
+const SKILLS = {
+  // 主角（祁連・刀）
+  fengzi_dao: {
+    id: 'fengzi_dao', name: '烽子刀', tier: '黃', weapon: '刀', elem: 'outer',
+    mp: 0, momCost: 0, momGain: 26, power: 1.0, stagger: 26, range: 'melee',
+    tags: ['interrupt_charge'],
+    desc: '【純外功】普攻回氣勢；對蓄力敵人拆招成功，威力+25%並打斷蓄力。'
+  },
+  biancheng_dao: {
+    id: 'biancheng_dao', name: '邊城刀法', tier: '玄', weapon: '刀', elem: 'yang',
+    mp: 18, momCost: 20, momGain: 0, power: 1.45, stagger: 32, range: 'melee',
+    tags: ['counter_stance'],
+    desc: '陽剛二式；出招後自身帶反擊架勢，適合疊破綻倍率。'
+  },
+  hutian_bayue: {
+    id: 'hutian_bayue', name: '胡天八月', tier: '地', weapon: '刀', elem: 'yang',
+    mp: 30, momCost: 40, momGain: 0, power: 1.55, stagger: 24, range: 'front_aoe',
+    tags: ['break_finisher'],
+    desc: '陽剛三式；橫掃敵方全體前排，對破綻目標額外 +25% 傷。'
+  },
+  changhe_luori: {
+    id: 'changhe_luori', name: '長河落日', tier: '天', weapon: '刀', elem: 'yang',
+    mp: 48, momCost: 65, momGain: 0, power: 2.75, stagger: 45, range: 'melee',
+    oncePerBattle: true, tags: ['break_finisher', 'ignore_guard'],
+    desc: '鎮派絕式（每場一次）；無視格擋，破綻收割一擊定勝負！'
+  },
+
+  // 隊友甲（五台・拳掌）
+  fuhu_quan: {
+    id: 'fuhu_quan', name: '伏虎羅漢拳', tier: '黃', weapon: '拳', elem: 'yang',
+    mp: 0, momCost: 0, momGain: 26, power: 0.95, stagger: 24, range: 'melee',
+    tags: [],
+    desc: '陽剛普攻；穩紮穩打累積氣勢與動搖。'
+  },
+  dabei_zhang: {
+    id: 'dabei_zhang', name: '大悲救苦掌', tier: '玄', weapon: '掌', elem: 'yang',
+    mp: 16, momCost: 15, momGain: 10, power: 0.9, stagger: 20, range: 'self_guard_back',
+    tags: ['protect_back'],
+    desc: '陽剛二式；替後排隊友承傷減免 45%，敵人切後排時觸發「拆招成功」！'
+  },
+  jingang_numu: {
+    id: 'jingang_numu', name: '金剛怒目拳', tier: '地', weapon: '拳', elem: 'yang',
+    mp: 26, momCost: 35, momGain: 0, power: 1.75, stagger: 42, range: 'melee',
+    tags: ['break_guard', 'ignore_guard'],
+    desc: '陽剛三式；無視防禦與格擋，專破敵方「架招反擊」意圖！'
+  },
+
+  // 隊友乙（雲夢／琴心・陰柔後排）
+  kuixin_jian: {
+    id: 'kuixin_jian', name: '窺心劍', tier: '黃', weapon: '劍', elem: 'yin',
+    mp: 0, momCost: 0, momGain: 26, power: 0.9, stagger: 22, range: 'ranged',
+    tags: ['reveal'],
+    desc: '陰柔普攻（可打後排）；識破目標「？」隱藏意圖並揭露一項弱點！'
+  },
+  luowang_zhang: {
+    id: 'luowang_zhang', name: '羅網掌', tier: '黃', weapon: '掌', elem: 'yin',
+    mp: 15, momCost: 15, momGain: 0, power: 1.05, stagger: 32, range: 'ranged',
+    tags: ['interrupt_poison', 'root'],
+    desc: '陰柔二式（可打後排）；打斷「施毒／暗算」並定身 1 回合。'
+  },
+  boxian_zhi: {
+    id: 'boxian_zhi', name: '撥弦指', tier: '玄', weapon: '指', elem: 'yin',
+    mp: 20, momCost: 25, momGain: 0, power: 1.4, stagger: 34, range: 'ranged',
+    tags: ['pierce'],
+    desc: '陰柔二式；指風越過前排直擊後排，延後目標行動軸。'
+  },
+  chengxi_quan: {
+    id: 'chengxi_quan', name: '乘隙拳', tier: '地', weapon: '拳', elem: 'yin',
+    mp: 24, momCost: 35, momGain: 0, power: 1.55, stagger: 28, range: 'ranged',
+    tags: ['break_finisher'],
+    desc: '陰柔三式；對破綻目標威力 +45%，承接陽剛招式觸發「陰陽震盪」！'
+  },
+
+  // 決鬥專用武學（衡山＋邊塞雜學，涵蓋三段身位）
+  dianxing_zhi: {
+    id: 'dianxing_zhi', name: '點星指', tier: '黃', weapon: '指', elem: 'dynamic',
+    mp: 0, momCost: 0, momGain: 28, power: 1.0, stagger: 26, range: 'duel',
+    tags: ['interrupt_poison'],
+    desc: '【貼身優勢】隨心法陰陽屬性而變；累積氣勢，破敵方蓄勢。'
+  },
+  longtou_jian: {
+    id: 'longtou_jian', name: '隴頭劍', tier: '黃', weapon: '劍', elem: 'outer',
+    mp: 10, momCost: 15, momGain: 12, power: 1.25, stagger: 28, range: 'duel',
+    tags: ['break_guard', 'ignore_guard'],
+    desc: '【中距優勢・純外功】破架招反擊，命中高且穩疊動搖。'
+  },
+  baicao_qiang: {
+    id: 'baicao_qiang', name: '白草槍', tier: '玄', weapon: '槍', elem: 'yang',
+    mp: 16, momCost: 20, momGain: 0, power: 1.35, stagger: 38, range: 'duel',
+    tags: ['interrupt_charge'],
+    desc: '【遠距優勢・陽剛】遠距壓制，可打斷敵方「蓄力重斬」！'
+  },
+  feishuang_zhang: {
+    id: 'feishuang_zhang', name: '飛霜掌', tier: '地', weapon: '掌', elem: 'yin',
+    mp: 24, momCost: 35, momGain: 0, power: 1.65, stagger: 36, range: 'duel',
+    tags: ['freeze', 'break_finisher'],
+    desc: '【貼身優勢・陰柔】寒勁入體並延後行動軸；接陽招觸發陰陽震盪！'
+  },
+  duel_changhe: {
+    id: 'duel_changhe', name: '長河落日', tier: '天', weapon: '刀', elem: 'yang',
+    mp: 42, momCost: 60, momGain: 0, power: 2.65, stagger: 45, range: 'duel',
+    oncePerBattle: true, tags: ['break_finisher', 'ignore_guard'],
+    desc: '【中距優勢・陽剛絕式】每場一次，破綻高倍率一擊收割！'
+  }
+};
+
+// 敵人意圖類型
+const INTENTS = {
+  charge: { type: 'charge', label: '⚔️ 蓄力重劈', counterHint: '可用打斷技或架招拆招', dmgMult: 1.75 },
+  counter: { type: 'counter', label: '🛡️ 架招反擊', counterHint: '需用破防技（如金剛怒目拳）', dmgMult: 0.9 },
+  backdive: { type: 'backdive', label: '🗡️ 切後排', counterHint: '前排可用大悲救苦掌替擋', dmgMult: 1.35 },
+  poison: { type: 'poison', label: '☠️ 施放枯榮散', counterHint: '可用羅網掌先手打斷', dmgMult: 0.85 },
+  strike: { type: 'strike', label: '🪓 猛擊前排', counterHint: '一般攻勢', dmgMult: 1.05 }
+};
+
+// ============================================================
+//  初始化戰鬥
+// ============================================================
+function initBattle(mode) {
+  state.mode = mode;
+  state.turnCount = 1;
+  state.potions = 3;
+  state.selectedSkillId = null;
+  state.phase = 'IDLE';
+  state.formationBroken = false;
+  state.usedUltimates = {};
+  state.duelDistance = 1;
+  state.momentum = { active: false, chainCount: 0, lastElement: null, lastSkillId: null, targetId: null, bonusDmgPct: 0, duelDouble: false };
+
+  document.getElementById('btnModeTeam').classList.toggle('active', mode === 'team');
+  document.getElementById('btnModeDuel').classList.toggle('active', mode === 'duel');
+  document.getElementById('logList').innerHTML = '';
+  closeModal();
+
+  if (mode === 'team') {
+    state.units = [
+      makeUnit({
+        id: 'p1', name: '主角（刀客）', glyph: '刀', side: 'ally', row: 'front',
+        sect: '祁連宗', elem: 'yang', hp: 360, mp: 120, atk: 58, def: 26, spd: 106,
+        skills: ['fengzi_dao', 'biancheng_dao', 'hutian_bayue', 'changhe_luori']
+      }),
+      makeUnit({
+        id: 'p2', name: '護法僧（拳掌）', glyph: '禪', side: 'ally', row: 'front',
+        sect: '五台宗', elem: 'yang', hp: 420, mp: 110, atk: 52, def: 32, spd: 94,
+        skills: ['fuhu_quan', 'dabei_zhang', 'jingang_numu']
+      }),
+      makeUnit({
+        id: 'p3', name: '謀士（劍指）', glyph: '策', side: 'ally', row: 'back',
+        sect: '雲夢宗', elem: 'yin', hp: 280, mp: 140, atk: 54, def: 18, spd: 115,
+        skills: ['kuixin_jian', 'luowang_zhang', 'boxian_zhi', 'chengxi_quan']
+      }),
+      makeUnit({
+        id: 'e1', name: '綠林頭目', glyph: '魁', side: 'enemy', row: 'front', isEye: true,
+        sect: '綠林盟・陣眼', elem: 'yang', hp: 420, mp: 100, atk: 56, def: 24, spd: 98,
+        maxStagger: 100,
+        weaknesses: [{ key: '刀', revealed: true }, { key: '陰', revealed: false }],
+        intentCycle: [
+          { intent: 'charge', hidden: false },
+          { intent: 'counter', hidden: false },
+          { intent: 'backdive', hidden: true }
+        ]
+      }),
+      makeUnit({
+        id: 'e2', name: '綠林護衛', glyph: '盾', side: 'enemy', row: 'front',
+        sect: '綠林盟・前鋒', elem: 'yang', hp: 250, mp: 60, atk: 44, def: 22, spd: 88,
+        maxStagger: 70,
+        weaknesses: [{ key: '拳', revealed: true }, { key: '陽', revealed: false }],
+        intentCycle: [
+          { intent: 'counter', hidden: false },
+          { intent: 'strike', hidden: false }
+        ]
+      }),
+      makeUnit({
+        id: 'e3', name: '草澤毒師', glyph: '毒', side: 'enemy', row: 'back',
+        sect: '綠林盟・後援', elem: 'yin', hp: 210, mp: 90, atk: 46, def: 14, spd: 102,
+        maxStagger: 60,
+        weaknesses: [{ key: '指', revealed: true }, { key: '劍', revealed: false }],
+        intentCycle: [
+          { intent: 'poison', hidden: false },
+          { intent: 'backdive', hidden: false }
+        ]
+      })
+    ];
+    addLog('system', '【隊伍戰開戰】綠林盟結成「綠林車輪陣」！先看破敵方意圖、見招拆招，擊破陣眼可令全員陷入破綻。');
+  } else {
+    state.units = [
+      makeUnit({
+        id: 'p1', name: '主角（衡山行者）', glyph: '衡', side: 'ally', row: 'front',
+        sect: '衡山晦明功（可切陰陽）', elem: 'yang', hp: 380, mp: 130, atk: 60, def: 24, spd: 108,
+        skills: ['dianxing_zhi', 'longtou_jian', 'baicao_qiang', 'feishuang_zhang', 'duel_changhe']
+      }),
+      makeUnit({
+        id: 'e1', name: '邊塞刀客（成名境）', glyph: '煞', side: 'enemy', row: 'front',
+        sect: '成名境刀客・中距優勢', elem: 'yang', hp: 520, mp: 120, atk: 62, def: 26, spd: 100,
+        maxStagger: 100,
+        weaknesses: [{ key: '槍', revealed: true }, { key: '陰', revealed: false }],
+        intentCycle: [
+          { intent: 'charge', hidden: false },
+          { intent: 'counter', hidden: false },
+          { intent: 'charge', hidden: true }
+        ]
+      })
+    ];
+    addLog('system', '【決鬥開戰】一對一三段身位！目前為「中距」。運功可回內力並切換陽↔陰內力，打出破綻觸發二連招與陰陽震盪！');
+  }
+
+  // Assign initial intents
+  state.units.filter(u => u.side === 'enemy').forEach(e => rollEnemyIntent(e));
+
+  // Initial gauges (ally slightly ahead for snappy start)
+  state.units.forEach(u => {
+    u.gauge = u.side === 'ally' ? 500 + u.spd * 2 : 380 + u.spd * 2;
+  });
+
+  state.activeUnitId = null;
+  advanceTurn();
+}
+
+function makeUnit(cfg) {
+  return {
+    ...cfg,
+    maxHp: cfg.hp,
+    maxMp: cfg.mp,
+    momentum: 25, // 開戰初始少量氣勢（模擬關山吐納法）
+    stagger: 0,
+    maxStagger: cfg.maxStagger || 100,
+    broken: false,
+    breakMult: 1.0,
+    breakTurns: 0,
+    guarding: false,
+    guardingBack: false,
+    counterBuff: false,
+    shield: 0,
+    statuses: [], // { name, turns, type }
+    intentIdx: 0,
+    currentIntent: null,
+    intentRevealed: false,
+    gauge: 0,
+    alive: true
+  };
+}
+
+function rollEnemyIntent(enemy) {
+  const spec = enemy.intentCycle[enemy.intentIdx % enemy.intentCycle.length];
+  enemy.intentIdx++;
+  enemy.currentIntent = INTENTS[spec.intent];
+  enemy.intentRevealed = !spec.hidden;
+}
+
+// ============================================================
+//  行動順序軸引擎
+// ============================================================
+function getUpcomingTimeline(count = 8) {
+  const alive = state.units.filter(u => u.alive);
+  if (!alive.length) return [];
+  const sim = alive.map(u => ({
+    id: u.id, name: u.name, side: u.side, spd: u.spd, gauge: u.gauge
+  }));
+  const list = [];
+
+  if (state.momentum.active && state.activeUnitId) {
+    const cur = getUnit(state.activeUnitId);
+    if (cur && cur.alive) {
+      list.push({ id: cur.id, name: cur.name + '（乘勢）', side: cur.side, isMomentum: true });
+    }
+  }
+
+  while (list.length < count) {
+    let best = null;
+    let minTicks = Infinity;
+    for (const s of sim) {
+      const rem = Math.max(0, 1000 - s.gauge);
+      const ticks = rem / Math.max(20, s.spd);
+      if (ticks < minTicks) { minTicks = ticks; best = s; }
+    }
+    for (const s of sim) s.gauge += s.spd * minTicks;
+    list.push({ id: best.id, name: best.name, side: best.side, isMomentum: false });
+    best.gauge -= 1000;
+  }
+  return list;
+}
+
+function advanceTurn() {
+  if (checkBattleEnd()) return;
+
+  // Tick until next unit reaches 1000
+  const alive = state.units.filter(u => u.alive);
+  let next = null;
+  let minTicks = Infinity;
+  for (const u of alive) {
+    const rem = Math.max(0, 1000 - u.gauge);
+    const ticks = rem / Math.max(20, u.spd);
+    if (ticks < minTicks) { minTicks = ticks; next = u; }
+  }
+  for (const u of alive) u.gauge += u.spd * minTicks;
+  next.gauge -= 1000;
+
+  startUnitTurn(next);
+}
+
+function startUnitTurn(unit) {
+  state.activeUnitId = unit.id;
+  state.selectedSkillId = null;
+
+  // Reset per-turn defensive stances
+  unit.guarding = false;
+  unit.guardingBack = false;
+  unit.counterBuff = false;
+
+  // Check stun before ticking down 1-turn statuses
+  const stunned = unit.statuses.find(s => s.name === '凍結' || s.name === '定身打斷');
+
+  // Start-of-turn DoTs & statuses
+  if (unit.statuses.length) {
+    const nextStatuses = [];
+    for (const st of unit.statuses) {
+      if (st.name === '中毒') {
+        const dmg = Math.round(unit.maxHp * 0.06);
+        unit.hp = Math.max(1, unit.hp - dmg);
+        spawnFloat(unit.id, `毒 -${dmg}`, '#c98cf5');
+        addLog('enemy', `${unit.name} 毒發，損失 ${dmg} 點氣血。`);
+      }
+      if (st.name === '內傷') {
+        const mpLoss = 10;
+        unit.mp = Math.max(0, unit.mp - mpLoss);
+      }
+      st.turns--;
+      if (st.turns > 0) nextStatuses.push(st);
+    }
+    unit.statuses = nextStatuses;
+  }
+
+  // Passive slight MP regen
+  const mpGain = unit.statuses.some(s => s.name === '內傷') ? 4 : 10;
+  unit.mp = Math.min(unit.maxMp, unit.mp + mpGain);
+
+  if (unit.id === 'p1') state.turnCount++;
+
+  // If enemy was broken, recover from break after skipping 1 turn!
+  if (unit.side === 'enemy' && unit.broken) {
+    unit.breakTurns--;
+    if (unit.breakTurns <= 0) {
+      unit.broken = false;
+      unit.stagger = 0;
+      unit.breakMult = 1.0;
+      addLog('system', `${unit.name} 從「破綻」中重整架勢，但本回合錯失出手機會。`);
+      spawnFloat(unit.id, '重整架勢', '#d8ccb8');
+      rollEnemyIntent(unit);
+      renderAll();
+      setTimeout(() => advanceTurn(), delay(650));
+      return;
+    }
+  }
+
+  // Apply stun skip
+  if (stunned) {
+    addLog('counter', `${unit.name} 因「${stunned.name}」無法行動！`);
+    spawnFloat(unit.id, stunned.name, '#8ec8f2');
+    renderAll();
+    setTimeout(() => advanceTurn(), delay(650));
+    return;
+  }
+
+  if (unit.side === 'ally') {
+    state.phase = 'PLAYER_TURN';
+    renderAll();
+    if (state.allyAutoAI && unit.id !== 'p1') {
+      setTimeout(() => runAllyAI(unit), delay(500));
+    }
+  } else {
+    state.phase = 'ENEMY_TURN';
+    renderAll();
+    setTimeout(() => executeEnemyTurn(unit), delay(650));
+  }
+}
+
+// ============================================================
+//  玩家操作與核心循環（拆招、破綻、乘勢、陰陽震盪）
+// ============================================================
+function selectSkill(skillId) {
+  if (state.phase !== 'PLAYER_TURN') return;
+  const actor = getUnit(state.activeUnitId);
+  const skill = SKILLS[skillId];
+  if (!canUseSkill(actor, skill)) return;
+
+  state.selectedSkillId = skillId;
+
+  // Self-buff or front AoE executes directly or lets you click
+  if (skill.range === 'self_guard_back') {
+    executeSkill(actor, skill, null);
+    return;
+  }
+  if (skill.range === 'front_aoe') {
+    executeSkill(actor, skill, null);
+    return;
+  }
+  const validTargets = state.units.filter(u => u.side === 'enemy' && isValidTarget(actor, skill, u));
+  if (validTargets.length === 1) {
+    executeSkill(actor, skill, validTargets[0]);
+    return;
+  }
+
+  renderAll();
+}
+
+function onUnitClick(unitId) {
+  const target = getUnit(unitId);
+  if (!target || !target.alive) return;
+
+  // Baton pass selection
+  if (state.phase === 'BATON_PASS' && target.side === 'ally') {
+    passBatonTo(target);
+    return;
+  }
+
+  // Target selection for a skill
+  if (state.phase === 'PLAYER_TURN' && state.selectedSkillId && target.side === 'enemy') {
+    const actor = getUnit(state.activeUnitId);
+    const skill = SKILLS[state.selectedSkillId];
+    if (!isValidTarget(actor, skill, target)) return;
+    executeSkill(actor, skill, target);
+  }
+}
+
+function isValidTarget(actor, skill, enemy) {
+  if (!enemy.alive || enemy.side !== 'enemy') return false;
+  if (state.mode === 'duel') return true;
+  if (skill.range === 'ranged' || skill.range === 'front_aoe') return true;
+  // Melee can only hit front row unless front row is empty
+  const hasFront = state.units.some(u => u.side === 'enemy' && u.alive && u.row === 'front');
+  return !hasFront || enemy.row === 'front';
+}
+
+function getEffectiveMpCost(skill) {
+  if (state.momentum.active && state.momentum.duelDouble) {
+    return Math.floor(skill.mp * 0.5);
+  }
+  return skill.mp;
+}
+
+function canUseSkill(actor, skill) {
+  if (skill.oncePerBattle && state.usedUltimates[actor.id + '_' + skill.id]) return false;
+  if (actor.mp < getEffectiveMpCost(skill)) return false;
+  if (actor.momentum < skill.momCost) return false;
+  return true;
+}
+
+function executeSkill(actor, skill, primaryTarget) {
+  const mpCost = getEffectiveMpCost(skill);
+  actor.mp = Math.max(0, actor.mp - mpCost);
+  actor.momentum = Math.min(100, Math.max(0, actor.momentum - skill.momCost + skill.momGain));
+  if (skill.oncePerBattle) state.usedUltimates[actor.id + '_' + skill.id] = true;
+
+  // Animate lunge
+  animateCard(actor.id, 'lunge-right');
+
+  // Self guard back-row skill
+  if (skill.range === 'self_guard_back') {
+    actor.guardingBack = true;
+    actor.guarding = true;
+    spawnFloat(actor.id, '護衛後排！', '#9be3a8');
+    addLog('counter', `${actor.name} 施展【${skill.name}】，橫身護住後排隊友，準備拆解切後排攻勢！`);
+    finishPlayerAction(actor, false);
+    return;
+  }
+
+  // Counter stance bonus on Biancheng Dao
+  if (skill.tags.includes('counter_stance')) {
+    actor.counterBuff = true;
+  }
+
+  // Resolve element
+  const skillElem = skill.elem === 'dynamic' ? actor.elem : skill.elem;
+
+  // Collect targets
+  let targets = [];
+  if (skill.range === 'front_aoe') {
+    const fronts = state.units.filter(u => u.side === 'enemy' && u.alive && u.row === 'front');
+    targets = fronts.length ? fronts : state.units.filter(u => u.side === 'enemy' && u.alive);
+  } else {
+    targets = [primaryTarget];
+  }
+
+  let triggeredMomentum = false;
+  let momentumTargetId = null;
+
+  for (const target of targets) {
+    let mult = skill.power;
+    let staggerGain = skill.stagger;
+    let notes = [];
+
+    // 1. Duel distance check
+    if (state.mode === 'duel' && WEAPON_BEST_DIST[skill.weapon] !== undefined) {
+      if (WEAPON_BEST_DIST[skill.weapon] === state.duelDistance) {
+        mult *= 1.15;
+        notes.push('優勢身位');
+      } else {
+        mult *= 0.72;
+        notes.push('非優勢身位 -28%');
+      }
+    }
+
+    // 2. Duel double-strike momentum bonus
+    if (state.momentum.active && state.momentum.duelDouble) {
+      mult *= 1.3;
+      notes.push('乘勢二連 +30%');
+    } else if (state.momentum.active && state.momentum.bonusDmgPct > 0) {
+      mult *= (1 + state.momentum.bonusDmgPct / 100);
+      notes.push(`接力增傷 +${state.momentum.bonusDmgPct}%`);
+    }
+
+    // 3. Reveal skill (窺心劍)
+    if (skill.tags.includes('reveal')) {
+      if (!target.intentRevealed) {
+        target.intentRevealed = true;
+        notes.push('識破意圖');
+        spawnFloat(target.id, '看破意圖！', '#8ec8f2');
+      }
+      const hiddenWeak = target.weaknesses.find(w => !w.revealed);
+      if (hiddenWeak) {
+        hiddenWeak.revealed = true;
+        notes.push(`揭露弱點[${hiddenWeak.key}]`);
+      }
+    }
+
+    // 4. 見招拆招判定！
+    let countered = false;
+    if (target.currentIntent) {
+      if (target.currentIntent.type === 'charge' && skill.tags.includes('interrupt_charge')) {
+        countered = true;
+        mult *= 1.25;
+        staggerGain += 32;
+        target.currentIntent = INTENTS.strike;
+        target.intentRevealed = true;
+        actor.momentum = Math.min(100, actor.momentum + 22);
+        notes.push('拆招成功（打斷蓄力）');
+        flashBanner('見招拆招・打斷蓄力！', `${actor.name} 以「${skill.name}」破去蓄力，氣勢大漲！`);
+      } else if (target.currentIntent.type === 'counter' && skill.tags.includes('break_guard')) {
+        countered = true;
+        mult *= 1.3;
+        staggerGain += 35;
+        target.currentIntent = INTENTS.strike;
+        target.intentRevealed = true;
+        actor.momentum = Math.min(100, actor.momentum + 22);
+        notes.push('拆招成功（破除架招）');
+        flashBanner('見招拆招・一力破法！', `${actor.name} 以「${skill.name}」震碎架招反擊！`);
+      } else if (target.currentIntent.type === 'poison' && skill.tags.includes('interrupt_poison')) {
+        countered = true;
+        staggerGain += 35;
+        target.currentIntent = INTENTS.strike;
+        target.intentRevealed = true;
+        target.statuses.push({ name: '定身打斷', turns: 1, type: 'debuff' });
+        actor.momentum = Math.min(100, actor.momentum + 20);
+        notes.push('拆招成功（斷毒定身）');
+        flashBanner('見招拆招・截斷毒招！', `${actor.name} 以「${skill.name}」打斷施毒！`);
+      }
+    }
+
+    // If enemy is in counter stance and skill does NOT ignore guard -> enemy counters!
+    let enemyCounterTriggered = false;
+    if (!countered && target.currentIntent && target.currentIntent.type === 'counter' && !skill.tags.includes('ignore_guard')) {
+      mult *= 0.55;
+      staggerGain = Math.round(staggerGain * 0.4);
+      notes.push('遭架招格擋');
+      enemyCounterTriggered = true;
+    }
+
+    // 5. 弱點命中判定
+    let hitWeak = false;
+    for (const w of target.weaknesses) {
+      if (w.key === skill.weapon || (w.key === '陽' && skillElem === 'yang') || (w.key === '陰' && skillElem === 'yin')) {
+        w.revealed = true;
+        hitWeak = true;
+      }
+    }
+    if (hitWeak) {
+      mult *= 1.25;
+      staggerGain += 22;
+      actor.momentum = Math.min(100, actor.momentum + 12);
+      notes.push('命中弱點');
+    }
+
+    // 6. 陣法減免（綠林車輪陣：陣眼存活且未破綻時）
+    const formationActive = isFormationActive();
+    if (formationActive) {
+      mult *= 0.8;
+      staggerGain = Math.round(staggerGain * 0.75);
+    }
+
+    // 7. 破綻倍率疊加！
+    const wasBroken = target.broken;
+    if (wasBroken) {
+      if (skill.tags.includes('break_finisher')) {
+        mult *= 1.35;
+        notes.push('破綻收割');
+      }
+      mult *= target.breakMult;
+      target.breakMult = +(target.breakMult + 0.3).toFixed(1);
+    }
+
+    // 8. 陰陽震盪判定！（同一次乘勢連鎖中，陽↔陰交替打中同一破綻目標）
+    let yinyangTriggered = false;
+    if (
+      state.momentum.active &&
+      wasBroken &&
+      state.momentum.targetId === target.id &&
+      state.momentum.lastElement &&
+      skillElem !== 'outer' &&
+      skillElem !== state.momentum.lastElement
+    ) {
+      yinyangTriggered = true;
+      mult *= 1.35;
+      target.gauge -= 360; // 延後行動軸！
+      target.statuses.push({ name: '內傷', turns: 2, type: 'debuff' });
+      notes.push('⚡ 陰陽震盪（內傷＋延後）');
+      flashBanner('⚡ 陰陽震盪！', '一陽一陰激盪破綻，追加內傷並大幅延後敵方行動軸！');
+      addLog('yinyang', `⚡ 觸發【陰陽震盪】！${actor.name} 以${skillElem === 'yang' ? '陽剛' : '陰柔'}勁力接續前招，震傷 ${target.name} 經脈並將其行動軸大幅延後！`);
+    }
+
+    // Pushback on Boxian Zhi / Feishuang
+    if (skill.tags.includes('pierce') || skill.tags.includes('freeze')) {
+      target.gauge -= 180;
+    }
+
+    // Compute final damage
+    const raw = (actor.atk * 1.65 - (skill.tags.includes('ignore_guard') ? target.def * 0.2 : target.def * 0.65)) * mult;
+    const dmg = Math.max(12, Math.round(raw * (0.96 + Math.random() * 0.08)));
+
+    target.hp = Math.max(0, target.hp - dmg);
+    animateCard(target.id, 'shake');
+    spawnFloat(target.id, `${hitWeak || wasBroken ? '★ ' : ''}-${dmg}`, yinyangTriggered ? '#e0b3ff' : (wasBroken ? '#ff8b7d' : '#ffd891'));
+
+    addLog(
+      countered ? 'counter' : (wasBroken ? 'break' : 'normal'),
+      `${actor.name} 使出【${skill.name}】擊中 ${target.name}，造成 ${dmg} 點傷害${notes.length ? `（${notes.join('・')}）` : ''}。`
+    );
+
+    // Stagger & Break check
+    if (!target.broken && target.hp > 0) {
+      target.stagger = Math.min(target.maxStagger, target.stagger + staggerGain);
+      if (target.stagger >= target.maxStagger) {
+        triggerBreak(target, actor);
+        triggeredMomentum = true;
+        momentumTargetId = target.id;
+      }
+    }
+
+    // Defeated enemy check
+    if (target.hp <= 0) {
+      target.alive = false;
+      triggeredMomentum = true;
+      momentumTargetId = target.id;
+      addLog('break', `${target.name} 氣血歸零倒下！`);
+      handleRowPromotion();
+      if (target.isEye && !state.formationBroken) {
+        shatterFormation();
+      }
+    } else if (enemyCounterTriggered) {
+      // Enemy counterattack!
+      const cDmg = Math.max(10, Math.round(target.atk * 0.85 - actor.def * 0.5));
+      actor.hp = Math.max(1, actor.hp - cDmg);
+      animateCard(actor.id, 'shake');
+      spawnFloat(actor.id, `反擊 -${cDmg}`, '#ff7a6e');
+      addLog('enemy', `${target.name} 架招反擊，反震 ${actor.name} ${cDmg} 點傷害！`);
+    }
+  }
+
+  // Record last element for Yin-Yang resonance
+  if (skillElem !== 'outer') {
+    state.momentum.lastElement = skillElem;
+  }
+  state.momentum.lastSkillId = skill.id;
+  if (primaryTarget) state.momentum.targetId = primaryTarget.id;
+
+  finishPlayerAction(actor, triggeredMomentum, momentumTargetId);
+}
+
+function triggerBreak(target, actor) {
+  target.broken = true;
+  target.breakMult = 1.3;
+  target.breakTurns = 1;
+  target.currentIntent = null;
+  spawnFloat(target.id, '破綻！1.3x', '#ff6e61');
+  addLog('break', `💥 ${actor.name} 打出【破綻】！${target.name} 防禦崩潰（目前倍率 1.3x，每次受擊再 +0.3x）！`);
+  flashBanner('打出破綻！', `${target.name} 露出破綻，獲得【乘勢】額外行動！`);
+
+  // If this was the formation eye, shatter the formation!
+  if (target.isEye && !state.formationBroken) {
+    shatterFormation();
+  }
+}
+
+function isFormationActive() {
+  if (state.mode !== 'team' || state.formationBroken) return false;
+  const eye = state.units.find(u => u.isEye && u.alive && !u.broken);
+  const others = state.units.filter(u => u.side === 'enemy' && u.alive && !u.isEye);
+  return Boolean(eye && others.length > 0);
+}
+
+function shatterFormation() {
+  state.formationBroken = true;
+  addLog('break', '🔥 陣眼崩潰！【綠林車輪陣】大破，敵方全員陷入破綻！');
+  flashBanner('陣破！車輪陣瓦解！', '敵方全員陷入破綻，可發動【全隊圍攻】或【逼降談判】！');
+  state.units.filter(u => u.side === 'enemy' && u.alive && !u.broken).forEach(e => {
+    e.broken = true;
+    e.stagger = e.maxStagger;
+    e.breakMult = 1.3;
+    e.breakTurns = 1;
+    e.currentIntent = null;
+  });
+}
+
+function handleRowPromotion() {
+  if (state.mode !== 'team') return;
+  const enemyFront = state.units.some(u => u.side === 'enemy' && u.alive && u.row === 'front');
+  if (!enemyFront) {
+    const backEnemies = state.units.filter(u => u.side === 'enemy' && u.alive && u.row === 'back');
+    if (backEnemies.length) {
+      backEnemies.forEach(e => e.row = 'front');
+      addLog('system', '敵方前排全倒，後排自動補上前排！');
+    }
+  }
+}
+
+function finishPlayerAction(actor, triggeredMomentum, momentumTargetId) {
+  state.selectedSkillId = null;
+
+  if (checkBattleEnd()) {
+    renderAll();
+    return;
+  }
+
+  // Handle 乘勢 (Momentum extra action) — cap chain at 2 to keep flow balanced
+  if (triggeredMomentum && state.momentum.chainCount < 2) {
+    state.momentum.active = true;
+    state.momentum.chainCount++;
+    state.momentum.bonusDmgPct = 15 * state.momentum.chainCount;
+    if (momentumTargetId) state.momentum.targetId = momentumTargetId;
+
+    if (state.mode === 'duel') {
+      state.momentum.duelDouble = true;
+      addLog('system', `⚡ 【乘勢・二連招】${actor.name} 乘勢再動！下一招內力減半、威力 +30%！`);
+      state.phase = 'PLAYER_TURN';
+      renderAll();
+      return;
+    } else {
+      const aliveAllies = state.units.filter(u => u.side === 'ally' && u.alive);
+      if (aliveAllies.length > 1) {
+        state.phase = 'BATON_PASS';
+        addLog('system', `⚡ 【乘勢接力】可由 ${actor.name} 自己追擊，或點擊任一隊友「交棒」傳遞 +${state.momentum.bonusDmgPct}% 增傷（陽↔陰交替可觸發陰陽震盪）！`);
+        renderAll();
+        return;
+      } else {
+        state.phase = 'PLAYER_TURN';
+        renderAll();
+        return;
+      }
+    }
+  }
+
+  // Otherwise end momentum chain and move to next actor on timeline
+  state.momentum = { active: false, chainCount: 0, lastElement: null, lastSkillId: null, targetId: null, bonusDmgPct: 0, duelDouble: false };
+  renderAll();
+  setTimeout(() => advanceTurn(), delay(420));
+}
+
+function passBatonTo(ally) {
+  state.activeUnitId = ally.id;
+  state.phase = 'PLAYER_TURN';
+  state.selectedSkillId = null;
+  ally.momentum = Math.min(100, ally.momentum + 15);
+  spawnFloat(ally.id, '接招！氣勢+15', '#ffe399');
+  addLog('system', `🤝 乘勢交棒給 ${ally.name}！承接 +${state.momentum.bonusDmgPct}% 增傷與氣勢。`);
+  renderAll();
+}
+
+// ============================================================
+//  其他標準行動：架招、運功、換位、用藥、全隊圍攻、逼降
+// ============================================================
+function doGuard() {
+  if (state.phase !== 'PLAYER_TURN') return;
+  const actor = getUnit(state.activeUnitId);
+  actor.guarding = true;
+  actor.momentum = Math.min(100, actor.momentum + 20);
+  spawnFloat(actor.id, '架招防禦', '#9be3a8');
+  addLog('counter', `${actor.name} 擺出【架招】姿態，減傷 50% 並累積 20 氣勢；若擋下蓄力重擊將反震拆招！`);
+  finishPlayerAction(actor, false);
+}
+
+function doMeditate() {
+  if (state.phase !== 'PLAYER_TURN') return;
+  const actor = getUnit(state.activeUnitId);
+  const gain = 38;
+  actor.mp = Math.min(actor.maxMp, actor.mp + gain);
+  let msg = `${actor.name} 靜氣【運功】，恢復 ${gain} 點內力。`;
+  if (state.mode === 'duel') {
+    actor.elem = actor.elem === 'yang' ? 'yin' : 'yang';
+    msg += ` 晦明功流轉，內力切換為【${actor.elem === 'yang' ? '陽剛' : '陰柔'}】！`;
+    spawnFloat(actor.id, `切為${actor.elem === 'yang' ? '陽' : '陰'}・內力+${gain}`, actor.elem === 'yang' ? '#f5a06c' : '#8ec8f2');
+  } else {
+    spawnFloat(actor.id, `內力 +${gain}`, '#8ec8f2');
+  }
+  addLog('system', msg);
+  finishPlayerAction(actor, false);
+}
+
+function doSwapRow() {
+  if (state.phase !== 'PLAYER_TURN') return;
+  const actor = getUnit(state.activeUnitId);
+  actor.row = actor.row === 'front' ? 'back' : 'front';
+  spawnFloat(actor.id, `移至${actor.row === 'front' ? '前排' : '後排'}`, '#e5d4b3');
+  addLog('system', `${actor.name} 輕功換位，移至【${actor.row === 'front' ? '前排' : '後排'}】。`);
+  finishPlayerAction(actor, false);
+}
+
+function doDuelMove(delta) {
+  if (state.phase !== 'PLAYER_TURN') return;
+  const nextDist = Math.max(0, Math.min(2, state.duelDistance + delta));
+  if (nextDist === state.duelDistance) return;
+  const actor = getUnit(state.activeUnitId);
+  state.duelDistance = nextDist;
+  spawnFloat(actor.id, `身位：${DIST_SHORT[nextDist]}`, '#ffe399');
+  addLog('system', `${actor.name} 變換步法，雙方拉至【${DIST_NAMES[nextDist]}】。`);
+  finishPlayerAction(actor, false);
+}
+
+function doPotion() {
+  if (state.phase !== 'PLAYER_TURN' || state.potions <= 0) return;
+  const actor = getUnit(state.activeUnitId);
+  state.potions--;
+  const hpGain = 130;
+  const mpGain = 22;
+  actor.hp = Math.min(actor.maxHp, actor.hp + hpGain);
+  actor.mp = Math.min(actor.maxMp, actor.mp + mpGain);
+  actor.shield = 45;
+  spawnFloat(actor.id, `氣血+${hpGain} 護盾`, '#9be3a8');
+  addLog('system', `${actor.name} 服下【金創丹】，恢復 ${hpGain} 氣血、${mpGain} 內力並獲 45 點護盾。`);
+  finishPlayerAction(actor, false);
+}
+
+function canAllOutAttack() {
+  const enemies = state.units.filter(u => u.side === 'enemy' && u.alive);
+  return enemies.length > 0 && enemies.every(e => e.broken);
+}
+
+function doAllOutAttack() {
+  if (!canAllOutAttack() || state.phase !== 'PLAYER_TURN') return;
+  const allies = state.units.filter(u => u.side === 'ally' && u.alive);
+  const enemies = state.units.filter(u => u.side === 'enemy' && u.alive);
+  flashBanner('全隊圍攻！', '趁敵軍全體破綻，合圍齊發！');
+  addLog('yinyang', '🔥 【全隊圍攻】我方全體齊上，對破綻中的敵軍發動總攻！');
+
+  const totalAtk = allies.reduce((s, a) => s + a.atk, 0);
+  enemies.forEach(e => {
+    const dmg = Math.round(totalAtk * 1.15 * e.breakMult);
+    e.hp = Math.max(0, e.hp - dmg);
+    animateCard(e.id, 'shake');
+    spawnFloat(e.id, `圍攻 -${dmg}`, '#ffe399');
+    if (e.hp <= 0) e.alive = false;
+  });
+
+  state.momentum = { active: false, chainCount: 0, lastElement: null, lastSkillId: null, targetId: null, bonusDmgPct: 0, duelDouble: false };
+  renderAll();
+  if (!checkBattleEnd()) {
+    setTimeout(() => advanceTurn(), delay(850));
+  }
+}
+
+function openNegotiateModal() {
+  const enemies = state.units.filter(u => u.side === 'enemy' && u.alive);
+  if (!enemies.length) return;
+  showModal(`
+    <h2>逼降談判（留活口）</h2>
+    <p>敵方陣腳大亂，已無再戰之力。依《戰鬥系統》第 10 節，你可選擇處置方式（將影響情報、銀兩、恩仇與暴露值）：</p>
+    <div class="modal-actions">
+      <button class="modal-btn" onclick="resolveNegotiate('interrogate')">
+        🔍 逼問情報後放走
+        <small>獲得幕後主使線索（info_），對方欠一份人情，但可能外洩你的武功路數。</small>
+      </button>
+      <button class="modal-btn" onclick="resolveNegotiate('extort')">
+        💰 索要財物並逼其求饒
+        <small>繳獲銀兩 18 貫與丹藥，江湖聲望微幅偏向「狠／詭」。</small>
+      </button>
+      <button class="modal-btn" onclick="resolveNegotiate('release')">
+        🕊️ 直接放走（不結死仇）
+        <small>綠林盟記你一份恩（en_），五台戒律無損。</small>
+      </button>
+      <button class="modal-btn" onclick="closeModal()">
+        ↩ 返回戰鬥
+        <small>繼續動手，分出勝負。</small>
+      </button>
+    </div>
+  `);
+}
+
+function resolveNegotiate(choice) {
+  closeModal();
+  const labels = {
+    interrogate: '你逼問出這夥人是受幕後黑手差遣（獲得情報線索），隨後放他們離去。',
+    extort: '敵人磕頭求饒，交出 18 貫盤纏與兩瓶傷藥後狼狽逃竄。',
+    release: '你收刀放人，綠林頭目抱拳記下這份人情，率眾退去。'
+  };
+  state.units.filter(u => u.side === 'enemy').forEach(e => e.alive = false);
+  state.phase = 'OVER';
+  addLog('system', '【逼降成功】' + labels[choice]);
+  renderAll();
+  showModal(`
+    <h2>不戰而屈人之兵</h2>
+    <p>${labels[choice]}</p>
+    <div class="modal-actions">
+      <button class="modal-btn" onclick="initBattle('${state.mode}')">↺ 再打一場</button>
+      <button class="modal-btn" onclick="initBattle('${state.mode === 'team' ? 'duel' : 'team'}')">⇄ 切換至${state.mode === 'team' ? '決鬥（三段身位）' : '隊伍戰（3v3 前後排）'}</button>
+    </div>
+  `);
+}
+
+// ============================================================
+//  敵方 AI 與我方自動 AI
+// ============================================================
+function executeEnemyTurn(enemy) {
+  if (!enemy.alive) { advanceTurn(); return; }
+  const intent = enemy.currentIntent || INTENTS.strike;
+  const aliveAllies = state.units.filter(u => u.side === 'ally' && u.alive);
+  if (!aliveAllies.length) { checkBattleEnd(); return; }
+
+  // In duel mode, enemy adjusts distance toward 中距 if not there occasionally
+  if (state.mode === 'duel' && state.duelDistance !== 1 && Math.random() < 0.45) {
+    state.duelDistance = 1;
+    spawnFloat(enemy.id, '拉回中距！', '#ffb382');
+    addLog('enemy', `${enemy.name} 步法一錯，將身位拉回自己擅長的【中距】！`);
+  }
+
+  animateCard(enemy.id, 'lunge-left');
+
+  // Pick target according to intent
+  let target = null;
+  const frontAllies = aliveAllies.filter(a => a.row === 'front');
+  const backAllies = aliveAllies.filter(a => a.row === 'back');
+
+  if (intent.type === 'backdive' && backAllies.length) {
+    // Check if any front ally is guarding back row (大悲救苦掌)
+    const guardian = frontAllies.find(a => a.guardingBack);
+    if (guardian) {
+      target = guardian;
+      enemy.stagger = Math.min(enemy.maxStagger, enemy.stagger + 36);
+      guardian.momentum = Math.min(100, guardian.momentum + 24);
+      flashBanner('見招拆招・替擋成功！', `${guardian.name} 以「大悲救苦掌」攔截切後排，敵人大幅動搖！`);
+      addLog('counter', `🛡️ ${guardian.name} 挺身替後排擋下 ${enemy.name} 的突襲，拆招成功！`);
+      if (enemy.stagger >= enemy.maxStagger) triggerBreak(enemy, guardian);
+    } else {
+      target = backAllies[0];
+    }
+  } else {
+    target = frontAllies.length ? frontAllies[Math.floor(Math.random() * frontAllies.length)] : aliveAllies[0];
+  }
+
+  // Compute damage
+  let mult = intent.dmgMult;
+  if (intent.type === 'counter') {
+    addLog('enemy', `${enemy.name} 保持【架招反擊】戒備，並順勢試探一擊！`);
+  }
+
+  let dmg = Math.max(10, Math.round((enemy.atk * 1.45 - target.def * 0.55) * mult));
+
+  // If target is guarding
+  if (target.guarding) {
+    dmg = Math.round(dmg * 0.48);
+    if (intent.type === 'charge') {
+      enemy.stagger = Math.min(enemy.maxStagger, enemy.stagger + 34);
+      target.momentum = Math.min(100, target.momentum + 22);
+      flashBanner('架招卸力・反震動搖！', `${target.name} 穩穩架住蓄力重劈！`);
+      addLog('counter', `🛡️ ${target.name} 以【架招】硬卸 ${enemy.name} 蓄力重劈，反震敵人動搖 +34！`);
+      if (enemy.stagger >= enemy.maxStagger) triggerBreak(enemy, target);
+    }
+  }
+
+  // Absorb shield
+  if (target.shield > 0) {
+    const absorbed = Math.min(target.shield, dmg);
+    target.shield -= absorbed;
+    dmg -= absorbed;
+  }
+
+  target.hp = Math.max(0, target.hp - dmg);
+  animateCard(target.id, 'shake');
+  spawnFloat(target.id, `-${dmg}`, '#ff7a6e');
+
+  if (intent.type === 'poison') {
+    target.statuses.push({ name: '中毒', turns: 2, type: 'debuff' });
+    addLog('enemy', `${enemy.name} 施放【枯榮散】，${target.name} 受傷 ${dmg} 並陷入中毒！`);
+  } else {
+    addLog('enemy', `${enemy.name} 發動【${intent.label.replace(/^.\s/, '')}】，擊中 ${target.name} 造成 ${dmg} 點傷害。`);
+  }
+
+  // Biancheng Dao counterattack!
+  if (target.counterBuff && target.hp > 0 && enemy.alive) {
+    const rDmg = Math.round(target.atk * 0.95);
+    enemy.hp = Math.max(0, enemy.hp - rDmg);
+    enemy.stagger = Math.min(enemy.maxStagger, enemy.stagger + 18);
+    spawnFloat(enemy.id, `反斬 -${rDmg}`, '#ffd891');
+    addLog('counter', `⚔️ ${target.name} 觸發【邊城刀法】反擊，回斬 ${enemy.name} ${rDmg} 點傷害！`);
+    if (enemy.hp <= 0) {
+      enemy.alive = false;
+      handleRowPromotion();
+      if (enemy.isEye && !state.formationBroken) shatterFormation();
+    } else if (!enemy.broken && enemy.stagger >= enemy.maxStagger) {
+      triggerBreak(enemy, target);
+    }
+  }
+
+  if (target.hp <= 0) {
+    target.alive = false;
+    addLog('enemy', `${target.name} 重傷倒下！`);
+  }
+
+  if (enemy.alive && !enemy.broken) {
+    rollEnemyIntent(enemy);
+  }
+
+  renderAll();
+  if (!checkBattleEnd()) {
+    setTimeout(() => advanceTurn(), delay(600));
+  }
+}
+
+function runAllyAI(actor) {
+  const enemies = state.units.filter(u => u.side === 'enemy' && u.alive);
+  if (!enemies.length) return;
+  // Simple smart AI: prioritize counter skills or broken finisher
+  for (const sid of actor.skills) {
+    const sk = SKILLS[sid];
+    if (!canUseSkill(actor, sk)) continue;
+    if (sk.tags.includes('protect_back') && enemies.some(e => e.intentRevealed && e.currentIntent?.type === 'backdive')) {
+      executeSkill(actor, sk, null);
+      return;
+    }
+    if (sk.tags.includes('break_guard')) {
+      const t = enemies.find(e => e.intentRevealed && e.currentIntent?.type === 'counter' && isValidTarget(actor, sk, e));
+      if (t) { executeSkill(actor, sk, t); return; }
+    }
+    if (sk.tags.includes('interrupt_poison')) {
+      const t = enemies.find(e => e.intentRevealed && e.currentIntent?.type === 'poison' && isValidTarget(actor, sk, e));
+      if (t) { executeSkill(actor, sk, t); return; }
+    }
+    if (sk.tags.includes('break_finisher')) {
+      const t = enemies.find(e => e.broken && isValidTarget(actor, sk, e));
+      if (t) { executeSkill(actor, sk, t); return; }
+    }
+  }
+  // Fallback: basic attack
+  const basic = SKILLS[actor.skills[0]];
+  const target = enemies.find(e => isValidTarget(actor, basic, e)) || enemies[0];
+  executeSkill(actor, basic, target);
+}
+
+// ============================================================
+//  勝負判定
+// ============================================================
+function checkBattleEnd() {
+  const aliveAllies = state.units.filter(u => u.side === 'ally' && u.alive);
+  const aliveEnemies = state.units.filter(u => u.side === 'enemy' && u.alive);
+
+  if (aliveEnemies.length === 0) {
+    state.phase = 'OVER';
+    showModal(`
+      <h2>大獲全勝！</h2>
+      <p>共歷經 ${state.turnCount} 回合制伏對手。依《戰鬥系統》第 10 節，你可以決定對敗者的最終處置：</p>
+      <div class="modal-actions">
+        <button class="modal-btn" onclick="initBattle('${state.mode}')">
+          🕊️ 留活口（擊敗不殺）並再打一場
+          <small>不觸犯五台戒律，不累積暴露值。</small>
+        </button>
+        <button class="modal-btn" onclick="initBattle('${state.mode === 'team' ? 'duel' : 'team'}')">
+          ⇄ 切換體驗：${state.mode === 'team' ? '決鬥（1v1 三段身位）' : '隊伍戰（3v3 前後排＋破陣）'}
+          <small>測試另一種戰鬥空間與乘勢規則。</small>
+        </button>
+      </div>
+    `);
+    return true;
+  }
+
+  if (aliveAllies.length === 0) {
+    state.phase = 'OVER';
+    showModal(`
+      <h2>力竭落敗</h2>
+      <p>依《戰鬥系統》第 13.2 節，戰敗不必強迫讀檔，可銜接重傷、被救或奇遇劇情——在原型裡你可以隨時重試！</p>
+      <div class="modal-actions">
+        <button class="modal-btn" onclick="initBattle('${state.mode}')">↺ 重新挑戰本局</button>
+      </div>
+    `);
+    return true;
+  }
+
+  return false;
+}
+
+// ============================================================
+//  UI 渲染
+// ============================================================
+function renderAll() {
+  renderTimeline();
+  renderStage();
+  renderCommandDeck();
+  document.getElementById('turnCounter').textContent = `第 ${state.turnCount} 回合`;
+  document.getElementById('potionsLabel').textContent = `金創丹 ×${state.potions}`;
+}
+
+function renderTimeline() {
+  const nodes = getUpcomingTimeline(8);
+  const el = document.getElementById('timelineNodes');
+  el.innerHTML = nodes.map((n, idx) => `
+    <div class="t-node ${n.side} ${idx === 0 ? 'current' : ''} ${n.isMomentum ? 'momentum-node' : ''}">
+      <span>${n.side === 'ally' ? '●' : '◆'}</span>
+      <span>${n.name}</span>
+    </div>
+  `).join('');
+}
+
+function renderStage() {
+  // Top stage banner
+  const banner = document.getElementById('stageBanner');
+  let bannerHtml = '';
+  if (state.mode === 'team') {
+    if (isFormationActive()) {
+      bannerHtml += `<div class="formation-pill">⛨ 敵方結陣：綠林車輪陣（減傷 20%、動搖 -25%｜擊破「陣眼」即破陣）</div>`;
+    } else {
+      bannerHtml += `<div class="formation-pill broken">✓ 綠林車輪陣已破</div>`;
+    }
+  } else {
+    bannerHtml += `<div class="formation-pill broken">⚔ 決鬥規則：三段身位・乘勢觸發本回合二連招・運功切換陰陽</div>`;
+  }
+
+  if (state.momentum.active) {
+    const elemHint = state.momentum.lastElement
+      ? `（前招：${state.momentum.lastElement === 'yang' ? '陽剛' : '陰柔'} → 接${state.momentum.lastElement === 'yang' ? '陰柔' : '陽剛'}觸發陰陽震盪！）`
+      : '';
+    bannerHtml += `<div class="momentum-banner">⚡ 乘勢連鎖 #${state.momentum.chainCount}・增傷 +${state.momentum.bonusDmgPct}% ${elemHint}</div>`;
+  }
+  banner.innerHTML = bannerHtml;
+
+  // Duel distance bar
+  const duelTrack = document.getElementById('duelTrack');
+  if (state.mode === 'duel') {
+    duelTrack.style.display = 'flex';
+    duelTrack.innerHTML = [0, 1, 2].map(d => `
+      <div class="dist-step ${state.duelDistance === d ? 'active' : ''}">
+        ${DIST_SHORT[d]}
+        <small>${d === 0 ? '拳・掌・指' : d === 1 ? '刀・劍・腿' : '槍・棍・暗器'}</small>
+      </div>
+    `).join('<span style="color:var(--text-dim)">━━</span>');
+  } else {
+    duelTrack.style.display = 'none';
+  }
+
+  // Arena rows
+  const arena = document.getElementById('arenaRows');
+  arena.className = state.mode === 'duel' ? 'arena-rows duel-layout' : 'arena-rows';
+
+  if (state.mode === 'duel') {
+    const p = state.units.find(u => u.side === 'ally');
+    const e = state.units.find(u => u.side === 'enemy');
+    arena.innerHTML = `
+      <div class="row-col">${renderUnitCard(p)}</div>
+      <div class="center-divider"><span style="padding:6px 0; color:var(--border-gold); font-weight:700;">${DIST_SHORT[state.duelDistance]}</span></div>
+      <div class="row-col">${renderUnitCard(e)}</div>
+    `;
+  } else {
+    const allyBack = state.units.filter(u => u.side === 'ally' && u.row === 'back');
+    const allyFront = state.units.filter(u => u.side === 'ally' && u.row === 'front');
+    const enemyFront = state.units.filter(u => u.side === 'enemy' && u.row === 'front');
+    const enemyBack = state.units.filter(u => u.side === 'enemy' && u.row === 'back');
+
+    arena.innerHTML = `
+      <div class="row-col">
+        <div class="row-header">我方後排</div>
+        ${allyBack.map(renderUnitCard).join('') || '<div style="text-align:center;color:var(--text-dim);font-size:11.5px;">空</div>'}
+      </div>
+      <div class="row-col">
+        <div class="row-header">我方前排</div>
+        ${allyFront.map(renderUnitCard).join('')}
+      </div>
+      <div class="center-divider"><span style="padding:6px 0;">對峙</span></div>
+      <div class="row-col">
+        <div class="row-header">敵方前排</div>
+        ${enemyFront.map(renderUnitCard).join('')}
+      </div>
+      <div class="row-col">
+        <div class="row-header">敵方後排</div>
+        ${enemyBack.map(renderUnitCard).join('') || '<div style="text-align:center;color:var(--text-dim);font-size:11.5px;">空</div>'}
+      </div>
+    `;
+  }
+}
+
+function renderUnitCard(u) {
+  const actor = getUnit(state.activeUnitId);
+  const selSkill = state.selectedSkillId ? SKILLS[state.selectedSkillId] : null;
+
+  const isActing = u.id === state.activeUnitId && u.alive;
+  const isTargetable = state.phase === 'PLAYER_TURN' && selSkill && u.side === 'enemy' && isValidTarget(actor, selSkill, u);
+  const isBatonTarget = state.phase === 'BATON_PASS' && u.side === 'ally' && u.alive;
+
+  const classes = [
+    'unit-card',
+    isActing ? 'acting' : '',
+    isTargetable ? 'targetable' : '',
+    isBatonTarget ? 'baton-target' : '',
+    u.broken ? 'broken' : '',
+    !u.alive ? 'dead' : ''
+  ].filter(Boolean).join(' ');
+
+  const hpPct = Math.round((u.hp / u.maxHp) * 100);
+  const mpPct = Math.round((u.mp / u.maxMp) * 100);
+  const stagPct = Math.round((u.stagger / u.maxStagger) * 100);
+
+  // Intent box for alive enemies
+  let intentHtml = '';
+  if (u.side === 'enemy' && u.alive) {
+    if (u.broken) {
+      intentHtml = `<div class="intent-box backdive"><span>💥 破綻中（無法行動）</span><b>${u.breakMult.toFixed(1)}x 傷害</b></div>`;
+    } else if (u.currentIntent) {
+      if (u.intentRevealed) {
+        intentHtml = `<div class="intent-box ${u.currentIntent.type}" title="${u.currentIntent.counterHint}"><span>${u.currentIntent.label}</span><span style="font-size:10px;opacity:0.85;">可拆招</span></div>`;
+      } else {
+        intentHtml = `<div class="intent-box hidden-intent" title="使用窺心劍可識破"><span>❓ 虛實難測</span><span style="font-size:10px;">待識破</span></div>`;
+      }
+    }
+  }
+
+  // Chips
+  const chips = [];
+  if (u.isEye && u.alive && !state.formationBroken) chips.push(`<span class="chip eye">陣眼</span>`);
+  if (u.guardingBack) chips.push(`<span class="chip buff">護衛後排</span>`);
+  else if (u.guarding) chips.push(`<span class="chip buff">架招中</span>`);
+  if (u.counterBuff) chips.push(`<span class="chip buff">反擊架勢</span>`);
+  if (u.shield > 0) chips.push(`<span class="chip buff">護盾 ${u.shield}</span>`);
+  if (u.broken) chips.push(`<span class="chip break-chip">破綻 ${u.breakMult.toFixed(1)}x</span>`);
+  u.statuses.forEach(s => chips.push(`<span class="chip debuff">${s.name}(${s.turns})</span>`));
+
+  if (u.side === 'enemy' && u.weaknesses) {
+    u.weaknesses.forEach(w => {
+      chips.push(`<span class="chip weak">弱:${w.revealed ? w.key : '?'}</span>`);
+    });
+  }
+
+  const bar3Html = u.side === 'ally'
+    ? `<div class="bar-row">
+         <div class="bar-head"><span>氣勢</span><span>${u.momentum}/100</span></div>
+         <div class="bar-track"><div class="bar-fill mom" style="width:${u.momentum}%"></div></div>
+       </div>`
+    : `<div class="bar-row">
+         <div class="bar-head"><span>${u.broken ? '破綻倍率' : '動搖'}</span><span>${u.broken ? u.breakMult.toFixed(1) + 'x' : u.stagger + '/' + u.maxStagger}</span></div>
+         <div class="bar-track"><div class="bar-fill ${u.broken ? 'break-fill' : 'stagger'}" style="width:${u.broken ? 100 : stagPct}%"></div></div>
+       </div>`;
+
+  const elemLabel = u.elem === 'yang' ? '陽剛' : '陰柔';
+  const avatarCls = u.side === 'enemy' ? 'enemy-glyph' : u.elem;
+
+  return `
+    <div class="${classes}" id="card_${u.id}" onclick="onUnitClick('${u.id}')">
+      ${intentHtml}
+      <div class="unit-top">
+        <div class="avatar-glyph ${avatarCls}">${u.glyph}</div>
+        <div class="unit-meta">
+          <div class="unit-name-row">
+            <span class="unit-name">${u.name}</span>
+            <span class="elem-tag ${u.elem}">${elemLabel}</span>
+          </div>
+          <div class="unit-sub">${u.sect}</div>
+        </div>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-head"><span>氣血</span><span>${u.hp}/${u.maxHp}</span></div>
+        <div class="bar-track"><div class="bar-fill hp" style="width:${hpPct}%"></div></div>
+      </div>
+      ${u.side === 'ally' ? `
+      <div class="bar-row">
+        <div class="bar-head"><span>內力</span><span>${u.mp}/${u.maxMp}</span></div>
+        <div class="bar-track"><div class="bar-fill mp" style="width:${mpPct}%"></div></div>
+      </div>` : ''}
+      ${bar3Html}
+
+      ${chips.length ? `<div class="chip-row">${chips.join('')}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderCommandDeck() {
+  const titleEl = document.getElementById('actorTitle');
+  const hintEl = document.getElementById('actionHint');
+  const tabsEl = document.getElementById('actionTabs');
+  const gridEl = document.getElementById('skillsGrid');
+
+  const actor = getUnit(state.activeUnitId);
+
+  if (state.phase === 'OVER') {
+    titleEl.textContent = '戰鬥結束';
+    hintEl.textContent = '';
+    tabsEl.innerHTML = `<button class="act-btn special" onclick="initBattle('${state.mode}')">↺ 重新開戰</button>`;
+    gridEl.innerHTML = '';
+    return;
+  }
+
+  if (state.phase === 'ENEMY_TURN') {
+    titleEl.textContent = `敵方行動：${actor ? actor.name : ''}`;
+    hintEl.textContent = '敵軍正在出手…';
+    tabsEl.innerHTML = '';
+    gridEl.innerHTML = '';
+    return;
+  }
+
+  if (state.phase === 'BATON_PASS') {
+    titleEl.textContent = `⚡ 乘勢接力（+${state.momentum.bonusDmgPct}% 增傷）`;
+    hintEl.textContent = '請點擊上方任一位【我方角色】交棒，或點自己繼續追擊！';
+    const allies = state.units.filter(u => u.side === 'ally' && u.alive);
+    tabsEl.innerHTML = allies.map(a => `
+      <button class="act-btn special" onclick="passBatonTo(getUnit('${a.id}'))">
+        交棒給 ${a.name}（${a.elem === 'yang' ? '陽' : '陰'}）
+      </button>
+    `).join('');
+    gridEl.innerHTML = '';
+    return;
+  }
+
+  if (!actor) return;
+
+  // PLAYER_TURN
+  titleEl.textContent = `輪到行動：${actor.name}（${actor.elem === 'yang' ? '陽剛' : '陰柔'}｜氣勢 ${actor.momentum}）`;
+  hintEl.textContent = state.selectedSkillId
+    ? `已選【${SKILLS[state.selectedSkillId].name}】→ 請點擊亮起紅框的敵方卡片，或點下方目標按鈕`
+    : '請選擇一門武學出招，或執行其他戰術行動';
+
+  // Action buttons
+  const canAllOut = canAllOutAttack();
+  const canNegotiate = canAllOut || state.units.filter(u => u.side === 'enemy' && u.alive).every(e => e.hp <= e.maxHp * 0.35);
+
+  let tabsHtml = '';
+  if (state.selectedSkillId) {
+    const selSk = SKILLS[state.selectedSkillId];
+    const validTargets = state.units.filter(u => u.side === 'enemy' && isValidTarget(actor, selSk, u));
+    tabsHtml += validTargets.map(t => `
+      <button class="act-btn special" onclick="onUnitClick('${t.id}')">🎯 出招目標：${t.name}${t.broken ? '（破綻）' : ''}</button>
+    `).join('');
+    tabsHtml += `<button class="act-btn" onclick="state.selectedSkillId=null;renderAll();">✕ 取消選招</button>`;
+  } else {
+    tabsHtml = `
+      <button class="act-btn" onclick="doGuard()">🛡️ 架招防禦 (+20氣勢)</button>
+      <button class="act-btn" onclick="doMeditate()">☯️ 運功回氣 ${state.mode === 'duel' ? '(並切陰陽)' : '(+38內力)'}</button>
+    `;
+  }
+
+  if (state.mode === 'team') {
+    tabsHtml += `<button class="act-btn" onclick="doSwapRow()">⇄ 換位（移至${actor.row === 'front' ? '後排' : '前排'}）</button>`;
+  } else {
+    tabsHtml += `
+      <button class="act-btn" onclick="doDuelMove(-1)" ${state.duelDistance === 0 ? 'disabled' : ''}>← 拉近身位</button>
+      <button class="act-btn" onclick="doDuelMove(1)" ${state.duelDistance === 2 ? 'disabled' : ''}>→ 拉遠身位</button>
+    `;
+  }
+
+  tabsHtml += `<button class="act-btn" onclick="doPotion()" ${state.potions <= 0 ? 'disabled' : ''}>💊 金創丹 (${state.potions})</button>`;
+
+  if (canAllOut && state.mode === 'team') {
+    tabsHtml += `<button class="act-btn special" onclick="doAllOutAttack()">🔥 全隊圍攻！</button>`;
+  }
+  if (canNegotiate) {
+    tabsHtml += `<button class="act-btn negotiate" onclick="openNegotiateModal()">🕊️ 逼降談判</button>`;
+  }
+  tabsEl.innerHTML = tabsHtml;
+
+  // Skill cards
+  gridEl.innerHTML = actor.skills.map(sid => {
+    const sk = SKILLS[sid];
+    const usable = canUseSkill(actor, sk);
+    const mpCost = getEffectiveMpCost(sk);
+    const effElem = sk.elem === 'dynamic' ? actor.elem : sk.elem;
+    const elemName = effElem === 'yang' ? '陽剛' : effElem === 'yin' ? '陰柔' : '純外功';
+
+    // Show smart hint if this skill counters an active revealed enemy intent
+    let counterTag = '';
+    const enemies = state.units.filter(u => u.side === 'enemy' && u.alive && !u.broken);
+    if (sk.tags.includes('interrupt_charge') && enemies.some(e => e.intentRevealed && e.currentIntent?.type === 'charge')) {
+      counterTag = '✓ 可拆蓄力！';
+    } else if (sk.tags.includes('break_guard') && enemies.some(e => e.intentRevealed && e.currentIntent?.type === 'counter')) {
+      counterTag = '✓ 可破架招！';
+    } else if (sk.tags.includes('protect_back') && enemies.some(e => e.intentRevealed && e.currentIntent?.type === 'backdive')) {
+      counterTag = '✓ 可擋切後排！';
+    } else if (sk.tags.includes('interrupt_poison') && enemies.some(e => e.intentRevealed && e.currentIntent?.type === 'poison')) {
+      counterTag = '✓ 可斷施毒！';
+    } else if (sk.tags.includes('reveal') && enemies.some(e => !e.intentRevealed)) {
+      counterTag = '✓ 可識破？意圖';
+    }
+
+    // Show Yin-Yang trigger hint!
+    if (
+      state.momentum.active &&
+      state.momentum.lastElement &&
+      effElem !== 'outer' &&
+      effElem !== state.momentum.lastElement &&
+      enemies.some(e => e.broken)
+    ) {
+      counterTag = '⚡ 可觸發陰陽震盪！';
+    }
+
+    return `
+      <button class="skill-card ${state.selectedSkillId === sid ? 'selected' : ''}"
+        onclick="selectSkill('${sid}')" ${usable ? '' : 'disabled'}>
+        <div class="skill-top">
+          <span class="skill-name">${sk.name}</span>
+          <span class="tier-badge tier-${sk.tier}">${sk.tier}・${sk.weapon}</span>
+        </div>
+        <div class="skill-costs">
+          <span class="elem-tag ${effElem}">${elemName}</span>
+          <span>內力 ${mpCost}</span>
+          <span>${sk.momCost > 0 ? `耗氣勢 ${sk.momCost}` : `氣勢 +${sk.momGain}`}</span>
+        </div>
+        <div class="skill-desc">
+          ${sk.desc}
+          ${counterTag ? `<div class="skill-tag-counter">${counterTag}</div>` : ''}
+        </div>
+      </button>
+    `;
+  }).join('');
+}
+
+// ============================================================
+//  輔助與視覺特效
+// ============================================================
+function getUnit(id) { return state.units.find(u => u.id === id); }
+function delay(ms) { return Math.round(ms / state.speedMult); }
+
+function toggleSpeed() {
+  state.speedMult = state.speedMult === 1 ? 2 : 1;
+  const btn = document.getElementById('btnSpeed');
+  btn.textContent = `速度：${state.speedMult}x`;
+  btn.classList.toggle('active', state.speedMult === 2);
+}
+
+function toggleAllyAI() {
+  state.allyAutoAI = !state.allyAutoAI;
+  const btn = document.getElementById('btnAllyAI');
+  btn.textContent = state.allyAutoAI ? '隊友：自動 AI' : '隊友：全手動';
+  btn.classList.toggle('active', state.allyAutoAI);
+}
+
+function addLog(type, text) {
+  const list = document.getElementById('logList');
+  const div = document.createElement('div');
+  div.className = `log-entry ${type}`;
+  div.textContent = text;
+  list.appendChild(div);
+  list.scrollTop = list.scrollHeight;
+}
+
+function animateCard(unitId, cls) {
+  const el = document.getElementById('card_' + unitId);
+  if (!el) return;
+  el.classList.remove(cls);
+  void el.offsetWidth;
+  el.classList.add(cls);
+}
+
+function spawnFloat(unitId, text, color) {
+  const card = document.getElementById('card_' + unitId);
+  const stage = document.getElementById('stage');
+  const layer = document.getElementById('floatLayer');
+  if (!card || !stage || !layer) return;
+  const cRect = card.getBoundingClientRect();
+  const sRect = stage.getBoundingClientRect();
+  const span = document.createElement('div');
+  span.className = 'float-text';
+  span.style.left = (cRect.left - sRect.left + cRect.width / 2) + 'px';
+  span.style.top = (cRect.top - sRect.top + 28) + 'px';
+  span.style.color = color || '#fff';
+  span.textContent = text;
+  layer.appendChild(span);
+  setTimeout(() => span.remove(), 1200);
+}
+
+function flashBanner(title, sub) {
+  const layer = document.getElementById('floatLayer');
+  const div = document.createElement('div');
+  div.className = 'banner-flash';
+  div.innerHTML = `${title}<small>${sub}</small>`;
+  layer.appendChild(div);
+  setTimeout(() => div.remove(), 1400);
+}
+
+function showModal(html) {
+  document.getElementById('modalCard').innerHTML = html;
+  document.getElementById('modalBackdrop').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('modalBackdrop').classList.remove('open');
+}
+
+// 啟動預設模式
+initBattle('team');
+</script>
+</body>
+</html>

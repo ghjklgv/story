@@ -95,7 +95,7 @@ func _ready() -> void:
 	right.add_child(tabs)
 	var body := tab(tabs, "身材")
 	option(body, "體型", "body", Appearance.BODY)
-	option(body, "胸型", "bust", Appearance.BUST)
+	option(body, "胸型", "bust", Appearance.BUST, Appearance.GENERAL_BUST_IDS)
 	option(body, "髮型", "hair", Appearance.HAIR)
 	var note := Label.new()
 	note.text = "胸型與體型獨立組合。\n成年女性衣物依胸／腰分裁；少年使用少年版。\n預覽年齡不會改變遊戲年齡。"
@@ -154,14 +154,14 @@ func row(parent: Node, title: String) -> HBoxContainer:
 	line.add_child(caption)
 	return line
 
-func option(parent: Node, title: String, key: String, options: Array) -> void:
+func option(parent: Node, title: String, key: String, options: Array, ids: Array = []) -> void:
 	var line := row(parent, title)
 	var select := OptionButton.new()
 	select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	for text in options:
-		select.add_item(text)
-	select.selected = int(look[key])
-	select.item_selected.connect(func(i: int): look[key] = i; update_preview(); changed.emit())
+	for id in (range(options.size()) if ids.is_empty() else ids):
+		select.add_item(options[id], id)
+	select.selected = select.get_item_index(int(look[key]))
+	select.item_selected.connect(func(i: int): look[key] = select.get_item_id(i); update_preview(); changed.emit())
 	line.add_child(select)
 	selectors[key] = select
 
@@ -190,8 +190,10 @@ func palette(parent: Node, title: String, key: String, colors: Array) -> void:
 
 func set_look(value: Dictionary) -> void:
 	look = Appearance.upgrade(value)
+	if look.bust == Appearance.SPECIAL_BUST_INDEX:
+		look.bust = Appearance.GENERAL_BUST_IDS.back()
 	for key in selectors:
-		selectors[key].selected = int(look[key])
+		selectors[key].selected = selectors[key].get_item_index(int(look[key]))
 	for key in palettes:
 		for i in range(palettes[key].size()):
 			palettes[key][i].set_pressed_no_signal(i == int(look[key]))

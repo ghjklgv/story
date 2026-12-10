@@ -3,7 +3,12 @@ extends RefCounted
 
 const HAIR := ["束髮", "短髮", "雙髻", "馬尾", "披髮"]
 const BODY := ["纖瘦", "勻稱", "豐滿", "肥胖", "壯碩"]
-const BUST := ["平", "小", "適中", "大", "超大"]
+# 陣列索引同時是存檔 ID；選單另外依尺寸排序。
+const BUST := ["平（XS）", "小（S）", "適中（M）", "大（XXL）", "超大（5XL）", "標準豐滿（L）"]
+const GENERAL_BUST_IDS := [0, 1, 2, 5, 3]
+const BUST_CM := [82, 98, 114, 126, 138, 120]
+const PROJECTION_CM := [12.3, 22.5, 31.0, 33.5, 40.5, 34.0]
+const SPECIAL_BUST_INDEX := 4
 const ARMOR := ["無外甲", "皮甲", "札甲"]
 const CLOAK := ["無披風", "短披肩", "長披風"]
 const WEAPON := ["空手", "佩劍", "佩刀", "長棍"]
@@ -15,7 +20,7 @@ const HAIRS := ["252b2b", "49372c", "775337", "a68252", "c9c7bb", "444e65"]
 const CLOTHES := ["8e463b", "3f696b", "496343", "53617d", "b3976d", "403e48"]
 const ACCENTS := ["d4b47a", "ded5ba", "6f998d", "af5c4d", "777eab", "45423b"]
 const KEYS := ["hair", "body", "outfit", "skin", "hair_color", "cloth_color", "accent_color", "bust", "armor", "cloak", "weapon", "gloves", "boots"]
-const LIMITS := [5, 5, 3, 5, 6, 6, 6, 5, 3, 3, 4, 3, 3]
+const LIMITS := [5, 5, 3, 5, 6, 6, 6, 6, 3, 3, 4, 3, 3]
 
 static func defaults() -> Dictionary:
 	return {"hair": 0, "body": 1, "outfit": 0, "skin": 1, "hair_color": 0, "cloth_color": 0, "accent_color": 0, "bust": 2, "armor": 0, "cloak": 0, "weapon": 0, "gloves": 0, "boots": 0}
@@ -44,7 +49,7 @@ static func resolve(look: Dictionary, traits: Dictionary = {}, gender := "male",
 		cut = "立體裁片・腰身分裁" if body == 0 else "加寬胸裁・順身衣褶"
 	if int(look.armor) != 0:
 		cut += "・分片外甲"
-	return {"adult": adult, "body": body, "bust": bust, "width": [0.85, 1.0, 1.16, 1.34, 1.23][body], "waist": [0.76, 0.94, 1.18, 1.40, 0.92][body], "chest": 1.0 + bust * 0.10, "order": order, "temper": temper, "guile": guile, "heart": heart, "mercy": mercy, "description": cut + "\n" + fit + "・" + posture}
+	return {"adult": adult, "body": body, "bust": bust, "width": [0.85, 1.0, 1.16, 1.34, 1.23][body], "waist": [0.76, 0.94, 1.18, 1.40, 0.92][body], "chest": 1.0 + (BUST_CM[bust] - BUST_CM[0]) / 140.0, "order": order, "temper": temper, "guile": guile, "heart": heart, "mercy": mercy, "description": cut + "\n" + fit + "・" + posture}
 
 static func valid(value: Variant) -> bool:
 	if not value is Dictionary:
@@ -60,7 +65,9 @@ static func valid(value: Variant) -> bool:
 static func random_look() -> Dictionary:
 	var look := defaults()
 	for i in range(KEYS.size()):
-		look[KEYS[i]] = randi_range(0, LIMITS[i] - 1)
+		var limit := GENERAL_BUST_IDS.size() if KEYS[i] == "bust" else int(LIMITS[i])
+		var index := randi_range(0, limit - 1)
+		look[KEYS[i]] = GENERAL_BUST_IDS[index] if KEYS[i] == "bust" else index
 	return look
 
 static func canonical(value: Dictionary) -> Dictionary:
@@ -223,13 +230,13 @@ static func paint_adult(canvas: CanvasItem, look: Dictionary, origin: Vector2, z
 	for sign_value in [-1, 1]:
 		canvas.draw_line(Vector2(sign_value * 11 * waist, -67), Vector2(sign_value * 12 + swing * sign_value, -7), cloth.darkened(0.3), 14 * width)
 		canvas.draw_line(Vector2(sign_value * 12 - 4 + swing * sign_value, -4), Vector2(sign_value * 12 + 6 + swing * sign_value, -4), Color("292e2c"), 8)
-	var shoulder := 24.0 * width * (1.0 + float(model.temper) * 0.0008)
+	var shoulder := 24.0 * width
 	var chest := 23.0 * width * float(model.chest)
 	var waist_width := 23.0 * waist
 	var hem := -22.0 if int(look.outfit) == 1 else -68.0
 	var drape := 8.0 if model.order >= 40 else 0.0
 	# 整件衣服由肩、胸、腰、衣襬四段裁片生成；胸型只改衣物輪廓和褶線。
-	var projection := float(model.bust) * 2.6 if side and not back else 0.0
+	var projection := float(PROJECTION_CM[model.bust] - PROJECTION_CM[0]) * 0.37 if side and not back else 0.0
 	polygon(canvas, [Vector2(-shoulder, -157), Vector2(shoulder, -157), Vector2(chest + projection, -133), Vector2(waist_width, -105), Vector2(waist_width + 7 + drape, hem), Vector2(-waist_width - 7, hem), Vector2(-waist_width, -105), Vector2(-chest, -133)], cloth)
 	var sleeve_end := -113.0 if model.temper >= 40 else (-96.0 if model.temper <= -40 else -101.0)
 	for sign_value in [-1, 1]:

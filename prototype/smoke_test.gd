@@ -86,7 +86,8 @@ func run() -> void:
 	game.cancel_appearance()
 	check(game.state.duels == 3, "Cancelled new character erased current progress")
 	for i in range(100):
-		check(appearance.valid(appearance.random_look()), "Invalid randomized appearance")
+		var sample: Dictionary = appearance.random_look()
+		check(appearance.valid(sample) and sample.bust in appearance.GENERAL_BUST_IDS, "Invalid randomized appearance")
 	var invalid_look: Dictionary = appearance.defaults()
 	invalid_look.hair = -1
 	check(not appearance.valid(invalid_look), "Invalid style accepted")
@@ -103,7 +104,7 @@ func run() -> void:
 	check(game.valid_save(v3) and v3.state.appearance.body == 4 and v3.state.appearance.hair == 2, "v2 migration lost body or palette")
 	var combinations := 0
 	for body in range(5):
-		for bust in range(5):
+		for bust in range(appearance.BUST.size()):
 			for armor in range(3):
 				var look: Dictionary = appearance.defaults()
 				look.body = body
@@ -118,8 +119,14 @@ func run() -> void:
 					check(male.bust == 0, "Female bust profile leaked into male render")
 					combinations += 1
 	game.show_creator(false)
+	var bust_menu: OptionButton = game.editor.selectors.bust
+	check(bust_menu.item_count == 5, "Expected five ordinary bust tiers")
+	bust_menu.item_selected.emit(3)
+	check(game.editor.look.bust == 5, "L must use its own save ID")
+	var fixed_look: Dictionary = game.editor.look.duplicate(true)
 	game.editor.profile.selected = 5
 	game.editor.update_preview()
+	check(game.editor.look == fixed_look, "Personality changed the selected physique")
 	check(game.preview.traits.trait_order == -65 and game.preview.traits.trait_temper == 65 and game.preview.traits.trait_heart == -70, "Multiple personality axes not combined")
 	game.cancel_appearance()
 	# Preserve the player's save while checking write, reload and malformed data.
